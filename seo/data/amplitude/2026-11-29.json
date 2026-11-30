@@ -1,0 +1,65 @@
+{
+  "fetchedAt": "2026-11-30T09:45:16.581Z",
+  "window": {
+    "start": "2026-11-02",
+    "end": "2026-11-29"
+  },
+  "pages": [
+    {
+      "page": "/quit-smoking-help/arkansas",
+      "views": 3,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/guides/joint-pain",
+      "views": 2,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/guides/fatigue",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/guides/muscle-aches",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/how-to-quit-smoking",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/quit-smoking-help",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/tools/nicotine-pouch-calculator",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 1,
+      "clickRate": 0
+    },
+    {
+      "page": "/zyn-withdrawal",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    }
+  ]
+}

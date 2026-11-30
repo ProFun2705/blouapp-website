@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-26T09:44:41.357Z",
+  "fetchedAt": "2026-11-30T09:45:35.790Z",
   "issues": [
     {
       "id": "BLO-69",
@@ -27,7 +27,7 @@
       ],
       "pageUrl": "/tools/pack-year-calculator",
       "cluster": "pack year calculator",
-      "updatedAt": "2026-11-23T10:05:15.480Z"
+      "updatedAt": "2026-11-26T09:46:26.332Z"
     },
     {
       "id": "BLO-67",
@@ -55,7 +55,7 @@
       ],
       "pageUrl": "/guides/what-happens-after-2-months",
       "cluster": "2 months without smoking",
-      "updatedAt": "2026-11-19T10:03:17.512Z"
+      "updatedAt": "2026-11-26T09:45:16.362Z"
     },
     {
       "id": "BLO-64",
@@ -125,7 +125,7 @@
       ],
       "pageUrl": "/calculators/united-kingdom",
       "cluster": "quit smoking calculator uk",
-      "updatedAt": "2026-11-19T10:04:27.658Z"
+      "updatedAt": "2026-11-26T09:46:11.193Z"
     },
     {
       "id": "BLO-58",
@@ -209,7 +209,7 @@
       ],
       "pageUrl": "/best-quit-smoking-app-for-heavy-smokers",
       "cluster": "best quit smoking app",
-      "updatedAt": "2026-11-19T10:04:17.926Z"
+      "updatedAt": "2026-11-26T09:45:07.796Z"
     },
     {
       "id": "BLO-51",
@@ -223,7 +223,7 @@
       ],
       "pageUrl": "/zyn-withdrawal",
       "cluster": "zyn withdrawal",
-      "updatedAt": "2026-11-19T10:04:42.956Z"
+      "updatedAt": "2026-11-26T09:46:36.472Z"
     },
     {
       "id": "BLO-49",
@@ -238,7 +238,7 @@
       ],
       "pageUrl": "/guides/dreams-and-sleep",
       "cluster": "vivid dreams after quitting smoking",
-      "updatedAt": "2026-11-19T10:03:46.767Z"
+      "updatedAt": "2026-11-26T09:45:34.051Z"
     },
     {
       "id": "BLO-48",
@@ -294,7 +294,7 @@
       ],
       "pageUrl": "/guides/what-happens-after-2-days",
       "cluster": "2 days without smoking",
-      "updatedAt": "2026-11-19T10:03:52.180Z"
+      "updatedAt": "2026-11-26T09:45:22.252Z"
     },
     {
       "id": "BLO-44",
@@ -325,20 +325,6 @@
       "updatedAt": "2026-11-02T09:49:46.058Z"
     },
     {
-      "id": "BLO-40",
-      "title": "Refresh /nicotine-withdrawal-symptoms into the symptom hub (indexed, 0 impressions)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-40/refresh-nicotine-withdrawal-symptoms-into-the-symptom-hub-indexed-0",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "refresh",
-        "source:audit"
-      ],
-      "pageUrl": "/nicotine-withdrawal-symptoms",
-      "cluster": "nicotine withdrawal symptoms",
-      "updatedAt": "2026-10-29T09:54:32.500Z"
-    },
-    {
       "id": "BLO-39",
       "title": "Refresh /first-week-quit-smoking (crawled, not indexed, 541 words)",
       "url": "https://linear.app/blou-site-seo/issue/BLO-39/refresh-first-week-quit-smoking-crawled-not-indexed-541-words",
@@ -364,7 +350,7 @@
       ],
       "pageUrl": "/nicotine-withdrawal-timeline",
       "cluster": "nicotine withdrawal timeline",
-      "updatedAt": "2026-10-29T09:54:26.590Z"
+      "updatedAt": "2026-11-26T09:45:48.634Z"
     },
     {
       "id": "BLO-37",
@@ -396,20 +382,6 @@
       "updatedAt": "2026-10-27T15:45:29.579Z"
     },
     {
-      "id": "BLO-34",
-      "title": "New page: nicotine replacement therapy for vaping (/nrt-for-vaping)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-34/new-page-nicotine-replacement-therapy-for-vaping-nrt-for-vaping",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "new-content",
-        "source:research"
-      ],
-      "pageUrl": "/nrt-for-vaping",
-      "cluster": "nicotine replacement therapy for vaping",
-      "updatedAt": "2026-10-27T15:41:19.864Z"
-    },
-    {
       "id": "BLO-31",
       "title": "Refresh /quit-smoking-with-varenicline for \"Chantix to quit smoking\"",
       "url": "https://linear.app/blou-site-seo/issue/BLO-31/refresh-quit-smoking-with-varenicline-for-chantix-to-quit-smoking",
@@ -435,7 +407,7 @@
       ],
       "pageUrl": "/guides/what-happens-after-3-days",
       "cluster": "3 days without smoking",
-      "updatedAt": "2026-11-12T09:47:15.594Z"
+      "updatedAt": "2026-11-26T09:45:56.921Z"
     },
     {
       "id": "BLO-24",
@@ -450,7 +422,7 @@
       ],
       "pageUrl": "/guides",
       "cluster": "guides indexing coverage",
-      "updatedAt": "2026-11-19T10:04:47.867Z"
+      "updatedAt": "2026-11-26T09:45:43.182Z"
     },
     {
       "id": "BLO-22",
@@ -479,7 +451,7 @@
       ],
       "pageUrl": "/tools/money-saved",
       "cluster": "quit smoking money saved calculator",
-      "updatedAt": "2026-11-19T10:04:12.439Z"
+      "updatedAt": "2026-11-26T09:46:04.000Z"
     },
     {
       "id": "BLO-20",
@@ -494,7 +466,7 @@
       ],
       "pageUrl": "/calculators/indonesia",
       "cluster": "biaya merokok / smoking cost indonesia",
-      "updatedAt": "2026-11-19T10:04:06.498Z"
+      "updatedAt": "2026-11-26T09:46:17.660Z"
     },
     {
       "id": "BLO-19",
@@ -522,7 +494,7 @@
       ],
       "pageUrl": "/quit-smoking-timeline",
       "cluster": "quit smoking timeline",
-      "updatedAt": "2026-11-19T10:03:57.007Z"
+      "updatedAt": "2026-11-26T09:46:31.642Z"
     },
     {
       "id": "BLO-17",
@@ -609,7 +581,7 @@
       ],
       "pageUrl": "/",
       "cluster": "setup:amplitude",
-      "updatedAt": "2026-11-19T10:05:00.947Z"
+      "updatedAt": "2026-11-26T09:46:40.864Z"
     }
   ]
 }

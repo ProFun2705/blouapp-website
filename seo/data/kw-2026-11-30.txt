@@ -1,0 +1,46 @@
+
+> site@0.1.0 seo:keywords
+> node scripts/seo/keyword-ideas.mjs how to stop craving cigarettes nicotine withdrawal anxiety nicotine pouch withdrawal quit smoking and drinking smoker's cough how to quit smoking when stressed zyn vs snus nicotine pouches mouth sores quit smoking at night vape cough does nicotine cause acne heart rate after quitting smoking
+
+Seeds: how to stop craving cigarettes, nicotine withdrawal anxiety, nicotine pouch withdrawal, quit smoking and drinking, smoker's cough, how to quit smoking when stressed, zyn vs snus, nicotine pouches mouth sores, quit smoking at night, vape cough, does nicotine cause acne, heart rate after quitting smoking · 835 ideas
+
+   6600  LOW       $0.10-9.16    smoker's cough
+   6600  LOW       $0.10-9.16    smoking and coughing
+   2900  LOW       n/a           coughing up brown mucus smoker
+   2900  LOW       n/a           smoking and coughing up brown mucus
+   2400  LOW       $0.04-4.37    how long is nicotine withdrawal
+   2400  LOW       $0.04-4.37    how long is a nicotine withdrawal
+   1300  LOW       $0.03-4.28    how long do nicotine cravings last
+   1300  LOW       n/a           cough caused by smoking
+   1300  LOW       n/a           cough due to smoke
+   1300  LOW       $0.03-4.28    how long does the nicotine craving last
+   1000  LOW       $0.50-4.12    vape cough
+   1000  LOW       $0.05-4.14    how long does it take nicotine cravings to go away
+   1000  LOW       $0.24-6.04    zyn withdrawal symptoms
+   1000  LOW       $0.05-4.14    how long does it take for nicotine cravings to subside
+    880  MEDIUM    $0.33-4.44    how to stop nicotine cravings
+    880  MEDIUM    $0.33-4.44    how to curb nicotine cravings
+    880  MEDIUM    $0.33-4.44    how to suppress nicotine cravings
+    880  MEDIUM    $0.33-4.44    how to combat nicotine cravings
+    880  MEDIUM    $0.33-4.44    how to overcome nicotine cravings
+    880  MEDIUM    $0.33-4.44    how to avoid nicotine cravings
+    880  LOW       n/a           brown phlegm smoker
+    720  LOW       $0.05-4.44    how long does it take to stop craving nicotine
+    720  LOW       $0.26-5.69    zyn withdrawal timeline
+    590  HIGH      $0.18-2.98    smokers cough treatment
+    590  LOW       $1.77-6.41    coughing after quitting smoking
+    590  HIGH      $0.18-2.98    medicine for smokers cough
+    590  LOW       $0.24-3.73    nicotine pouches withdrawal symptoms
+    590  HIGH      $0.18-2.98    smokers cough remedies
+    590  LOW       $0.07-5.43    smoker's cough symptoms
+    590  LOW       $1.77-6.41    after stopping smoking cough
+    590  LOW       $1.77-6.41    cough after quitting cigarettes
+    590  LOW       $1.77-6.41    cough after smoking cessation
+    590  HIGH      $0.18-2.98    medication for smokers cough
+    590  LOW       $1.77-6.41    smokers cough after quitting smoking
+    590  LOW       $0.07-5.43    symptoms of a smoker's cough
+    480  LOW       $0.04-4.44    how long until nicotine cravings go away
+    480  LOW       $0.04-4.44    how long before nicotine cravings go away
+    480  LOW       $0.04-7.63    mucus and smoking
+    480  LOW       $0.04-7.63    phlegm and smoking
+    480  LOW       $0.04-7.63    phlegm from smoking

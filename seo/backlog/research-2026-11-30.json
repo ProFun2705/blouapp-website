@@ -1,0 +1,23 @@
+[
+ {
+  "title": "New page: /smokers-cough for \"smoker's cough\" (6,600 a month, LOW competition)",
+  "labels": ["new-content", "source:research"],
+  "priority": 3,
+  "state": "Todo",
+  "body": "URL: /smokers-cough\nCluster: smokers cough\nType: new-content\nSource: Keyword Planner US 2026-11-30, inventory 2026-11-30\n\n## Evidence\n- Keyword Planner US (monthly): \"smoker's cough\" 6,600, \"coughing up brown mucus smoker\" 2,900, \"cough caused by smoking\" 1,300, \"smoker's cough symptoms\" 590, \"smokers cough remedies\" 590 (HIGH). Competition LOW for the head term.\n- Inventory: only /guides/cough exists, targeting \"cough after quitting smoking\" (BLO-64 refreshes it). No page targets the current-smoker intent (what a smoker's cough is, brown phlegm, when to see a doctor, does it go away).\n- Fit: readers are still smoking and worried, a natural moment to introduce quitting. Medical risk +2: every claim needs NHS, CDC, NCI or MedlinePlus sources.\n\n## Recommended action\nCreate an answer-first page: what a smoker's cough is, why phlegm turns brown, red-flag symptoms that need a clinician (blood, weight loss, cough over 3 weeks, per NHS), and what happens to the cough after quitting. Link to /guides/cough for the after-quitting part and do not duplicate it; coordinate wording with BLO-64. Do not suggest remedies that replace medical advice. Do not claim Blou treats a cough.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage live with a sourced answer-first box, FAQ from the cluster, links in from /guides/cough and 2+ other pages; impressions appear for \"smoker's cough\" within 4 weeks.\n"
+ },
+ {
+  "title": "New page: /vape-cough for \"vape cough\" (1,000 a month, LOW competition)",
+  "labels": ["new-content", "source:research"],
+  "priority": 3,
+  "state": "Todo",
+  "body": "URL: /vape-cough\nCluster: vape cough\nType: new-content\nSource: Keyword Planner US 2026-11-30, inventory 2026-11-30\n\n## Evidence\n- Keyword Planner US (monthly): \"vape cough\" 1,000 (LOW competition, bids up to $4.14).\n- Inventory: /vape-withdrawal-symptoms and /quit-vaping-timeline cover withdrawal, and BLO-61 covers popcorn lung. None targets the cough itself (why vaping causes it, how long it lasts after stopping).\n- Fit: vapers are a priority audience (profile topic 2); Blou supports quitting vaping. Medical risk +2.\n\n## Recommended action\nCreate a short answer-first page on why vaping can cause a cough, what to do and when to see a clinician, and how long it takes to ease after stopping (only with a sourced figure; otherwise say it varies). State the public-health position neutrally and do not recommend e-cigarettes as a quit method. Link to /vape-withdrawal-symptoms, /quit-vaping and /guides/cough. Keep distinct from BLO-61 (popcorn lung) and BLO-17 (timeline cannibalization).\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage live with sourced answer-first box, FAQ, links in from 2+ vaping pages; impressions appear for \"vape cough\" within 4 weeks.\n"
+ },
+ {
+  "title": "Refresh /guides/cravings for \"how to stop nicotine cravings\" (880 a month) and duration queries (1,300 + 1,000)",
+  "labels": ["refresh", "source:research"],
+  "priority": 3,
+  "state": "Todo",
+  "body": "URL: /guides/cravings\nCluster: nicotine cravings how to stop and how long\nType: refresh\nSource: Keyword Planner US 2026-11-30, inventory 2026-11-30\n\n## Evidence\n- Keyword Planner US (monthly): \"how long do nicotine cravings last\" 1,300, \"how long does it take nicotine cravings to go away\" 1,000, \"how to stop nicotine cravings\" 880 (MEDIUM), \"how long does it take to stop craving nicotine\" 720. All LOW competition except the how-to variants.\n- Inventory: /guides/cravings targets \"how long do cravings last after quitting smoking\" and has no GSC visibility in the current window. It is the right URL; a new page would cannibalize it.\n- Fit: cravings are the moment SOS craving help matters most, the strongest path to the App Store CTA.\n\n## Recommended action\nRefresh with an answer-first box on duration (cite NHS or Smokefree.gov for how long a craving lasts), a section on how to stop or ride out a craving (4Ds style steps, sourced), and a note that nicotine pouch and vape users get the same cravings. Add an InlineAppCta tied to SOS craving help, approved wording only. Title and meta change carries low risk because the page has no ranking to protect. Do not claim Blou removes cravings.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage updated with sourced answer, FAQ from the cluster, links in from 3+ pages; impressions for the duration and how-to queries within 4 weeks.\n"
+ }
+]
