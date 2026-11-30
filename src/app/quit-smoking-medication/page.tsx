@@ -406,7 +406,7 @@ export default function QuitSmokingMedicationPage() {
         </P>
         <P>
           Prefer to skip medicine? That is a valid choice too. See{" "}
-          <Link className={LINK} href="/quit-smoking-without-nrt">quitting without NRT</Link> and{" "}
+          <Link className={LINK} href="/quit-smoking-without-nrt">quitting without NRT</Link>, <Link className={LINK} href="/quit-smoking-cold-turkey">quitting cold turkey</Link> and{" "}
           <Link className={LINK} href="/nrt-and-quit-smoking-app">using NRT with a quit app</Link>.
         </P>
       </Section>

@@ -215,7 +215,14 @@ export default function NicotineWithdrawalTimelinePage() {
       >
         <h2 className="text-xl font-semibold text-teal-950">What helps most</h2>
         <p className="mt-3 text-sm leading-7 text-teal-900/90">
-          Curious how long nicotine and cotinine stay in your body?{" "}
+          Planning to stop all at once? See our{" "}
+          <Link
+            className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2 hover:text-teal-950"
+            href="/quit-smoking-cold-turkey"
+          >
+            cold turkey guide
+          </Link>
+          . Curious how long nicotine and cotinine stay in your body?{" "}
           <Link
             className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2 hover:text-teal-950"
             href="/how-long-does-nicotine-stay-in-your-system"

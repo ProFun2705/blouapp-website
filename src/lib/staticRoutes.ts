@@ -38,6 +38,7 @@ const NOV_5_2026 = "2026-11-05";
 const NOV_10_2026 = "2026-11-10";
 const NOV_11_2026 = "2026-11-11";
 const NOV_23_2026 = "2026-11-23";
+const NOV_30_2026 = "2026-11-30";
 const NOV_24_2026 = "2026-11-24";
 const NOV_25_2026 = "2026-11-25";
 const NOV_26_2026 = "2026-11-26";
@@ -72,7 +73,7 @@ export const staticRoutes: StaticRoute[] = [
   { path: "/how-long-does-nicotine-stay-in-your-system", lastModified: "2026-11-12", label: "How long nicotine stays in your system", group: "Withdrawal and recovery" },
 
   { path: "/quit-smoking-medication", lastModified: "2026-11-13", label: "Quit smoking medication: all 7 options compared", group: "Methods and medication" },
-  { path: "/quit-smoking-cold-turkey", lastModified: OCT_2026, label: "Quitting cold turkey", group: "Methods and medication" },
+  { path: "/quit-smoking-cold-turkey", lastModified: NOV_30_2026, label: "Quitting cold turkey", group: "Methods and medication" },
   { path: "/quit-smoking-without-nrt", lastModified: OCT_2026, label: "Quitting without NRT", group: "Methods and medication" },
   { path: "/nicotine-patch-vs-gum", lastModified: OCT_2026, label: "Nicotine patch vs gum", group: "Methods and medication" },
   { path: "/quit-smoking-with-nicotine-patch", lastModified: NOV_3_2026, label: "How to use a nicotine patch", group: "Methods and medication" },
