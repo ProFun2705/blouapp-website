@@ -269,6 +269,7 @@ export default function PrepareToQuitPage() {
         <RelatedGuides
           slugs={[
             "how-to-quit-smoking",
+            "how-to-help-someone-quit-smoking",
             RELATED_PILLAR_SLUGS.iSmokedOneCigarette,
             RELATED_PILLAR_SLUGS.howToStopARelapse,
             RELATED_PILLAR_SLUGS.alcoholAndQuittingSmoking,

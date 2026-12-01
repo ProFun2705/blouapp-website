@@ -326,6 +326,7 @@ export default function HowToStopARelapsePage() {
             "how-to-quit-smoking",
             "prepare-to-quit-smoking",
             "cravings",
+            "how-to-help-someone-quit-smoking",
           ]}
         />
       </section>
