@@ -406,6 +406,10 @@ export default function VapeWithdrawalSymptomsPage() {
           <Link className={linkClass} href="/quit-vaping">
             how to quit vaping
           </Link>
+          . Worried about your lungs? Read{" "}
+          <Link className={linkClass} href="/popcorn-lung-vaping">
+            what is known about popcorn lung and vaping
+          </Link>
           .
         </p>
       </section>

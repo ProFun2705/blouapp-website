@@ -280,6 +280,10 @@ export default function QuitVapingPage() {
           <Link className={LINK} href="/nrt-for-vaping">
             nicotine replacement therapy for vaping
           </Link>
+          . If lung health is what worries you, see{" "}
+          <Link className={LINK} href="/popcorn-lung-vaping">
+            popcorn lung and vaping
+          </Link>
           .
         </p>
       </section>
