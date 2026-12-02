@@ -244,8 +244,7 @@ export default function PopcornLungVapingPage() {
         />
         <P>
           They usually build over a few weeks or months and often flare up with exercise. Some
-          people have no symptoms early on. In a CDC report on flavoring workers, symptoms mostly
-          worsened slowly, but a few people became very ill quickly.
+          people have no symptoms early on.
         </P>
         <P>
           <strong>Do these signs mean you have it?</strong> No. A cough and breathlessness are
@@ -321,8 +320,8 @@ export default function PopcornLungVapingPage() {
           ]}
         />
         <P>
-          Tell the doctor you vape and what you use. If you have severe trouble breathing, chest
-          pain, or your lips look blue, get urgent medical care right away.
+          Tell the doctor you vape and what you use. If you have severe trouble breathing,
+          chest pain, or your lips look blue, get urgent medical care right away.
         </P>
       </Section>
 
