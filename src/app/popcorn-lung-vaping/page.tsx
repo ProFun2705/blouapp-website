@@ -321,7 +321,7 @@ export default function PopcornLungVapingPage() {
         />
         <P>
           Tell the doctor you vape and what you use. If you have severe trouble breathing,
-          chest pain, or your lips look blue, get urgent medical care right away.
+          or chest pain, get urgent medical care right away.
         </P>
       </Section>
 
