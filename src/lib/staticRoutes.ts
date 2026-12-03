@@ -113,7 +113,7 @@ export const staticRoutes: StaticRoute[] = [
   { path: "/how-to-stop-a-relapse", lastModified: OCT_2026, label: "How to stop a relapse", group: "Slips and relapse" },
   { path: "/trying-to-quit-smoking-again", lastModified: OCT_2026, label: "Trying to quit again", group: "Slips and relapse" },
 
-  { path: "/best-quit-smoking-apps", lastModified: OCT_2026, label: "Best quit smoking apps in 2026", group: "Quit apps compared" },
+  { path: "/best-quit-smoking-apps", lastModified: "2026-12-03", label: "Best quit smoking apps in 2026", group: "Quit apps compared" },
   { path: "/quit-smoking-app-for-iphone", lastModified: "2026-11-02", label: "Best quit smoking app for iPhone", group: "Quit apps compared" },
   { path: "/quit-smoking-app-android", lastModified: OCT_2026, label: "Quit smoking apps for Android", group: "Quit apps compared" },
   { path: "/blou-vs-smoke-free", lastModified: OCT_2026, label: "Blou vs Smoke Free", group: "Quit apps compared" },

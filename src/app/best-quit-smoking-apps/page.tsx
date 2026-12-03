@@ -12,14 +12,18 @@ import { buildArticleJsonLd, buildMetadata } from "@/lib/seo";
 import { slugifyForSection } from "@/lib/slugify";
 import { AUTHOR, MEDICAL_REVIEWER } from "@/lib/site";
 
+const CHECKED = "December 3, 2026";
+const LINK =
+  "font-medium text-teal-800 underline decoration-teal-300 underline-offset-2 hover:text-teal-950";
+
 const PUBLISHED = "2026-03-10";
-const MODIFIED = "2026-10-13";
+const MODIFIED = "2026-12-03";
 const CAMPAIGN = "article_best-quit-smoking-apps";
 
 export const metadata: Metadata = buildMetadata({
   title: "Best quit smoking apps in 2026: honest comparison",
   description:
-    "An honest comparison of the best quit smoking apps in 2026: Blou, Smoke Free, QuitNow!, Quit Genius and Flamy, with platforms, pricing and trade-offs.",
+    "Honest comparison of the best quit smoking apps in 2026: Blou, Smoke Free, QuitNow, Quit Genius and Flamy. Price models and trade-offs, checked Dec 2026.",
   path: "/best-quit-smoking-apps",
   type: "article",
   publishedTime: PUBLISHED,
@@ -32,107 +36,174 @@ export const metadata: Metadata = buildMetadata({
   ],
 });
 
-const apps = [
+type App = {
+  name: string;
+  tagline: string;
+  platforms: string;
+  price: string;
+  method: string;
+  bestFor: string;
+  strengths: string[];
+  tradeOffs: string[];
+  listing?: { href: string; label: string };
+};
+
+const apps: App[] = [
   {
     name: "Blou",
-    tagline: "Visual recovery tracker — photo timeline, lung checks, SOS craving help",
-    platforms: "iPhone only",
-    price: "Subscription (free trial)",
+    tagline: "Photo timeline, lung checks and SOS craving help",
+    platforms: "iPhone only (iOS 17 or later)",
+    price: "Free trial, then a subscription. Cancel anytime in the App Store.",
+    method: "Visual recovery tracking",
     bestFor: "iPhone users who want to see their own recovery, not an average",
     strengths: [
-      "Photo timeline that shows your face changing over time",
-      "Lung (breath) checks that show your lungs getting stronger",
-      "SOS craving help the second a craving hits",
-      "Personal insights, with every milestone and smoke-free day on one visual timeline",
+      "Photo timeline that shows how your face changes over time",
+      "Lung (breath) checks you can repeat as you recover",
+      "SOS craving help the moment a craving hits",
+      "Every milestone and smoke-free day on one visual timeline",
     ],
     tradeOffs: [
-      "iPhone only — no Android version",
-      "Subscription app: nothing in the app works without an active subscription once the free trial ends",
-      "No built-in community forum",
+      "iPhone only. There is no Android app, only a waitlist.",
+      "Subscription after the free trial",
+      "No community chat, no human coach and no taper plan",
     ],
   },
   {
     name: "Smoke Free",
-    tagline: "Long-running tracker with NRT and missions",
-    platforms: "iOS, Android",
-    price: "Free + Pro",
-    bestFor: "People who want gamified missions",
+    tagline: "Tracker with many quit techniques and daily missions",
+    platforms: "iPhone and Apple Watch",
+    price: "Free to download with in-app purchases. The listing says core features have no ads.",
+    method: "Techniques, missions and craving notes",
+    bestFor: "People who like short daily tasks and a lot of techniques to try",
     strengths: [
-      "Wide platform support",
-      "Integrated NRT tracking",
+      "Over 40 quit techniques, per the listing",
+      "Tracks time quit, money saved and cigarettes not smoked",
+      "Craving notes and a map of where cravings happen",
+      "Optional expert advisor and chat with other quitters (Blitz your Quit add-on)",
     ],
     tradeOffs: [
-      "Dense UI for casual users",
-      "Some timelines lack explicit sources",
+      "Missions and the AI coach sit in the paid Pro tier",
+      "The listing shows many purchase options, from $0.99 to $209.99, so check what you are buying",
+      "The listing does not mention nicotine replacement tracking",
     ],
+    listing: {
+      href: "https://apps.apple.com/us/app/smoke-free-quit-smoking-now/id577767592",
+      label: "Smoke Free, App Store listing",
+    },
   },
   {
-    name: "QuitNow!",
-    tagline: "Community-forward quit tracker",
-    platforms: "iOS, Android",
-    price: "Free + Pro",
-    bestFor: "People motivated by peer support",
+    name: "QuitNow",
+    tagline: "Quit course, milestones and an ex-smokers chat",
+    platforms: "iPhone, iPad and Apple Watch",
+    price: "Free to download with in-app purchases. QuitNow PRO is listed at $5.49 as a subscription.",
+    method: "Step-by-step course plus community",
+    bestFor: "People who are motivated by talking with other quitters",
     strengths: [
-      "Active community forum",
-      "Localized across many languages",
+      "Step-by-step quit course and 80 milestones",
+      "Health indicators based on World Health Organization data",
+      "Ex-smokers chat and 28 languages",
     ],
     tradeOffs: [
-      "Dashboards feel dated",
-      "Interstitial ads in the free tier",
+      "The listing shows advertising and tracking data in its privacy details",
+      "Some PRO options are priced up to $34.99",
     ],
+    listing: {
+      href: "https://apps.apple.com/us/app/quitnow/id483994930",
+      label: "QuitNow, App Store listing",
+    },
   },
   {
     name: "Quit Genius",
-    tagline: "Clinical CBT program with coaches",
-    platforms: "iOS, Android",
-    price: "Paid / employer-sponsored",
-    bestFor: "People who want structured clinical support",
+    tagline: "Care team, medication support and an AI helper",
+    platforms: "iPhone and iPad",
+    price: "Free to download with in-app purchases ($8.99 to $149.99 listed). The listing does not say how often each is billed.",
+    method: "Clinician-supported program",
+    bestFor: "People who want a care specialist, or help with medication",
     strengths: [
-      "Human coaching and CBT curriculum",
-      "Often covered by US employers or insurers",
+      "One-on-one video calls with a care specialist",
+      "A prescriber joins when medication is part of your plan",
+      "Medication and nicotine replacement management with your care team",
     ],
     tradeOffs: [
-      "Higher price point",
-      "Access depends on employer/health plan",
+      "Costs are hard to predict from the listing",
+      "The developer says it may be no cost through an employer or health plan, so access depends on your coverage",
     ],
+    listing: {
+      href: "https://apps.apple.com/us/app/quit-genius-quit-smoking/id1234288038",
+      label: "Quit Genius, App Store listing",
+    },
   },
   {
     name: "Flamy",
-    tagline: "Gamified daily quit challenges",
-    platforms: "iOS, Android",
-    price: "Free + Pro",
-    bestFor: "People who respond to streak-style game mechanics",
+    tagline: "Quit on a date or taper slowly, with nicotine replacement tracking",
+    platforms: "iPhone and Apple Watch",
+    price: "Free to download. Flamy Plus is listed from $6.99 for 1 month and from $17.99 for 12 months.",
+    method: "Set date or gradual reduction plan",
+    bestFor: "People who want to cut down slowly, or who use patches or gum",
     strengths: [
-      "Lightweight daily check-ins",
-      "Simple onboarding",
+      "Quit on a set date or follow a personal taper plan",
+      "Tracks nicotine replacement products",
+      "Craving and slip logging, with SOS breathing and coping tools",
+      "Games and challenges with friends",
     ],
     tradeOffs: [
-      "Fewer evidence-linked timelines",
-      "Less detailed savings math",
+      "Some advanced features need Flamy Plus",
+      "No coach and no clinical care",
     ],
+    listing: {
+      href: "https://apps.apple.com/us/app/quit-smoking-smoke-free-flamy/id1462887052",
+      label: "Flamy, App Store listing",
+    },
   },
-] as const;
+];
+
+const situations = [
+  { need: "You have an iPhone and want to see your own recovery", pick: "Blou" },
+  { need: "You want to taper slowly or log patches and gum", pick: "Flamy" },
+  { need: "You want other quitters to talk to", pick: "QuitNow, or Smoke Free with its Blitz add-on" },
+  { need: "You want a care specialist or help with medication", pick: "Quit Genius" },
+  { need: "You like daily tasks and many techniques", pick: "Smoke Free" },
+];
+
+const SOURCES = [
+  { label: "Smoke Free: Quit Smoking Now, App Store listing", href: "https://apps.apple.com/us/app/smoke-free-quit-smoking-now/id577767592", publisher: `23 Ltd, checked ${CHECKED}` },
+  { label: "QuitNow, App Store listing", href: "https://apps.apple.com/us/app/quitnow/id483994930", publisher: `Fewlaps SL, checked ${CHECKED}` },
+  { label: "Quit Genius, App Store listing", href: "https://apps.apple.com/us/app/quit-genius-quit-smoking/id1234288038", publisher: `Pelago Health, checked ${CHECKED}` },
+  { label: "Flamy, App Store listing", href: "https://apps.apple.com/us/app/quit-smoking-smoke-free-flamy/id1462887052", publisher: `Offlinefirst LTD, checked ${CHECKED}` },
+  { label: "Can programmes delivered on mobile phones help people stop smoking?", href: "https://www.cochrane.org/evidence/CD006611_can-programmes-delivered-mobile-phones-help-people-stop-smoking", publisher: "Cochrane" },
+  { label: "Effectiveness of smartphone app-based interventions for smoking cessation: systematic review and meta-analysis", href: "https://www.jmir.org/2023/1/e43242/XML", publisher: "Journal of Medical Internet Research, 2023" },
+];
 
 const faqItems = [
   {
-    question: "Is there a truly free quit smoking app?",
+    question: "Can I quit smoking without paying for an app?",
     answer:
-      "Smoke Free and QuitNow! both offer free tiers that cover a day counter, cravings, and savings; their paid tiers add extras. Blou is not free: it is a subscription with a free trial. Quitting does not require a paid app.",
+      "Yes. Smoke Free, QuitNow, Quit Genius and Flamy cost nothing to download, and each sells upgrades through in-app purchases. Blou has a free trial, then a subscription, and you can cancel anytime in the App Store. You do not need a paid app to quit.",
   },
   {
     question: "Do quit smoking apps actually work?",
     answer:
-      "Research suggests app-based support modestly improves quit rates versus willpower alone, especially when combined with NRT or medication. Apps are not a substitute for quit medication — they are a way to make your plan visible and sticky.",
+      "The evidence is mixed. A Cochrane review found no clear proof that apps alone raise quit rates, though it had low confidence in that result. A 2023 meta-analysis found apps did better when paired with quit medication. Treat an app as support for your plan, and talk to a doctor or pharmacist about medication.",
   },
   {
     question: "Which quit smoking app is best for iPhone?",
     answer:
-      "For seeing your own recovery (photo timeline, lung checks, SOS craving help), Blou, which is a subscription with a free trial. For gamified missions, Smoke Free. For community, QuitNow!. All three are on the App Store; Smoke Free and QuitNow! have free tiers.",
+      "It depends on what you need. Blou fits people who want to see their own recovery. Flamy fits slow tapering and nicotine replacement tracking. QuitNow fits community. Quit Genius fits clinician support. All five apps here have App Store listings.",
   },
   {
-    question: "Is there a quit smoking app on Android?",
+    question: "Is there a quit smoking app for Android?",
     answer:
-      "Smoke Free and QuitNow! support Android today. Blou is iPhone-only for now, and there is no Android version yet.",
+      "Blou is iPhone only, and there is no Android app yet. We checked App Store listings for this page, not Google Play, so check each app's Google Play page before you count on it. Our Android guide covers the options.",
+  },
+  {
+    question: "Which quit app helps with vaping?",
+    answer:
+      "Blou supports quitting vaping as well as cigarettes. Flamy's release notes mention vaping support, and Quit Genius lists tobacco and nicotine use in its description. Check the listing for the exact features you need.",
+  },
+  {
+    question: "How much do quit smoking apps cost?",
+    answer:
+      "Prices vary a lot. On their App Store listings, QuitNow PRO is listed at $5.49 as a subscription, and Flamy Plus starts at $6.99 for 1 month. Smoke Free lists purchases from $0.99 to $209.99. Quit Genius lists $8.99 to $149.99 and may be covered by your employer or health plan. Blou has a free trial, then a subscription. Prices change, so confirm in the App Store.",
   },
 ] as const;
 
@@ -151,6 +222,7 @@ export default function BestQuitSmokingAppsPage() {
     dateModified: MODIFIED,
     author: { name: AUTHOR.name, url: AUTHOR.url },
     reviewer: { name: MEDICAL_REVIEWER.name, url: MEDICAL_REVIEWER.url },
+    citation: SOURCES.map((s) => ({ name: s.label, url: s.href, publisher: s.publisher })),
   });
 
   return (
@@ -169,11 +241,14 @@ export default function BestQuitSmokingAppsPage() {
         campaign={CAMPAIGN}
       >
         <p>
-          Short, honest comparison of five quit-smoking apps people actually
-          use. Blou is our app; we&apos;ve tried to judge it by the same criteria
-          as the others, and to be clear about when another app fits you better.
+          The best quit smoking app is the one that matches how you want to
+          quit. Here are five apps people use, compared by platform, price
+          model and method. Blou is our app. We judged it by the same criteria
+          as the others, and we say when another app fits you better.
         </p>
-        <p className="mt-2 text-sm">Updated October 2026.</p>
+        <p className="mt-2 text-sm">
+          Updated December 2026. App Store facts checked {CHECKED}.
+        </p>
       </ArticleHeader>
 
       <nav
@@ -183,152 +258,282 @@ export default function BestQuitSmokingAppsPage() {
         <span className="w-full text-xs font-semibold uppercase tracking-wide text-teal-700">
           Deep dives
         </span>
-        <Link
-          href="/blou-vs-flamy"
-          className="rounded-full border border-teal-200 px-3 py-1.5 text-teal-900 hover:bg-teal-50"
-        >
-          Blou vs Flamy
-        </Link>
-        <Link
-          href="/blou-vs-quit-genius"
-          className="rounded-full border border-teal-200 px-3 py-1.5 text-teal-900 hover:bg-teal-50"
-        >
-          Blou vs Quit Genius
-        </Link>
-        <Link
-          href="/quit-smoking-app-for-iphone"
-          className="rounded-full border border-teal-200 px-3 py-1.5 text-teal-900 hover:bg-teal-50"
-        >
-          iPhone apps
-        </Link>
-        <Link
-          href="/quit-smoking-app-android"
-          className="rounded-full border border-teal-200 px-3 py-1.5 text-teal-900 hover:bg-teal-50"
-        >
-          Android apps
-        </Link>
-        <Link
-          href="/nrt-and-quit-smoking-app"
-          className="rounded-full border border-teal-200 px-3 py-1.5 text-teal-900 hover:bg-teal-50"
-        >
-          NRT + app
-        </Link>
-        <Link
-          href="/first-week-quit-smoking"
-          className="rounded-full border border-teal-200 px-3 py-1.5 text-teal-900 hover:bg-teal-50"
-        >
-          Week 1 playbook
-        </Link>
-        <Link
-          href="/quit-smoking-on-a-budget"
-          className="rounded-full border border-teal-200 px-3 py-1.5 text-teal-900 hover:bg-teal-50"
-        >
-          Quit on a budget
-        </Link>
+        {[
+          ["/blou-vs-flamy", "Blou vs Flamy"],
+          ["/blou-vs-quit-genius", "Blou vs Quit Genius"],
+          ["/blou-vs-smoke-free", "Blou vs Smoke Free"],
+          ["/blou-vs-quitnow", "Blou vs QuitNow"],
+          ["/quit-smoking-app-for-iphone", "iPhone apps"],
+          ["/quit-smoking-app-android", "Android apps"],
+          ["/nrt-and-quit-smoking-app", "NRT + app"],
+          ["/first-week-quit-smoking", "Week 1 playbook"],
+          ["/quit-smoking-on-a-budget", "Quit on a budget"],
+        ].map(([href, label]) => (
+          <Link
+            key={href}
+            href={href}
+            className="rounded-full border border-teal-200 px-3 py-1.5 text-teal-900 hover:bg-teal-50"
+          >
+            {label}
+          </Link>
+        ))}
       </nav>
 
       <TableOfContents
         items={[
           { id: "quick-answer", label: "Quick answer" },
+          { id: "at-a-glance", label: "Compare at a glance" },
+          { id: "best-by-situation", label: "Best app by situation" },
           ...appReviewToc,
-          { id: "how-we-picked", label: "How we picked these" },
+          { id: "how-we-compared", label: "How we compared them" },
+          { id: "do-apps-work", label: "Do quit smoking apps work?" },
           { id: "faq", label: "Frequently asked questions" },
+          { id: "sources", label: "Sources" },
         ]}
       />
 
       <section id="quick-answer" className="scroll-mt-24">
         <QuickAnswerBox
-          answer="The best quit smoking app depends on how you quit: Blou for seeing your own recovery on iPhone, Smoke Free for cross-platform NRT tracking, QuitNow! for peer community, and Quit Genius for structured clinical support. Smoke Free and QuitNow! have free tiers; Blou is a subscription with a free trial; Quit Genius is usually paid or employer-sponsored."
+          answer="No single app is best for everyone. Pick Blou to see your own recovery on iPhone, Flamy to taper slowly or track nicotine replacement, QuitNow for an ex-smokers chat, Quit Genius for a care team and medication help, and Smoke Free for daily missions and many techniques."
           facts={[
-            "Blou is iPhone-only for now; there is no Android version yet.",
-            "Smoke Free and QuitNow! both offer free Android support with optional Pro tiers.",
-            "Quit Genius access is typically gated through employer or insurer benefits in the US.",
+            "Blou is iPhone only and has no Android app. It has a free trial, then a subscription.",
+            "The other four apps are free to download and sell upgrades through in-app purchases.",
+            "Apps work best next to a plan and, if you use it, quit medication.",
           ]}
         />
       </section>
 
-      <section className="space-y-6">
-        {apps.map((app) => (
-          <article
-            id={`app-${slugifyForSection(app.name)}`}
-            key={app.name}
-            className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
-          >
-            <div className="flex flex-wrap items-start justify-between gap-2">
-              <div>
-                <h2 className="text-xl font-semibold text-teal-950">
-                  {app.name}
-                </h2>
-                <p className="text-sm text-teal-900/80">{app.tagline}</p>
-              </div>
-              <div className="text-right text-xs text-ink-muted">
-                <p>{app.platforms}</p>
-                <p>{app.price}</p>
-              </div>
-            </div>
-            <p className="mt-3 text-sm text-teal-900/90">
-              <span className="font-medium text-teal-950">Best for:</span>{" "}
-              {app.bestFor}
-            </p>
-            <div className="mt-4 grid gap-4 md:grid-cols-2">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wide text-teal-700">
-                  Strengths
-                </p>
-                <ul className="mt-2 space-y-1 text-sm text-teal-900/90">
-                  {app.strengths.map((s) => (
-                    <li key={s} className="flex gap-2">
-                      <span aria-hidden className="mt-1 text-teal-600">+</span>
-                      <span>{s}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-wide text-teal-700">
-                  Trade-offs
-                </p>
-                <ul className="mt-2 space-y-1 text-sm text-teal-900/90">
-                  {app.tradeOffs.map((s) => (
-                    <li key={s} className="flex gap-2">
-                      <span aria-hidden className="mt-1 text-amber-500">−</span>
-                      <span>{s}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </article>
-        ))}
-      </section>
-
-      <InlineAppCta campaign={CAMPAIGN}>
-        If Blou&apos;s approach fits you, it gives you a photo timeline, lung
-        checks and SOS craving help on iPhone, with every milestone on one
-        visual timeline.
-      </InlineAppCta>
-
       <section
-        id="how-we-picked"
+        id="at-a-glance"
         className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
       >
         <h2 className="text-xl font-semibold text-teal-950">
-          How we picked these
+          Compare at a glance
+        </h2>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[640px] text-left text-sm text-teal-900/90">
+            <thead>
+              <tr className="border-b border-teal-200 text-xs uppercase tracking-wide text-teal-700">
+                <th className="py-2 pr-3">App</th>
+                <th className="py-2 pr-3">On the App Store</th>
+                <th className="py-2 pr-3">Price model</th>
+                <th className="py-2 pr-3">Method</th>
+                <th className="py-2">Best for</th>
+              </tr>
+            </thead>
+            <tbody>
+              {apps.map((app) => (
+                <tr key={app.name} className="border-b border-teal-100 align-top">
+                  <th scope="row" className="py-3 pr-3 font-semibold text-teal-950">
+                    <a href={`#app-${slugifyForSection(app.name)}`} className={LINK}>
+                      {app.name}
+                    </a>
+                  </th>
+                  <td className="py-3 pr-3">{app.platforms}</td>
+                  <td className="py-3 pr-3">{app.price}</td>
+                  <td className="py-3 pr-3">{app.method}</td>
+                  <td className="py-3">{app.bestFor}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 text-xs leading-5 text-ink-muted">
+          Facts come from each app&apos;s US App Store listing, checked{" "}
+          {CHECKED}. We did not check Google Play. Prices and features change,
+          so confirm on the listing before you buy.
+        </p>
+      </section>
+
+      <section
+        id="best-by-situation"
+        className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
+      >
+        <h2 className="text-xl font-semibold text-teal-950">
+          Best quit smoking app by situation
+        </h2>
+        <p className="mt-2 text-sm leading-7 text-teal-900/90">
+          Start with what you need. The list is not a ranking.
+        </p>
+        <ul className="mt-4 space-y-2 text-sm leading-7 text-teal-900/90">
+          {situations.map((x) => (
+            <li key={x.need} className="flex gap-2">
+              <span aria-hidden className="mt-1 text-teal-600">•</span>
+              <span>
+                <span className="font-medium text-teal-950">{x.need}:</span>{" "}
+                {x.pick}.
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="space-y-6">
+        {apps.map((app, i) => (
+          <div key={app.name} className="space-y-6">
+            <article
+              id={`app-${slugifyForSection(app.name)}`}
+              className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
+            >
+              <div className="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h2 className="text-xl font-semibold text-teal-950">
+                    {app.name}
+                  </h2>
+                  <p className="text-sm text-teal-900/80">{app.tagline}</p>
+                </div>
+                <div className="max-w-xs text-right text-xs text-ink-muted">
+                  <p>{app.platforms}</p>
+                  <p>{app.price}</p>
+                </div>
+              </div>
+              <p className="mt-3 text-sm text-teal-900/90">
+                <span className="font-medium text-teal-950">Best for:</span>{" "}
+                {app.bestFor}
+              </p>
+              <div className="mt-4 grid gap-4 md:grid-cols-2">
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-teal-700">
+                    Strengths
+                  </p>
+                  <ul className="mt-2 space-y-1 text-sm text-teal-900/90">
+                    {app.strengths.map((t) => (
+                      <li key={t} className="flex gap-2">
+                        <span aria-hidden className="mt-1 text-teal-600">+</span>
+                        <span>{t}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-teal-700">
+                    Trade-offs
+                  </p>
+                  <ul className="mt-2 space-y-1 text-sm text-teal-900/90">
+                    {app.tradeOffs.map((t) => (
+                      <li key={t} className="flex gap-2">
+                        <span aria-hidden className="mt-1 text-amber-500">−</span>
+                        <span>{t}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+              {app.listing ? (
+                <p className="mt-4 text-xs text-ink-muted">
+                  Source:{" "}
+                  <a
+                    className={LINK}
+                    href={app.listing.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {app.listing.label}
+                  </a>
+                  , checked {CHECKED}.
+                </p>
+              ) : null}
+            </article>
+            {i === 0 ? (
+              <InlineAppCta campaign={CAMPAIGN}>
+                If Blou&apos;s approach fits you, it gives you a photo timeline,
+                lung checks and SOS craving help on iPhone, with every milestone
+                on one visual timeline.
+              </InlineAppCta>
+            ) : null}
+          </div>
+        ))}
+      </section>
+
+      <section
+        id="how-we-compared"
+        className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
+      >
+        <h2 className="text-xl font-semibold text-teal-950">
+          How we compared them
         </h2>
         <ul className="mt-4 space-y-2 text-sm leading-7 text-teal-900/90">
-          <li className="flex gap-2"><span aria-hidden className="mt-1 text-teal-600">•</span><span>Available in English with an active development cadence in 2025–2026.</span></li>
-          <li className="flex gap-2"><span aria-hidden className="mt-1 text-teal-600">•</span><span>Tracks smoke-free days and at least one of: money saved, craving support, health milestones.</span></li>
-          <li className="flex gap-2"><span aria-hidden className="mt-1 text-teal-600">•</span><span>Clear pricing shown before you commit (free tier, trial, or subscription stated up front).</span></li>
-          <li className="flex gap-2"><span aria-hidden className="mt-1 text-teal-600">•</span><span>Has a public App Store or Google Play listing you can check before installing.</span></li>
+          <li className="flex gap-2"><span aria-hidden className="mt-1 text-teal-600">•</span><span>Platform: the devices each App Store listing shows.</span></li>
+          <li className="flex gap-2"><span aria-hidden className="mt-1 text-teal-600">•</span><span>Price model: what the listing says you pay, and what sits behind in-app purchases.</span></li>
+          <li className="flex gap-2"><span aria-hidden className="mt-1 text-teal-600">•</span><span>Method: how the app helps you quit, such as a course, a taper plan, a care team or visual tracking.</span></li>
+          <li className="flex gap-2"><span aria-hidden className="mt-1 text-teal-600">•</span><span>Trade-offs: one or more real drawbacks for every app, Blou included.</span></li>
         </ul>
-        <p className="mt-4 text-xs leading-5 text-ink-muted">
-          This page is updated as apps change. Last editorial review:{" "}
-          {MODIFIED}.
+        <p className="mt-4 text-sm leading-7 text-teal-900/90">
+          We read each listing. We did not run a lab test of every app, and we
+          do not quote star ratings or review counts, because they change
+          often. This page is reviewed again when apps change. Last review:{" "}
+          {CHECKED}.
+        </p>
+      </section>
+
+      <section
+        id="do-apps-work"
+        className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
+      >
+        <h2 className="text-xl font-semibold text-teal-950">
+          Do quit smoking apps work?
+        </h2>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          The research is mixed. A{" "}
+          <a
+            className={LINK}
+            href={SOURCES[4].href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Cochrane review
+          </a>{" "}
+          found no clear evidence that smartphone apps raise quit rates, and it
+          had low confidence in that result. A{" "}
+          <a
+            className={LINK}
+            href={SOURCES[5].href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            2023 meta-analysis
+          </a>{" "}
+          did not support apps used alone, but found better quit rates when an
+          app was paired with medication.
+        </p>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          So use an app to track your plan and ride out cravings. Ask a doctor
+          or pharmacist about patches, gum or prescription options too. Our{" "}
+          <Link href="/quit-smoking-medication" className={LINK}>
+            quit smoking medication guide
+          </Link>{" "}
+          and{" "}
+          <Link href="/nrt-and-quit-smoking-app" className={LINK}>
+            NRT and app guide
+          </Link>{" "}
+          explain how they fit together.
         </p>
       </section>
 
       <section id="faq" className="scroll-mt-24">
         <FaqSection items={faqItems} />
+      </section>
+
+      <section
+        id="sources"
+        className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
+      >
+        <h2 className="text-xl font-semibold text-teal-950">Sources</h2>
+        <ul className="mt-4 space-y-2 text-sm leading-6 text-teal-900/90">
+          {SOURCES.map((s) => (
+            <li key={s.href}>
+              <a
+                className="underline decoration-teal-400 underline-offset-4"
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {s.label}
+              </a>{" "}
+              <span className="text-ink-muted">· {s.publisher}</span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <EndAppCta
