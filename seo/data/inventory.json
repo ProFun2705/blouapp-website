@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T10:13:27.809Z",
+  "generatedAt": "2026-12-03T13:16:32.473Z",
   "gscWindow": {
-    "start": "2026-11-01",
-    "end": "2026-11-28"
+    "start": "2026-11-03",
+    "end": "2026-11-30"
   },
   "amplitudeWindow": {
-    "start": "2026-09-02",
-    "end": "2026-11-30"
+    "start": "2026-11-05",
+    "end": "2026-12-02"
   },
   "counts": {
     "hub": 2,
@@ -187,13 +187,13 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 925,
+        "impressions": 1023,
         "ctr": 0,
-        "position": 31.8,
+        "position": 32,
         "prev": {
           "clicks": 0,
           "impressions": 9,
@@ -202,16 +202,16 @@
         },
         "topQueries": [
           {
-            "query": "nicotine withdrawal timeline",
-            "impressions": 53,
-            "clicks": 0,
-            "position": 65.8
-          },
-          {
             "query": "how long does it take to quit smoking?",
-            "impressions": 52,
+            "impressions": 60,
             "clicks": 0,
             "position": 8.4
+          },
+          {
+            "query": "nicotine withdrawal timeline",
+            "impressions": 59,
+            "clicks": 0,
+            "position": 67
           },
           {
             "query": "how long does nicotine withdrawal last",
@@ -227,15 +227,15 @@
           },
           {
             "query": "stop smoking benefits timeline",
-            "impressions": 17,
+            "impressions": 20,
             "clicks": 0,
-            "position": 18.7
+            "position": 17.8
           },
           {
             "query": "how long does it take to quit vaping",
-            "impressions": 15,
+            "impressions": 16,
             "clicks": 0,
-            "position": 34.9
+            "position": 33.8
           },
           {
             "query": "quitting vaping timeline",
@@ -244,33 +244,27 @@
             "position": 22.9
           },
           {
-            "query": "how long for nicotine withdrawal",
+            "query": "benefits of not smoking timeline",
             "impressions": 13,
             "clicks": 0,
-            "position": 82.1
+            "position": 14.3
           },
           {
             "query": "hoe lang duurt benauwdheid na stoppen met roken",
-            "impressions": 12,
+            "impressions": 13,
             "clicks": 0,
             "position": 23.3
           },
           {
-            "query": "benefits of not smoking timeline",
-            "impressions": 11,
+            "query": "how long for nicotine withdrawal",
+            "impressions": 13,
             "clicks": 0,
-            "position": 15.9
+            "position": 82.1
           }
         ]
       },
-      "amplitude": {
-        "page": "/guides",
-        "views": 4,
-        "appStoreClicks": 1,
-        "toolInputs": 0,
-        "clickRate": 0.25
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -329,90 +323,84 @@
       "suppressUntil": "2026-11-18",
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 808,
+        "impressions": 850,
         "ctr": 0,
-        "position": 57.9,
+        "position": 60.4,
         "prev": {
           "clicks": 0,
-          "impressions": 468,
+          "impressions": 512,
           "ctr": 0,
-          "position": 51.4
+          "position": 51.1
         },
         "topQueries": [
           {
             "query": "pack year calculator",
-            "impressions": 53,
+            "impressions": 54,
             "clicks": 0,
-            "position": 46.5
+            "position": 47.2
           },
           {
             "query": "pack years",
             "impressions": 43,
             "clicks": 0,
-            "position": 74.6
+            "position": 75.5
           },
           {
             "query": "smoking pack years",
             "impressions": 42,
             "clicks": 0,
-            "position": 73.8
+            "position": 74
           },
           {
             "query": "pack year",
-            "impressions": 38,
+            "impressions": 37,
             "clicks": 0,
-            "position": 73.9
+            "position": 76.2
           },
           {
             "query": "how to work out pack years",
             "impressions": 35,
             "clicks": 0,
-            "position": 55.1
+            "position": 56.2
+          },
+          {
+            "query": "pack year history",
+            "impressions": 34,
+            "clicks": 0,
+            "position": 61.6
           },
           {
             "query": "how to calculate pack years",
             "impressions": 33,
             "clicks": 0,
-            "position": 61.9
+            "position": 63.9
           },
           {
-            "query": "pack year history",
+            "query": "pack year history calculator",
             "impressions": 32,
             "clicks": 0,
-            "position": 59.3
-          },
-          {
-            "query": "pack years smoking calculator",
-            "impressions": 32,
-            "clicks": 0,
-            "position": 45.5
+            "position": 44.2
           },
           {
             "query": "smoking pack years calculator",
             "impressions": 32,
             "clicks": 0,
-            "position": 45.4
+            "position": 47.7
           },
           {
-            "query": "pack year history calculator",
+            "query": "pack years smoking calculator",
             "impressions": 31,
             "clicks": 0,
-            "position": 42.5
+            "position": 48.8
           }
         ]
       },
-      "amplitude": {
-        "page": "/tools/pack-year-calculator",
-        "views": 2,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -481,90 +469,84 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 1,
-        "impressions": 570,
-        "ctr": 0.0018,
-        "position": 61.6,
+        "impressions": 581,
+        "ctr": 0.0017,
+        "position": 64.3,
         "prev": {
           "clicks": 0,
-          "impressions": 309,
+          "impressions": 343,
           "ctr": 0,
-          "position": 60
+          "position": 58.3
         },
         "topQueries": [
           {
             "query": "quit smoking timeline",
-            "impressions": 98,
+            "impressions": 96,
             "clicks": 0,
-            "position": 80
+            "position": 80.4
           },
           {
             "query": "quitting smoking timeline",
-            "impressions": 60,
+            "impressions": 64,
             "clicks": 0,
-            "position": 83.4
+            "position": 83.8
           },
           {
             "query": "stop smoking timeline",
-            "impressions": 50,
+            "impressions": 48,
             "clicks": 0,
-            "position": 80.9
+            "position": 81.6
           },
           {
             "query": "giving up smoking timeline",
             "impressions": 22,
             "clicks": 0,
-            "position": 89.6
-          },
-          {
-            "query": "stop smoking timetable",
-            "impressions": 19,
-            "clicks": 0,
-            "position": 84.3
+            "position": 90
           },
           {
             "query": "quitting cigarettes timeline",
-            "impressions": 18,
+            "impressions": 21,
             "clicks": 0,
-            "position": 82.8
+            "position": 83.4
+          },
+          {
+            "query": "stop smoking timetable",
+            "impressions": 20,
+            "clicks": 0,
+            "position": 85
           },
           {
             "query": "smoking cessation timeline",
-            "impressions": 9,
+            "impressions": 11,
             "clicks": 0,
-            "position": 80
+            "position": 80.1
           },
           {
             "query": "stopping smoking timeline",
-            "impressions": 7,
+            "impressions": 8,
             "clicks": 0,
-            "position": 78.9
+            "position": 79.4
           },
           {
             "query": "quit smoking timetable",
-            "impressions": 6,
+            "impressions": 7,
             "clicks": 0,
-            "position": 85.5
+            "position": 84
           },
           {
-            "query": "smoking cessation benefits timetable",
+            "query": "no smoking timeline",
             "impressions": 6,
             "clicks": 0,
-            "position": 90.3
+            "position": 68.2
           }
         ]
       },
-      "amplitude": {
-        "page": "/quit-smoking-timeline",
-        "views": 2,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -621,17 +603,17 @@
       "suppressUntil": "2026-12-18",
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 2,
-        "impressions": 465,
-        "ctr": 0.0043,
+        "impressions": 456,
+        "ctr": 0.0044,
         "position": 8.2,
         "prev": {
           "clicks": 1,
-          "impressions": 612,
-          "ctr": 0.0016,
+          "impressions": 606,
+          "ctr": 0.0017,
           "position": 8.5
         },
         "topQueries": [
@@ -662,7 +644,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "low-ctr"
       ]
@@ -718,20 +700,26 @@
       "suppressUntil": "2026-12-09",
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
-        "clicks": 2,
-        "impressions": 422,
-        "ctr": 0.0047,
-        "position": 21.6,
+        "clicks": 1,
+        "impressions": 413,
+        "ctr": 0.0024,
+        "position": 22.1,
         "prev": {
-          "clicks": 2,
-          "impressions": 196,
-          "ctr": 0.0102,
-          "position": 16.9
+          "clicks": 3,
+          "impressions": 216,
+          "ctr": 0.0139,
+          "position": 17.9
         },
         "topQueries": [
+          {
+            "query": "what happens to your body after a month of quitting smoking?",
+            "impressions": 53,
+            "clicks": 0,
+            "position": 9.1
+          },
           {
             "query": "what happens to your body after quitting smoking?",
             "impressions": 53,
@@ -739,22 +727,16 @@
             "position": 8.1
           },
           {
-            "query": "what happens to your body after a month of quitting smoking?",
-            "impressions": 51,
-            "clicks": 0,
-            "position": 9.1
-          },
-          {
             "query": "3 weeks smoke free",
-            "impressions": 41,
+            "impressions": 37,
             "clicks": 0,
-            "position": 21.3
+            "position": 21.5
           },
           {
             "query": "3 weeks not smoking",
-            "impressions": 18,
+            "impressions": 17,
             "clicks": 0,
-            "position": 17.3
+            "position": 17.9
           },
           {
             "query": "3 weeks no smoking",
@@ -781,27 +763,149 @@
             "position": 37
           },
           {
-            "query": "quit smoking timeline",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 48.5
-          },
-          {
             "query": "smoking withdrawal timeline",
             "impressions": 6,
             "clicks": 0,
             "position": 77.3
+          },
+          {
+            "query": "how long does it take to quit smoking?",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 7.2
           }
         ]
       },
-      "amplitude": {
-        "page": "/guides/what-happens-after-3-weeks",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": [
+        "page-2"
+      ]
+    },
+    {
+      "url": "/guides/what-happens-after-2-months",
+      "section": "guide",
+      "source": "src/lib/blouGuides.ts",
+      "status": "live",
+      "title": "2 months without smoking: what happens to your body | Blou",
+      "description": "2 months without smoking: withdrawal is behind most people, breathing and circulation are improving, and mood often lifts. What has changed, what to watch.",
+      "h1": "2 months without smoking: what happens to your body",
+      "keywordsMeta": [
+        "2 months without smoking",
+        "quit smoking",
+        "nicotine withdrawal",
+        "after 2 months"
+      ],
+      "published": "2026-10-15",
+      "modified": "2026-10-15",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "WebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 1115,
+      "faqCount": 3,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/guides",
+        "/go/app",
+        "/guides/what-happens-after-1-month",
+        "/guides/what-happens-after-3-months",
+        "/guides/cough",
+        "/quit-smoking-without-gaining-weight",
+        "/quit-smoking-timeline",
+        "/tools"
+      ],
+      "linkedFrom": 5,
+      "primaryKeyword": "2 months without smoking",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 315,
+        "ctr": 0,
+        "position": 22.5,
+        "prev": null,
+        "topQueries": [
+          {
+            "query": "how long does it take to quit smoking?",
+            "impressions": 109,
+            "clicks": 0,
+            "position": 9.1
+          },
+          {
+            "query": "what happens to your body after quitting smoking?",
+            "impressions": 10,
+            "clicks": 0,
+            "position": 9.2
+          },
+          {
+            "query": "how long does it take to quit smoking",
+            "impressions": 9,
+            "clicks": 0,
+            "position": 22.9
+          },
+          {
+            "query": "quitting snus timeline",
+            "impressions": 9,
+            "clicks": 0,
+            "position": 25.7
+          },
+          {
+            "query": "what happens when you quit smoking",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 28.3
+          },
+          {
+            "query": "nicotine withdrawal symptoms timeline",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 73.4
+          },
+          {
+            "query": "quitting smoking timeline 1 week",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 16.8
+          },
+          {
+            "query": "how long for nicotine withdrawal",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 97
+          },
+          {
+            "query": "day 5 of not smoking",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 29.7
+          },
+          {
+            "query": "how long does nicotine withdrawal last?",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 5.3
+          }
+        ]
       },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": [
         "page-2"
       ]
@@ -857,25 +961,25 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 268,
+        "impressions": 262,
         "ctr": 0,
-        "position": 10.1,
+        "position": 10.3,
         "prev": {
           "clicks": 0,
-          "impressions": 64,
+          "impressions": 75,
           "ctr": 0,
-          "position": 15.9
+          "position": 16.7
         },
         "topQueries": [
           {
             "query": "2 days without smoking",
-            "impressions": 24,
+            "impressions": 23,
             "clicks": 0,
-            "position": 3.8
+            "position": 3.6
           },
           {
             "query": "2 days smoke free",
@@ -909,7 +1013,7 @@
           },
           {
             "query": "quit smoking day 2",
-            "impressions": 11,
+            "impressions": 10,
             "clicks": 0,
             "position": 79.1
           },
@@ -920,151 +1024,23 @@
             "position": 1
           },
           {
-            "query": "day 2 no smoking",
-            "impressions": 5,
-            "clicks": 0,
-            "position": 24.4
-          },
-          {
             "query": "day 2 of not smoking",
             "impressions": 5,
             "clicks": 0,
             "position": 61.4
-          }
-        ]
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": [
-        "low-ctr",
-        "page-2"
-      ]
-    },
-    {
-      "url": "/guides/what-happens-after-2-months",
-      "section": "guide",
-      "source": "src/lib/blouGuides.ts",
-      "status": "live",
-      "title": "2 months without smoking: what happens to your body | Blou",
-      "description": "2 months without smoking: withdrawal is behind most people, breathing and circulation are improving, and mood often lifts. What has changed, what to watch.",
-      "h1": "2 months without smoking: what happens to your body",
-      "keywordsMeta": [
-        "2 months without smoking",
-        "quit smoking",
-        "nicotine withdrawal",
-        "after 2 months"
-      ],
-      "published": "2026-10-15",
-      "modified": "2026-10-15",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "WebPage",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 1115,
-      "faqCount": 3,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/guides",
-        "/go/app",
-        "/guides/what-happens-after-1-month",
-        "/guides/what-happens-after-3-months",
-        "/guides/cough",
-        "/quit-smoking-without-gaining-weight",
-        "/quit-smoking-timeline",
-        "/tools"
-      ],
-      "linkedFrom": 5,
-      "primaryKeyword": "2 months without smoking",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 266,
-        "ctr": 0,
-        "position": 23.3,
-        "prev": null,
-        "topQueries": [
-          {
-            "query": "how long does it take to quit smoking?",
-            "impressions": 81,
-            "clicks": 0,
-            "position": 9.2
           },
           {
-            "query": "what happens to your body after quitting smoking?",
-            "impressions": 10,
-            "clicks": 0,
-            "position": 9.2
-          },
-          {
-            "query": "quitting snus timeline",
-            "impressions": 9,
-            "clicks": 0,
-            "position": 25.7
-          },
-          {
-            "query": "how long does it take to quit smoking",
-            "impressions": 7,
-            "clicks": 0,
-            "position": 27.1
-          },
-          {
-            "query": "quitting smoking timeline 1 week",
+            "query": "day two no smoking",
             "impressions": 5,
             "clicks": 0,
-            "position": 16.8
-          },
-          {
-            "query": "how long for nicotine withdrawal",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 97
-          },
-          {
-            "query": "what happens when you quit smoking",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 39.5
-          },
-          {
-            "query": "day 5 of not smoking",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 29.7
-          },
-          {
-            "query": "how long does nicotine withdrawal last?",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 5.3
-          },
-          {
-            "query": "nicotine withdrawal symptoms timeline",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 63
+            "position": 19
           }
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
+        "low-ctr",
         "page-2"
       ]
     },
@@ -1118,18 +1094,18 @@
       "suppressUntil": "2026-12-07",
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 251,
+        "impressions": 246,
         "ctr": 0,
-        "position": 10.1,
+        "position": 11.8,
         "prev": {
           "clicks": 0,
-          "impressions": 89,
+          "impressions": 107,
           "ctr": 0,
-          "position": 11.2
+          "position": 11
         },
         "topQueries": [
           {
@@ -1151,28 +1127,28 @@
             "position": 6.6
           },
           {
+            "query": "death row vs zyn",
+            "impressions": 11,
+            "clicks": 0,
+            "position": 15.9
+          },
+          {
             "query": "is zyn safer than cigarettes?",
             "impressions": 11,
             "clicks": 0,
             "position": 1.9
           },
           {
-            "query": "death row vs zyn",
-            "impressions": 8,
+            "query": "zyn vs cigarettes",
+            "impressions": 10,
             "clicks": 0,
-            "position": 15
+            "position": 24.8
           },
           {
             "query": "is zyn healthier than smoking?",
             "impressions": 8,
             "clicks": 0,
             "position": 3.5
-          },
-          {
-            "query": "zyn vs cigarettes",
-            "impressions": 8,
-            "clicks": 0,
-            "position": 25.3
           },
           {
             "query": "is zyn as bad as smoking?",
@@ -1195,7 +1171,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "low-ctr",
         "page-2"
@@ -1256,61 +1232,61 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 234,
+        "impressions": 230,
         "ctr": 0,
-        "position": 63.4,
+        "position": 62.5,
         "prev": {
           "clicks": 0,
-          "impressions": 263,
+          "impressions": 297,
           "ctr": 0,
-          "position": 62.9
+          "position": 63.7
         },
         "topQueries": [
           {
             "query": "zyn quit smoking",
-            "impressions": 24,
+            "impressions": 23,
             "clicks": 0,
-            "position": 63.1
+            "position": 63.9
           },
           {
             "query": "how to taper off zyn",
-            "impressions": 23,
+            "impressions": 21,
             "clicks": 0,
-            "position": 61
+            "position": 60.5
           },
           {
             "query": "how to quit zyn",
-            "impressions": 18,
+            "impressions": 17,
             "clicks": 0,
-            "position": 80.1
-          },
-          {
-            "query": "how to quit nicotine pouches",
-            "impressions": 12,
-            "clicks": 0,
-            "position": 89.6
+            "position": 75.5
           },
           {
             "query": "best way to quit zyns",
-            "impressions": 11,
+            "impressions": 14,
             "clicks": 0,
-            "position": 63.3
+            "position": 65.5
+          },
+          {
+            "query": "how to quit nicotine pouches",
+            "impressions": 13,
+            "clicks": 0,
+            "position": 87.7
           },
           {
             "query": "how to quit zyn cold turkey",
             "impressions": 11,
             "clicks": 0,
-            "position": 73.5
+            "position": 76.7
           },
           {
             "query": "best way to quit zyn",
-            "impressions": 10,
+            "impressions": 9,
             "clicks": 0,
-            "position": 65.1
+            "position": 67.2
           },
           {
             "query": "quitting nicotine pouches",
@@ -1320,26 +1296,20 @@
           },
           {
             "query": "quitting zyn",
-            "impressions": 8,
-            "clicks": 0,
-            "position": 63.1
-          },
-          {
-            "query": "easiest way to quit zyn",
             "impressions": 7,
             "clicks": 0,
-            "position": 69
+            "position": 62.7
+          },
+          {
+            "query": "best way to quit nicotine pouches",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 69.5
           }
         ]
       },
-      "amplitude": {
-        "page": "/quit-zyn",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -1386,31 +1356,31 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 2,
-        "impressions": 217,
-        "ctr": 0.0092,
-        "position": 6.2,
+        "impressions": 172,
+        "ctr": 0.0116,
+        "position": 6.6,
         "prev": {
           "clicks": 0,
-          "impressions": 227,
+          "impressions": 269,
           "ctr": 0,
-          "position": 6.9
+          "position": 6.6
         },
         "topQueries": [
           {
-            "query": "how much is 52 packs of cigarettes in indonesia",
-            "impressions": 16,
+            "query": "how much is a pack of cigarettes in indonesia",
+            "impressions": 9,
             "clicks": 0,
-            "position": 4.2
+            "position": 6.2
           },
           {
-            "query": "how much is a pack of cigarettes in indonesia",
-            "impressions": 14,
+            "query": "how much is 52 packs of cigarettes in indonesia",
+            "impressions": 8,
             "clicks": 0,
-            "position": 5.9
+            "position": 4.5
           },
           {
             "query": "indonesia cigarette price",
@@ -1437,12 +1407,6 @@
             "position": 9
           },
           {
-            "query": "how much is one cigarette",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 1
-          },
-          {
             "query": "indonesia cigarettes price",
             "impressions": 1,
             "clicks": 0,
@@ -1457,7 +1421,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "low-ctr"
       ]
@@ -1514,18 +1478,18 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
-        "clicks": 3,
-        "impressions": 181,
-        "ctr": 0.0166,
-        "position": 8.9,
+        "clicks": 4,
+        "impressions": 158,
+        "ctr": 0.0253,
+        "position": 9.5,
         "prev": {
           "clicks": 2,
-          "impressions": 254,
-          "ctr": 0.0079,
-          "position": 7.4
+          "impressions": 262,
+          "ctr": 0.0076,
+          "position": 7.2
         },
         "topQueries": [
           {
@@ -1592,12 +1556,12 @@
       },
       "amplitude": {
         "page": "/guides/joint-pain",
-        "views": 3,
+        "views": 2,
         "appStoreClicks": 0,
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -1651,49 +1615,49 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 2,
-        "impressions": 169,
-        "ctr": 0.0118,
-        "position": 49.2,
+        "impressions": 156,
+        "ctr": 0.0128,
+        "position": 53.2,
         "prev": {
-          "clicks": 3,
-          "impressions": 188,
-          "ctr": 0.016,
-          "position": 45.8
+          "clicks": 1,
+          "impressions": 196,
+          "ctr": 0.0051,
+          "position": 44.4
         },
         "topQueries": [
           {
             "query": "the best quit smoking app",
-            "impressions": 45,
+            "impressions": 41,
             "clicks": 0,
-            "position": 67.3
-          },
-          {
-            "query": "pouchbuddy alternatives",
-            "impressions": 23,
-            "clicks": 0,
-            "position": 6.1
+            "position": 69
           },
           {
             "query": "best quit smoking app",
-            "impressions": 18,
+            "impressions": 20,
             "clicks": 0,
-            "position": 71.1
+            "position": 71
           },
           {
-            "query": "quit smoking apps",
-            "impressions": 11,
+            "query": "pouchbuddy alternatives",
+            "impressions": 17,
             "clicks": 0,
-            "position": 54.8
+            "position": 6.2
           },
           {
             "query": "smoking cessation apps",
-            "impressions": 10,
+            "impressions": 9,
             "clicks": 0,
-            "position": 65
+            "position": 65.9
+          },
+          {
+            "query": "quit smoking apps",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 63.8
           },
           {
             "query": "quit smoking app",
@@ -1702,16 +1666,16 @@
             "position": 68
           },
           {
+            "query": "best quit smoking app 2019",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 72.3
+          },
+          {
             "query": "good quit smoking apps",
             "impressions": 3,
             "clicks": 0,
-            "position": 58.7
-          },
-          {
-            "query": "what is the best quit smoking app",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 65.3
+            "position": 61.7
           },
           {
             "query": "best apps for quitting smoking",
@@ -1727,819 +1691,8 @@
           }
         ]
       },
-      "amplitude": {
-        "page": "/best-quit-smoking-apps",
-        "views": 7,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/calculators/united-kingdom",
-      "section": "tool",
-      "source": "src/lib/countryData.ts",
-      "status": "live",
-      "title": "Cost of smoking in the United Kingdom: calculator | Blou",
-      "description": "What smoking costs in the United Kingdom at the local pack price (16 GBP), and what quitting saves from 1 day to 10 years.",
-      "h1": "Quit smoking money saved calculator (United Kingdom)",
-      "keywordsMeta": [
-        "quit smoking calculator United Kingdom",
-        "cigarette pack price United Kingdom",
-        "money saved quitting smoking",
-        "smoking cost calculator"
-      ],
-      "published": null,
-      "modified": null,
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 637,
-      "faqCount": 4,
-      "appStoreCtas": 2,
-      "internalLinksOut": [
-        "/",
-        "/calculators",
-        "/go/app",
-        "/tools/money-saved",
-        "/how-to-quit-smoking"
-      ],
-      "linkedFrom": 3,
-      "primaryKeyword": "quit smoking calculator United Kingdom",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 109,
-        "ctr": 0,
-        "position": 33.5,
-        "prev": {
-          "clicks": 0,
-          "impressions": 59,
-          "ctr": 0,
-          "position": 31.4
-        },
-        "topQueries": [
-          {
-            "query": "quit smoking calculator",
-            "impressions": 21,
-            "clicks": 0,
-            "position": 44.7
-          },
-          {
-            "query": "cost of cigarettes",
-            "impressions": 9,
-            "clicks": 0,
-            "position": 24.8
-          },
-          {
-            "query": "smoking calculator",
-            "impressions": 9,
-            "clicks": 0,
-            "position": 46
-          },
-          {
-            "query": "how much does smoking cost",
-            "impressions": 8,
-            "clicks": 0,
-            "position": 84.9
-          },
-          {
-            "query": "smoking cost calculator",
-            "impressions": 5,
-            "clicks": 0,
-            "position": 27.6
-          },
-          {
-            "query": "cost of smoking",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 78
-          },
-          {
-            "query": "how much do cigarettes cost uk",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 18.7
-          },
-          {
-            "query": "how much are cigarettes in the uk",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 25
-          },
-          {
-            "query": "pack year history calculator",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 34.5
-          },
-          {
-            "query": "smoking cost",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 79.5
-          }
-        ]
-      },
-      "amplitude": {
-        "page": "/calculators/united-kingdom",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/guides/night-sweats",
-      "section": "guide",
-      "source": "src/lib/blouGuides.ts",
-      "status": "live",
-      "title": "How long do night sweats last after quitting smoking? | Blou",
-      "description": "Treat night sweats as context plus pattern: occasional early episodes that shrink as sleep returns often fit withdrawal. Fever, cachexia, months of drenching, or daytime sweats need clinicians—not guesses.",
-      "h1": "How long do night sweats last after quitting smoking?",
-      "keywordsMeta": [
-        "night sweats after quitting smoking",
-        "quit smoking",
-        "nicotine withdrawal",
-        "night sweats"
-      ],
-      "published": "2026-05-08",
-      "modified": "2026-05-08",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "WebPage",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 945,
-      "faqCount": 4,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/guides",
-        "/go/app",
-        "/nicotine-withdrawal-symptoms",
-        "/guides/insomnia",
-        "/guides/dreams-and-sleep",
-        "/quit-smoking-with-anxiety",
-        "/guides/what-happens-after-1-week",
-        "/how-to-stop-a-relapse",
-        "/quit-smoking-timeline",
-        "/tools"
-      ],
-      "linkedFrom": 3,
-      "primaryKeyword": "night sweats after quitting smoking",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 1,
-        "impressions": 98,
-        "ctr": 0.0102,
-        "position": 9,
-        "prev": {
-          "clicks": 0,
-          "impressions": 73,
-          "ctr": 0,
-          "position": 10.4
-        },
-        "topQueries": [
-          {
-            "query": "how long do night sweats last",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 1
-          }
-        ]
-      },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/guides/what-happens-after-1-month",
-      "section": "guide",
-      "source": "src/lib/blouGuides.ts",
-      "status": "live",
-      "title": "1 month without smoking: what happens to your body | Blou",
-      "description": "Thirty days smoke-free is the transition from 'quitting' to 'being a non-smoker.' The story shifts from surviving symptoms to protecting progress.",
-      "h1": "1 month without smoking: what happens to your body",
-      "keywordsMeta": [
-        "1 month without smoking",
-        "quit smoking",
-        "nicotine withdrawal",
-        "after 1 month"
-      ],
-      "published": "2026-03-03",
-      "modified": "2026-04-20",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "WebPage",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 974,
-      "faqCount": 3,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/guides",
-        "/go/app",
-        "/guides/what-happens-after-3-weeks",
-        "/guides/what-happens-after-2-months",
-        "/guides/what-happens-after-3-months",
-        "/quit-smoking-without-gaining-weight",
-        "/guides/mood-swings",
-        "/quit-smoking-timeline",
-        "/tools"
-      ],
-      "linkedFrom": 15,
-      "primaryKeyword": "1 month without smoking",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 94,
-        "ctr": 0,
-        "position": 21.2,
-        "prev": null,
-        "topQueries": [
-          {
-            "query": "what happens to your body after a month of quitting smoking?",
-            "impressions": 25,
-            "clicks": 0,
-            "position": 8.8
-          },
-          {
-            "query": "quitting smoking timeline 1 week",
-            "impressions": 9,
-            "clicks": 0,
-            "position": 26.1
-          },
-          {
-            "query": "what happens when you quit smoking timeline",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 25
-          },
-          {
-            "query": "not smoking timeline",
-            "impressions": 5,
-            "clicks": 0,
-            "position": 19.4
-          },
-          {
-            "query": "no smoking timeline",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 26
-          },
-          {
-            "query": "timeline after stopping smoking",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 14.5
-          },
-          {
-            "query": "1 month no smoking",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 85.3
-          },
-          {
-            "query": "effects of giving up smoking timeline",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 10
-          },
-          {
-            "query": "timeline quit smoking",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 19.7
-          },
-          {
-            "query": "timeline quitting smoking",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 19
-          }
-        ]
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": [
-        "page-2"
-      ]
-    },
-    {
-      "url": "/tools/money-saved",
-      "section": "tool",
-      "source": "src/app/tools/money-saved/page.tsx",
-      "status": "live",
-      "title": "Quit smoking money saved calculator (free) | Blou",
-      "description": "See exactly how much money you save by quitting smoking. Free calculator with 1-day to 10-year projections and localized pack prices for five countries.",
-      "h1": "Quit smoking money saved calculator",
-      "keywordsMeta": [
-        "quit smoking money saved calculator",
-        "smoking cost calculator",
-        "how much money do you save quitting smoking",
-        "money saved not smoking"
-      ],
-      "published": null,
-      "modified": null,
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "HowTo",
-        "WebApplication",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 800,
-      "faqCount": 5,
-      "appStoreCtas": 2,
-      "internalLinksOut": [
-        "/",
-        "/tools",
-        "/go/app",
-        "/calculators/united-states",
-        "/calculators/united-kingdom",
-        "/calculators/australia",
-        "/calculators/vietnam",
-        "/calculators/indonesia"
-      ],
-      "linkedFrom": 23,
-      "primaryKeyword": "quit smoking money saved calculator",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 77,
-        "ctr": 0,
-        "position": 34.2,
-        "prev": {
-          "clicks": 0,
-          "impressions": 105,
-          "ctr": 0,
-          "position": 20.4
-        },
-        "topQueries": [
-          {
-            "query": "kalkulator oszczędności po rzuceniu palenia",
-            "impressions": 8,
-            "clicks": 0,
-            "position": 65.4
-          },
-          {
-            "query": "money saved quitting smoking",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 74.5
-          },
-          {
-            "query": "quit smoking save money calculator",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 30.8
-          },
-          {
-            "query": "quit smoking savings calculator",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 52.3
-          },
-          {
-            "query": "no smoking calculator",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 32.3
-          },
-          {
-            "query": "sluta röka spara pengar",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 72.7
-          },
-          {
-            "query": "smoking money",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 51.3
-          },
-          {
-            "query": "smoking savings calculator",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 32.7
-          },
-          {
-            "query": "how much money will i save if i quit smoking",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 60.5
-          },
-          {
-            "query": "cigarette money",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 74
-          }
-        ]
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/zyn-withdrawal",
-      "section": "article",
-      "source": "src/app/zyn-withdrawal/page.tsx",
-      "status": "live",
-      "title": "Zyn withdrawal symptoms and timeline: what to expect | Blou",
-      "description": "Zyn withdrawal symptoms, a quitting Zyn timeline from day 1 to month 2, how to cope, and the benefits of quitting nicotine pouches.",
-      "h1": "Zyn withdrawal: symptoms, timeline and benefits of quitting",
-      "keywordsMeta": [
-        "zyn withdrawal symptoms",
-        "zyn withdrawal timeline",
-        "quitting zyn timeline",
-        "benefits of quitting zyn",
-        "nicotine pouch withdrawal"
-      ],
-      "published": "2026-10-15",
-      "modified": "2026-10-15",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 2099,
-      "faqCount": 6,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/quit-zyn",
-        "/go/app",
-        "/nicotine-withdrawal-timeline",
-        "/quit-smoking-timeline",
-        "/quit-smoking-with-nicotine-gum",
-        "/quit-smoking-with-nicotine-lozenge",
-        "/guides/cravings",
-        "/guides/sore-gums",
-        "/tools/nicotine-pouch-calculator",
-        "/are-zyns-bad-for-you",
-        "/zyn-vs-cigarettes",
-        "/swallowed-a-zyn"
-      ],
-      "linkedFrom": 7,
-      "primaryKeyword": "zyn withdrawal symptoms",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 1,
-        "impressions": 70,
-        "ctr": 0.0143,
-        "position": 9.7,
-        "prev": {
-          "clicks": 0,
-          "impressions": 224,
-          "ctr": 0,
-          "position": 59.2
-        },
-        "topQueries": []
-      },
-      "amplitude": {
-        "page": "/zyn-withdrawal",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/guides/what-happens-after-5-days",
-      "section": "guide",
-      "source": "src/lib/blouGuides.ts",
-      "status": "live",
-      "title": "5 days without smoking: what happens to your body | Blou",
-      "description": "5 days without smoking: the hardest 72 hours are behind you, breathing feels easier, and taste and smell sharpen. What to expect and how to finish week 1.",
-      "h1": "5 days without smoking: what happens to your body",
-      "keywordsMeta": [
-        "5 days without smoking",
-        "quit smoking",
-        "nicotine withdrawal",
-        "after 5 days"
-      ],
-      "published": "2026-10-15",
-      "modified": "2026-10-15",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "WebPage",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 1172,
-      "faqCount": 3,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/guides",
-        "/go/app",
-        "/guides/what-happens-after-3-days",
-        "/guides/what-happens-after-1-week",
-        "/guides/cough",
-        "/guides/cravings",
-        "/quit-smoking-timeline",
-        "/tools"
-      ],
-      "linkedFrom": 5,
-      "primaryKeyword": "5 days without smoking",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 63,
-        "ctr": 0,
-        "position": 59.9,
-        "prev": null,
-        "topQueries": [
-          {
-            "query": "smoking cessation day 5",
-            "impressions": 10,
-            "clicks": 0,
-            "position": 84
-          },
-          {
-            "query": "5 days without smoking",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 77.7
-          },
-          {
-            "query": "day 5 of not smoking",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 82.3
-          },
-          {
-            "query": "5 days no smoking",
-            "impressions": 5,
-            "clicks": 0,
-            "position": 63.8
-          },
-          {
-            "query": "day 5 no smoking",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 74.3
-          },
-          {
-            "query": "no smoking 5 days",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 79
-          },
-          {
-            "query": "stoppen met roken dag 5",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 40
-          },
-          {
-            "query": "5 days of not smoking",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 86
-          },
-          {
-            "query": "day 5 quit smoking",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 74.5
-          },
-          {
-            "query": "no smoking for 5 days",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 82.5
-          }
-        ]
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/quit-smoking-help/new-york",
-      "section": "state",
-      "source": null,
-      "status": "live",
-      "title": "Free help to quit smoking in New York | Blou",
-      "description": "New York State Quitline, free nicotine patches, and what smoking costs in New York: $5.35 state tax per pack. Sourced from CDC data.",
-      "h1": "Free help to quit smoking in New York",
-      "keywordsMeta": [
-        "quit smoking New York",
-        "free nicotine patches New York",
-        "New York quitline",
-        "cigarette tax New York",
-        "cigarette prices in New York"
-      ],
-      "published": "2026-10-15",
-      "modified": "2026-10-15",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "Article",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 841,
-      "faqCount": 5,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/quit-smoking-help",
-        "/go/app",
-        "/how-to-quit-smoking",
-        "/quit-smoking-timeline",
-        "/quit-smoking-help/new-hampshire",
-        "/quit-smoking-help/new-jersey",
-        "/quit-smoking-help/new-mexico",
-        "/quit-smoking-help/north-carolina",
-        "/quit-smoking-help/north-dakota",
-        "/quit-smoking-help/ohio"
-      ],
-      "linkedFrom": 7,
-      "primaryKeyword": "quit smoking New York",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 55,
-        "ctr": 0,
-        "position": 35.9,
-        "prev": {
-          "clicks": 0,
-          "impressions": 24,
-          "ctr": 0,
-          "position": 33.7
-        },
-        "topQueries": [
-          {
-            "query": "ny help quit smoking",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 29.8
-          },
-          {
-            "query": "ny quits",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 26.3
-          },
-          {
-            "query": "nyc nicotine patch gum program",
-            "impressions": 3,
-            "clicks": 0,
-            "position": 39.3
-          },
-          {
-            "query": "new york smokers quitline",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 52.5
-          },
-          {
-            "query": "ny quit smoking",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 24.5
-          },
-          {
-            "query": "ny quits hotline",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 9
-          },
-          {
-            "query": "ny quits smoking free patches",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 7
-          },
-          {
-            "query": "nys quit smoking",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 37
-          },
-          {
-            "query": "nys smokers quitline",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 41
-          },
-          {
-            "query": "1-866-ny-quits",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 42
-          }
-        ]
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -2601,80 +1754,333 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 54,
+        "impressions": 118,
         "ctr": 0,
-        "position": 40.6,
+        "position": 32.9,
         "prev": null,
         "topQueries": [
           {
             "query": "quit smoking medication",
-            "impressions": 11,
+            "impressions": 38,
             "clicks": 0,
-            "position": 31.9
+            "position": 22.7
           },
           {
             "query": "medication to stop smoking",
-            "impressions": 5,
+            "impressions": 8,
             "clicks": 0,
-            "position": 56.2
+            "position": 49.4
+          },
+          {
+            "query": "smoking cessation medication",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 9.7
+          },
+          {
+            "query": "stop smoking medication",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 16.8
+          },
+          {
+            "query": "quit smoking pill",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 12.3
+          },
+          {
+            "query": "stop smoking meds",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 10
+          },
+          {
+            "query": "best stop smoking medication",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 88
+          },
+          {
+            "query": "drug for smokers",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 92.5
+          },
+          {
+            "query": "medicine to quit smoking",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 45.5
           },
           {
             "query": "medicine to stop smoking cigarettes",
             "impressions": 2,
             "clicks": 0,
             "position": 88
-          },
-          {
-            "query": "quit smoking pill",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 8
-          },
-          {
-            "query": "smoking cessation medication",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 20
-          },
-          {
-            "query": "stop smoking meds",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 10
-          },
-          {
-            "query": "anti smoking pills",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 19
-          },
-          {
-            "query": "champix alternatives",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 4
-          },
-          {
-            "query": "en iyi sigara bırakma ilacı",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 9
-          },
-          {
-            "query": "give up smoking medication",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 9
           }
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
+    },
+    {
+      "url": "/calculators/united-kingdom",
+      "section": "tool",
+      "source": "src/lib/countryData.ts",
+      "status": "live",
+      "title": "Cost of smoking in the United Kingdom: calculator | Blou",
+      "description": "What smoking costs in the United Kingdom at the local pack price (16 GBP), and what quitting saves from 1 day to 10 years.",
+      "h1": "Quit smoking money saved calculator (United Kingdom)",
+      "keywordsMeta": [
+        "quit smoking calculator United Kingdom",
+        "cigarette pack price United Kingdom",
+        "money saved quitting smoking",
+        "smoking cost calculator"
+      ],
+      "published": null,
+      "modified": null,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 637,
+      "faqCount": 4,
+      "appStoreCtas": 2,
+      "internalLinksOut": [
+        "/",
+        "/calculators",
+        "/go/app",
+        "/tools/money-saved",
+        "/how-to-quit-smoking"
+      ],
+      "linkedFrom": 3,
+      "primaryKeyword": "quit smoking calculator United Kingdom",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 112,
+        "ctr": 0,
+        "position": 35.3,
+        "prev": {
+          "clicks": 0,
+          "impressions": 64,
+          "ctr": 0,
+          "position": 31
+        },
+        "topQueries": [
+          {
+            "query": "quit smoking calculator",
+            "impressions": 24,
+            "clicks": 0,
+            "position": 45.2
+          },
+          {
+            "query": "cost of cigarettes",
+            "impressions": 9,
+            "clicks": 0,
+            "position": 24.8
+          },
+          {
+            "query": "how much does smoking cost",
+            "impressions": 8,
+            "clicks": 0,
+            "position": 84.9
+          },
+          {
+            "query": "smoking calculator",
+            "impressions": 8,
+            "clicks": 0,
+            "position": 49.9
+          },
+          {
+            "query": "cost of smoking",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 84.6
+          },
+          {
+            "query": "smoking cost calculator",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 27.6
+          },
+          {
+            "query": "how much do cigarettes cost uk",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 18.7
+          },
+          {
+            "query": "how much are cigarettes in the uk",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 25
+          },
+          {
+            "query": "how much is 20 cigarettes in the uk",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 15
+          },
+          {
+            "query": "smoking cost",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 79.5
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/guides/what-happens-after-1-month",
+      "section": "guide",
+      "source": "src/lib/blouGuides.ts",
+      "status": "live",
+      "title": "1 month without smoking: what happens to your body | Blou",
+      "description": "Thirty days smoke-free is the transition from 'quitting' to 'being a non-smoker.' The story shifts from surviving symptoms to protecting progress.",
+      "h1": "1 month without smoking: what happens to your body",
+      "keywordsMeta": [
+        "1 month without smoking",
+        "quit smoking",
+        "nicotine withdrawal",
+        "after 1 month"
+      ],
+      "published": "2026-03-03",
+      "modified": "2026-04-20",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "WebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 974,
+      "faqCount": 3,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/guides",
+        "/go/app",
+        "/guides/what-happens-after-3-weeks",
+        "/guides/what-happens-after-2-months",
+        "/guides/what-happens-after-3-months",
+        "/quit-smoking-without-gaining-weight",
+        "/guides/mood-swings",
+        "/quit-smoking-timeline",
+        "/tools"
+      ],
+      "linkedFrom": 15,
+      "primaryKeyword": "1 month without smoking",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 112,
+        "ctr": 0,
+        "position": 21.5,
+        "prev": null,
+        "topQueries": [
+          {
+            "query": "what happens to your body after a month of quitting smoking?",
+            "impressions": 36,
+            "clicks": 0,
+            "position": 8
+          },
+          {
+            "query": "quitting smoking timeline 1 week",
+            "impressions": 9,
+            "clicks": 0,
+            "position": 26.1
+          },
+          {
+            "query": "what happens when you quit smoking timeline",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 25
+          },
+          {
+            "query": "no smoking timeline",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 24
+          },
+          {
+            "query": "not smoking timeline",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 19.4
+          },
+          {
+            "query": "timeline after stopping smoking",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 15
+          },
+          {
+            "query": "1 month no smoking",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 85.3
+          },
+          {
+            "query": "effects of giving up smoking timeline",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 10
+          },
+          {
+            "query": "timeline quit smoking",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 19.7
+          },
+          {
+            "query": "timeline quitting smoking",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 19
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": [
+        "page-2"
+      ]
     },
     {
       "url": "/quit-smoking-with-bupropion",
@@ -2734,20 +2140,44 @@
       "suppressUntil": "2026-11-26",
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 53,
+        "impressions": 98,
         "ctr": 0,
-        "position": 63.3,
+        "position": 54.1,
         "prev": null,
         "topQueries": [
           {
             "query": "bupropion smoking cessation dose",
-            "impressions": 4,
+            "impressions": 11,
             "clicks": 0,
-            "position": 4.5
+            "position": 6.1
+          },
+          {
+            "query": "wellbutrin for smoking cessation",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 40.7
+          },
+          {
+            "query": "bupropion for smoking",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 52.3
+          },
+          {
+            "query": "bupropion smoking",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 58.7
+          },
+          {
+            "query": "smoking bupropion",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 48.7
           },
           {
             "query": "wellbutrin dosage for smoking cessation",
@@ -2756,57 +2186,579 @@
             "position": 41
           },
           {
+            "query": "wellbutrin to quit smoking",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 30
+          },
+          {
+            "query": "zyban for smoking cessation",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 85
+          },
+          {
             "query": "bupropion stop smoking",
             "impressions": 2,
             "clicks": 0,
             "position": 80.5
           },
           {
-            "query": "zyban for smoking cessation",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 83
-          },
-          {
             "query": "zyban stop smoking",
             "impressions": 2,
             "clicks": 0,
             "position": 80
-          },
-          {
-            "query": "bupropion and smoking cessation",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 81
-          },
-          {
-            "query": "bupropion for smoking cessation",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 87
-          },
-          {
-            "query": "bupropion in smoking cessation",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 84
-          },
-          {
-            "query": "bupropion quit smoking",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 85
-          },
-          {
-            "query": "bupropion to quit smoking",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 83
           }
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/guides/night-sweats",
+      "section": "guide",
+      "source": "src/lib/blouGuides.ts",
+      "status": "live",
+      "title": "How long do night sweats last after quitting smoking? | Blou",
+      "description": "Treat night sweats as context plus pattern: occasional early episodes that shrink as sleep returns often fit withdrawal. Fever, cachexia, months of drenching, or daytime sweats need clinicians—not guesses.",
+      "h1": "How long do night sweats last after quitting smoking?",
+      "keywordsMeta": [
+        "night sweats after quitting smoking",
+        "quit smoking",
+        "nicotine withdrawal",
+        "night sweats"
+      ],
+      "published": "2026-05-08",
+      "modified": "2026-05-08",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "WebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 945,
+      "faqCount": 4,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/guides",
+        "/go/app",
+        "/nicotine-withdrawal-symptoms",
+        "/guides/insomnia",
+        "/guides/dreams-and-sleep",
+        "/quit-smoking-with-anxiety",
+        "/guides/what-happens-after-1-week",
+        "/how-to-stop-a-relapse",
+        "/quit-smoking-timeline",
+        "/tools"
+      ],
+      "linkedFrom": 3,
+      "primaryKeyword": "night sweats after quitting smoking",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 96,
+        "ctr": 0,
+        "position": 9,
+        "prev": {
+          "clicks": 1,
+          "impressions": 67,
+          "ctr": 0.0149,
+          "position": 10.8
+        },
+        "topQueries": [
+          {
+            "query": "how long do night sweats last",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 1
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/guides/what-happens-after-5-days",
+      "section": "guide",
+      "source": "src/lib/blouGuides.ts",
+      "status": "live",
+      "title": "5 days without smoking: what happens to your body | Blou",
+      "description": "5 days without smoking: the hardest 72 hours are behind you, breathing feels easier, and taste and smell sharpen. What to expect and how to finish week 1.",
+      "h1": "5 days without smoking: what happens to your body",
+      "keywordsMeta": [
+        "5 days without smoking",
+        "quit smoking",
+        "nicotine withdrawal",
+        "after 5 days"
+      ],
+      "published": "2026-10-15",
+      "modified": "2026-10-15",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "WebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 1172,
+      "faqCount": 3,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/guides",
+        "/go/app",
+        "/guides/what-happens-after-3-days",
+        "/guides/what-happens-after-1-week",
+        "/guides/cough",
+        "/guides/cravings",
+        "/quit-smoking-timeline",
+        "/tools"
+      ],
+      "linkedFrom": 5,
+      "primaryKeyword": "5 days without smoking",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0,
+        "position": 58.2,
+        "prev": null,
+        "topQueries": [
+          {
+            "query": "smoking cessation day 5",
+            "impressions": 10,
+            "clicks": 0,
+            "position": 84
+          },
+          {
+            "query": "5 days without smoking",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 77.7
+          },
+          {
+            "query": "day 5 of not smoking",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 82.3
+          },
+          {
+            "query": "5 days no smoking",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 63.8
+          },
+          {
+            "query": "day 5 no smoking",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 75.6
+          },
+          {
+            "query": "5 days cigarette free",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 52
+          },
+          {
+            "query": "no smoking 5 days",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 79
+          },
+          {
+            "query": "stoppen met roken dag 5",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 40
+          },
+          {
+            "query": "5 days of not smoking",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 86
+          },
+          {
+            "query": "5 days of quitting smoking",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 78
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/zyn-withdrawal",
+      "section": "article",
+      "source": "src/app/zyn-withdrawal/page.tsx",
+      "status": "live",
+      "title": "Zyn withdrawal symptoms and timeline: what to expect | Blou",
+      "description": "Zyn withdrawal symptoms, a quitting Zyn timeline from day 1 to month 2, how to cope, and the benefits of quitting nicotine pouches.",
+      "h1": "Zyn withdrawal: symptoms, timeline and benefits of quitting",
+      "keywordsMeta": [
+        "zyn withdrawal symptoms",
+        "zyn withdrawal timeline",
+        "quitting zyn timeline",
+        "benefits of quitting zyn",
+        "nicotine pouch withdrawal"
+      ],
+      "published": "2026-10-15",
+      "modified": "2026-10-15",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 2099,
+      "faqCount": 6,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/quit-zyn",
+        "/go/app",
+        "/nicotine-withdrawal-timeline",
+        "/quit-smoking-timeline",
+        "/quit-smoking-with-nicotine-gum",
+        "/quit-smoking-with-nicotine-lozenge",
+        "/guides/cravings",
+        "/guides/sore-gums",
+        "/tools/nicotine-pouch-calculator",
+        "/are-zyns-bad-for-you",
+        "/zyn-vs-cigarettes",
+        "/swallowed-a-zyn"
+      ],
+      "linkedFrom": 7,
+      "primaryKeyword": "zyn withdrawal symptoms",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 1,
+        "impressions": 75,
+        "ctr": 0.0133,
+        "position": 9.6,
+        "prev": {
+          "clicks": 0,
+          "impressions": 224,
+          "ctr": 0,
+          "position": 59.2
+        },
+        "topQueries": []
+      },
+      "amplitude": {
+        "page": "/zyn-withdrawal",
+        "views": 1,
+        "appStoreClicks": 0,
+        "toolInputs": 0,
+        "clickRate": 0
+      },
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/tools/money-saved",
+      "section": "tool",
+      "source": "src/app/tools/money-saved/page.tsx",
+      "status": "live",
+      "title": "Quit smoking money saved calculator (free) | Blou",
+      "description": "See exactly how much money you save by quitting smoking. Free calculator with 1-day to 10-year projections and localized pack prices for five countries.",
+      "h1": "Quit smoking money saved calculator",
+      "keywordsMeta": [
+        "quit smoking money saved calculator",
+        "smoking cost calculator",
+        "how much money do you save quitting smoking",
+        "money saved not smoking"
+      ],
+      "published": null,
+      "modified": null,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "HowTo",
+        "WebApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 800,
+      "faqCount": 5,
+      "appStoreCtas": 2,
+      "internalLinksOut": [
+        "/",
+        "/tools",
+        "/go/app",
+        "/calculators/united-states",
+        "/calculators/united-kingdom",
+        "/calculators/australia",
+        "/calculators/vietnam",
+        "/calculators/indonesia"
+      ],
+      "linkedFrom": 23,
+      "primaryKeyword": "quit smoking money saved calculator",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 70,
+        "ctr": 0,
+        "position": 39.1,
+        "prev": {
+          "clicks": 0,
+          "impressions": 113,
+          "ctr": 0,
+          "position": 20.9
+        },
+        "topQueries": [
+          {
+            "query": "kalkulator oszczędności po rzuceniu palenia",
+            "impressions": 8,
+            "clicks": 0,
+            "position": 65.4
+          },
+          {
+            "query": "money saved quitting smoking",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 74.5
+          },
+          {
+            "query": "quit smoking save money calculator",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 30.8
+          },
+          {
+            "query": "quit smoking savings calculator",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 52.3
+          },
+          {
+            "query": "smoking money",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 64.3
+          },
+          {
+            "query": "no smoking calculator",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 32.3
+          },
+          {
+            "query": "smoking savings calculator",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 32.7
+          },
+          {
+            "query": "how much money will i save if i quit smoking",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 60.5
+          },
+          {
+            "query": "cigarette money",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 74
+          },
+          {
+            "query": "graag",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 2
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/quit-smoking-help/new-york",
+      "section": "state",
+      "source": null,
+      "status": "live",
+      "title": "Free help to quit smoking in New York | Blou",
+      "description": "New York State Quitline, free nicotine patches, and what smoking costs in New York: $5.35 state tax per pack. Sourced from CDC data.",
+      "h1": "Free help to quit smoking in New York",
+      "keywordsMeta": [
+        "quit smoking New York",
+        "free nicotine patches New York",
+        "New York quitline",
+        "cigarette tax New York",
+        "cigarette prices in New York"
+      ],
+      "published": "2026-10-15",
+      "modified": "2026-10-15",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 841,
+      "faqCount": 5,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/quit-smoking-help",
+        "/go/app",
+        "/how-to-quit-smoking",
+        "/quit-smoking-timeline",
+        "/quit-smoking-help/new-hampshire",
+        "/quit-smoking-help/new-jersey",
+        "/quit-smoking-help/new-mexico",
+        "/quit-smoking-help/north-carolina",
+        "/quit-smoking-help/north-dakota",
+        "/quit-smoking-help/ohio"
+      ],
+      "linkedFrom": 7,
+      "primaryKeyword": "quit smoking New York",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 58,
+        "ctr": 0,
+        "position": 35,
+        "prev": {
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 34
+        },
+        "topQueries": [
+          {
+            "query": "ny quits",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 26.3
+          },
+          {
+            "query": "nyc nicotine patch gum program",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 39.3
+          },
+          {
+            "query": "new york smokers quitline",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 52.5
+          },
+          {
+            "query": "ny help quit smoking",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 30.5
+          },
+          {
+            "query": "ny quit smoking",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 24.5
+          },
+          {
+            "query": "ny quit smoking number",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 39
+          },
+          {
+            "query": "ny quits hotline",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 9
+          },
+          {
+            "query": "ny quits smoking free patches",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 7
+          },
+          {
+            "query": "nys quit smoking",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 37
+          },
+          {
+            "query": "nys smokers quitline",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 41
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -2882,18 +2834,18 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 51,
+        "impressions": 53,
         "ctr": 0,
-        "position": 2.3,
+        "position": 5.3,
         "prev": {
           "clicks": 2,
-          "impressions": 88,
-          "ctr": 0.0227,
-          "position": 4.8
+          "impressions": 89,
+          "ctr": 0.0225,
+          "position": 4.7
         },
         "topQueries": [
           {
@@ -2904,293 +2856,14 @@
           },
           {
             "query": "blue quit",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 5
-          }
-        ]
-      },
-      "amplitude": {
-        "page": "/",
-        "views": 31,
-        "appStoreClicks": 1,
-        "toolInputs": 0,
-        "clickRate": 0.0323
-      },
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/calculators/united-states",
-      "section": "tool",
-      "source": "src/lib/countryData.ts",
-      "status": "live",
-      "title": "Cost of smoking in the United States: calculator | Blou",
-      "description": "What smoking costs in the United States at the local pack price (8.5 USD), and what quitting saves from 1 day to 10 years.",
-      "h1": "Quit smoking money saved calculator (United States)",
-      "keywordsMeta": [
-        "quit smoking calculator United States",
-        "cigarette pack price United States",
-        "money saved quitting smoking",
-        "smoking cost calculator"
-      ],
-      "published": null,
-      "modified": null,
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 619,
-      "faqCount": 4,
-      "appStoreCtas": 2,
-      "internalLinksOut": [
-        "/",
-        "/calculators",
-        "/go/app",
-        "/tools/money-saved",
-        "/how-to-quit-smoking"
-      ],
-      "linkedFrom": 3,
-      "primaryKeyword": "quit smoking calculator United States",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 49,
-        "ctr": 0,
-        "position": 42.6,
-        "prev": {
-          "clicks": 0,
-          "impressions": 32,
-          "ctr": 0,
-          "position": 49.9
-        },
-        "topQueries": [
-          {
-            "query": "quit smoking calculator",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 45.2
-          },
-          {
-            "query": "smoking cost calculator",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 40.7
-          },
-          {
-            "query": "stop smoking calculator",
-            "impressions": 6,
-            "clicks": 0,
-            "position": 47.3
-          },
-          {
-            "query": "quit smoking savings calculator",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 67.5
-          },
-          {
-            "query": "tobacco cost calculator",
-            "impressions": 4,
-            "clicks": 0,
-            "position": 36.5
-          },
-          {
-            "query": "cigarette cost calculator",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 42.5
-          },
-          {
-            "query": "cigarette savings calculator",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 62.5
-          },
-          {
-            "query": "cost of smoking calculator",
-            "impressions": 2,
-            "clicks": 0,
-            "position": 40
-          },
-          {
-            "query": "how much money do you save quitting vaping",
             "impressions": 1,
             "clicks": 0,
-            "position": 62
-          },
-          {
-            "query": "i quit smoking calculator",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 46
+            "position": 6
           }
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/guides/what-happens-after-3-days",
-      "section": "guide",
-      "source": "src/lib/blouGuides.ts",
-      "status": "live",
-      "title": "3 days without smoking: what happens to your body | Blou",
-      "description": "Day 3 is the most intense stretch for many quitters. Your body is now completely free of nicotine, which forces a fast adjustment across mood, appetite, and energy.",
-      "h1": "3 days without smoking: what happens to your body",
-      "keywordsMeta": [
-        "what happens after 3 days of not smoking",
-        "quit smoking",
-        "nicotine withdrawal",
-        "after 3 days"
-      ],
-      "published": "2026-03-01",
-      "modified": "2026-04-20",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "WebPage",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 984,
-      "faqCount": 3,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/guides",
-        "/go/app",
-        "/guides/what-happens-after-2-days",
-        "/guides/what-happens-after-5-days",
-        "/guides/what-happens-after-1-week",
-        "/guides/irritability",
-        "/quit-smoking-with-anxiety",
-        "/guides/insomnia",
-        "/quit-smoking-timeline",
-        "/tools"
-      ],
-      "linkedFrom": 28,
-      "primaryKeyword": "what happens after 3 days of not smoking",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 49,
-        "ctr": 0,
-        "position": 6.9,
-        "prev": {
-          "clicks": 0,
-          "impressions": 102,
-          "ctr": 0,
-          "position": 26
-        },
-        "topQueries": [
-          {
-            "query": "when is 3 days",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 11
-          }
-        ]
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/guides/taste-and-smell",
-      "section": "guide",
-      "source": "src/lib/blouGuides.ts",
-      "status": "live",
-      "title": "When do taste and smell return after quitting smoking?",
-      "description": "Taste and smell recovery is one of the fastest benefits of quitting. The main downside is increased appetite—plan for it so it doesn’t become a relapse trigger.",
-      "h1": "How long does it take for taste and smell to return after quitting smoking?",
-      "keywordsMeta": [
-        "taste and smell return after quitting smoking",
-        "quit smoking",
-        "nicotine withdrawal",
-        "taste & smell"
-      ],
-      "published": "2026-05-08",
-      "modified": "2026-05-08",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "WebPage",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 756,
-      "faqCount": 3,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/guides",
-        "/go/app",
-        "/guides/increased-appetite",
-        "/guides/sugar-cravings",
-        "/guides/sinus-congestion",
-        "/guides/what-happens-after-3-days",
-        "/quit-smoking-timeline",
-        "/tools"
-      ],
-      "linkedFrom": 3,
-      "primaryKeyword": "taste and smell return after quitting smoking",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 43,
-        "ctr": 0,
-        "position": 9.1,
-        "prev": {
-          "clicks": 0,
-          "impressions": 81,
-          "ctr": 0,
-          "position": 9.8
-        },
-        "topQueries": []
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -3237,31 +2910,37 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 41,
+        "impressions": 50,
         "ctr": 0,
-        "position": 39.6,
+        "position": 43.9,
         "prev": {
           "clicks": 0,
-          "impressions": 54,
+          "impressions": 53,
           "ctr": 0,
-          "position": 41.4
+          "position": 39.9
         },
         "topQueries": [
           {
             "query": "quit smoking calculator",
-            "impressions": 8,
+            "impressions": 10,
             "clicks": 0,
-            "position": 42.9
+            "position": 49.2
           },
           {
             "query": "smoking calculator",
-            "impressions": 7,
+            "impressions": 10,
             "clicks": 0,
-            "position": 55
+            "position": 58.5
+          },
+          {
+            "query": "cost of smoking",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 87.3
           },
           {
             "query": "quit smoking save money calculator",
@@ -3280,12 +2959,6 @@
             "impressions": 1,
             "clicks": 0,
             "position": 6
-          },
-          {
-            "query": "cost of smoking",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 89
           },
           {
             "query": "cost of smoking calculator",
@@ -3308,78 +2981,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/guides/heart-palpitations",
-      "section": "guide",
-      "source": "src/lib/blouGuides.ts",
-      "status": "live",
-      "title": "How long do heart palpitations last after quitting smoking?",
-      "description": "We treat palpitations as real sensations AND as something that merges anxiety caffeine sleep debt and nicotine pharmacology escalate fast if red flags appear.",
-      "h1": "How long do heart palpitations last after quitting smoking?",
-      "keywordsMeta": [
-        "heart palpitations after quitting smoking",
-        "quit smoking",
-        "nicotine withdrawal",
-        "heart palpitations"
-      ],
-      "published": "2026-05-08",
-      "modified": "2026-05-08",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "WebPage",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 894,
-      "faqCount": 4,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/guides",
-        "/go/app",
-        "/nicotine-withdrawal-symptoms",
-        "/quit-smoking-with-anxiety",
-        "/guides/insomnia",
-        "/guides/shortness-of-breath",
-        "/best-quit-smoking-apps",
-        "/quit-smoking-timeline",
-        "/tools"
-      ],
-      "linkedFrom": 4,
-      "primaryKeyword": "heart palpitations after quitting smoking",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 1,
-        "impressions": 40,
-        "ctr": 0.025,
-        "position": 8.8,
-        "prev": {
-          "clicks": 0,
-          "impressions": 127,
-          "ctr": 0,
-          "position": 9
-        },
-        "topQueries": []
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -3443,36 +3045,36 @@
       "suppressUntil": "2026-12-10",
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 37,
+        "impressions": 50,
         "ctr": 0,
-        "position": 42.2,
+        "position": 40.9,
         "prev": null,
         "topQueries": [
           {
             "query": "varenicline side effects",
-            "impressions": 6,
+            "impressions": 10,
             "clicks": 0,
-            "position": 31.5
+            "position": 38.1
           },
           {
             "query": "apo varenicline side effects",
-            "impressions": 4,
+            "impressions": 5,
             "clicks": 0,
-            "position": 24
+            "position": 20.6
           },
           {
             "query": "chantix side effects",
-            "impressions": 3,
+            "impressions": 4,
             "clicks": 0,
-            "position": 62
+            "position": 63
           },
           {
             "query": "is chantix safe",
-            "impressions": 3,
+            "impressions": 4,
             "clicks": 0,
             "position": 5.3
           },
@@ -3481,6 +3083,12 @@
             "impressions": 2,
             "clicks": 0,
             "position": 50.5
+          },
+          {
+            "query": "champix side effects long term",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 100
           },
           {
             "query": "chantix and weight loss",
@@ -3505,32 +3113,229 @@
             "impressions": 1,
             "clicks": 0,
             "position": 51
-          },
-          {
-            "query": "chantix rash",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 56
           }
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
-      "url": "/guides/nausea",
+      "url": "/calculators/united-states",
+      "section": "tool",
+      "source": "src/lib/countryData.ts",
+      "status": "live",
+      "title": "Cost of smoking in the United States: calculator | Blou",
+      "description": "What smoking costs in the United States at the local pack price (8.5 USD), and what quitting saves from 1 day to 10 years.",
+      "h1": "Quit smoking money saved calculator (United States)",
+      "keywordsMeta": [
+        "quit smoking calculator United States",
+        "cigarette pack price United States",
+        "money saved quitting smoking",
+        "smoking cost calculator"
+      ],
+      "published": null,
+      "modified": null,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 619,
+      "faqCount": 4,
+      "appStoreCtas": 2,
+      "internalLinksOut": [
+        "/",
+        "/calculators",
+        "/go/app",
+        "/tools/money-saved",
+        "/how-to-quit-smoking"
+      ],
+      "linkedFrom": 3,
+      "primaryKeyword": "quit smoking calculator United States",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 47,
+        "ctr": 0,
+        "position": 44.1,
+        "prev": {
+          "clicks": 0,
+          "impressions": 35,
+          "ctr": 0,
+          "position": 47.5
+        },
+        "topQueries": [
+          {
+            "query": "smoking cost calculator",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 40.7
+          },
+          {
+            "query": "stop smoking calculator",
+            "impressions": 6,
+            "clicks": 0,
+            "position": 47.3
+          },
+          {
+            "query": "quit smoking calculator",
+            "impressions": 5,
+            "clicks": 0,
+            "position": 44.6
+          },
+          {
+            "query": "quit smoking savings calculator",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 67.5
+          },
+          {
+            "query": "tobacco cost calculator",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 36.5
+          },
+          {
+            "query": "cigarette cost calculator",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 42.5
+          },
+          {
+            "query": "cigarette savings calculator",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 62.5
+          },
+          {
+            "query": "cost of smoking calculator",
+            "impressions": 2,
+            "clicks": 0,
+            "position": 40
+          },
+          {
+            "query": "how much money do you save quitting vaping",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 62
+          },
+          {
+            "query": "i quit smoking calculator",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 46
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/guides/what-happens-after-3-days",
       "section": "guide",
       "source": "src/lib/blouGuides.ts",
       "status": "live",
-      "title": "How long does nausea last after quitting smoking? | Blou",
-      "description": "Short-lived queasiness is a known withdrawal accompaniment Plan small frequent meals bland foods ginger tea and pacing NRT dosing rather than starving the quit.",
-      "h1": "How long does nausea last after quitting smoking?",
+      "title": "3 days without smoking: what happens to your body | Blou",
+      "description": "Day 3 is the most intense stretch for many quitters. Your body is now completely free of nicotine, which forces a fast adjustment across mood, appetite, and energy.",
+      "h1": "3 days without smoking: what happens to your body",
       "keywordsMeta": [
-        "nausea after quitting smoking",
+        "what happens after 3 days of not smoking",
         "quit smoking",
         "nicotine withdrawal",
-        "nausea"
+        "after 3 days"
+      ],
+      "published": "2026-03-01",
+      "modified": "2026-04-20",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "WebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 984,
+      "faqCount": 3,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/guides",
+        "/go/app",
+        "/guides/what-happens-after-2-days",
+        "/guides/what-happens-after-5-days",
+        "/guides/what-happens-after-1-week",
+        "/guides/irritability",
+        "/quit-smoking-with-anxiety",
+        "/guides/insomnia",
+        "/quit-smoking-timeline",
+        "/tools"
+      ],
+      "linkedFrom": 28,
+      "primaryKeyword": "what happens after 3 days of not smoking",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 46,
+        "ctr": 0,
+        "position": 6.4,
+        "prev": {
+          "clicks": 0,
+          "impressions": 95,
+          "ctr": 0,
+          "position": 24.2
+        },
+        "topQueries": [
+          {
+            "query": "when is 3 days",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 11
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/guides/taste-and-smell",
+      "section": "guide",
+      "source": "src/lib/blouGuides.ts",
+      "status": "live",
+      "title": "When do taste and smell return after quitting smoking?",
+      "description": "Taste and smell recovery is one of the fastest benefits of quitting. The main downside is increased appetite—plan for it so it doesn’t become a relapse trigger.",
+      "h1": "How long does it take for taste and smell to return after quitting smoking?",
+      "keywordsMeta": [
+        "taste and smell return after quitting smoking",
+        "quit smoking",
+        "nicotine withdrawal",
+        "taste & smell"
       ],
       "published": "2026-05-08",
       "modified": "2026-05-08",
@@ -3544,25 +3349,22 @@
         "BreadcrumbList",
         "FAQPage"
       ],
-      "words": 881,
-      "faqCount": 4,
+      "words": 756,
+      "faqCount": 3,
       "appStoreCtas": 3,
       "internalLinksOut": [
         "/",
         "/guides",
         "/go/app",
-        "/nicotine-withdrawal-symptoms",
-        "/guides/constipation",
-        "/guides/diarrhea",
-        "/guides/headaches",
-        "/guides/cravings",
-        "/quit-smoking-with-anxiety",
-        "/prepare-to-quit-smoking",
+        "/guides/increased-appetite",
+        "/guides/sugar-cravings",
+        "/guides/sinus-congestion",
+        "/guides/what-happens-after-3-days",
         "/quit-smoking-timeline",
         "/tools"
       ],
-      "linkedFrom": 6,
-      "primaryKeyword": "nausea after quitting smoking",
+      "linkedFrom": 3,
+      "primaryKeyword": "taste and smell return after quitting smoking",
       "secondaryKeywords": null,
       "intent": null,
       "funnelStage": null,
@@ -3572,23 +3374,94 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 37,
+        "impressions": 40,
         "ctr": 0,
-        "position": 9.2,
+        "position": 9,
         "prev": {
-          "clicks": 1,
-          "impressions": 137,
-          "ctr": 0.0073,
-          "position": 7.5
+          "clicks": 0,
+          "impressions": 75,
+          "ctr": 0,
+          "position": 8.6
         },
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/guides/heart-palpitations",
+      "section": "guide",
+      "source": "src/lib/blouGuides.ts",
+      "status": "live",
+      "title": "How long do heart palpitations last after quitting smoking?",
+      "description": "We treat palpitations as real sensations AND as something that merges anxiety caffeine sleep debt and nicotine pharmacology escalate fast if red flags appear.",
+      "h1": "How long do heart palpitations last after quitting smoking?",
+      "keywordsMeta": [
+        "heart palpitations after quitting smoking",
+        "quit smoking",
+        "nicotine withdrawal",
+        "heart palpitations"
+      ],
+      "published": "2026-05-08",
+      "modified": "2026-05-08",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "WebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 894,
+      "faqCount": 4,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/guides",
+        "/go/app",
+        "/nicotine-withdrawal-symptoms",
+        "/quit-smoking-with-anxiety",
+        "/guides/insomnia",
+        "/guides/shortness-of-breath",
+        "/best-quit-smoking-apps",
+        "/quit-smoking-timeline",
+        "/tools"
+      ],
+      "linkedFrom": 4,
+      "primaryKeyword": "heart palpitations after quitting smoking",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 1,
+        "impressions": 34,
+        "ctr": 0.0294,
+        "position": 9,
+        "prev": {
+          "clicks": 0,
+          "impressions": 122,
+          "ctr": 0,
+          "position": 9
+        },
+        "topQueries": []
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -3645,23 +3518,23 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 34,
+        "impressions": 31,
         "ctr": 0,
         "position": 9.3,
         "prev": {
           "clicks": 0,
-          "impressions": 68,
+          "impressions": 66,
           "ctr": 0,
-          "position": 9.1
+          "position": 9.5
         },
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -3725,20 +3598,20 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 26,
+        "impressions": 28,
         "ctr": 0,
-        "position": 8.6,
+        "position": 8.7,
         "prev": null,
         "topQueries": [
           {
             "query": "how to set a quit smoking date",
-            "impressions": 10,
+            "impressions": 12,
             "clicks": 0,
-            "position": 6.9
+            "position": 7.3
           },
           {
             "query": "quit smoking timetable",
@@ -3748,59 +3621,55 @@
           }
         ]
       },
-      "amplitude": {
-        "page": "/prepare-to-quit-smoking",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
-      "url": "/nicotine-patch-side-effects",
-      "section": "article",
-      "source": "src/app/nicotine-patch-side-effects/page.tsx",
+      "url": "/guides/nausea",
+      "section": "guide",
+      "source": "src/lib/blouGuides.ts",
       "status": "live",
-      "title": "Nicotine patch side effects: what’s normal and not | Blou",
-      "description": "Nicotine patch side effects: skin rash, vivid dreams, the 21 mg dose, how long you can wear a patch, overdose signs and when to call a doctor.",
-      "h1": "Nicotine patch side effects: what’s normal and when to call a doctor",
+      "title": "How long does nausea last after quitting smoking? | Blou",
+      "description": "Short-lived queasiness is a known withdrawal accompaniment Plan small frequent meals bland foods ginger tea and pacing NRT dosing rather than starving the quit.",
+      "h1": "How long does nausea last after quitting smoking?",
       "keywordsMeta": [
-        "nicotine patch side effects",
-        "side effects of nicotine patch 21 mg",
-        "nicotine patch skin rash",
-        "how long can you wear a nicotine patch",
-        "nicotine patch vivid dreams"
+        "nausea after quitting smoking",
+        "quit smoking",
+        "nicotine withdrawal",
+        "nausea"
       ],
-      "published": "2026-10-15",
-      "modified": "2026-10-15",
+      "published": "2026-05-08",
+      "modified": "2026-05-08",
       "schemaTypes": [
         "Organization",
         "WebSite",
         "MobileApplication",
         "MedicalWebPage",
         "Article",
+        "WebPage",
         "BreadcrumbList",
         "FAQPage"
       ],
-      "words": 2584,
-      "faqCount": 7,
+      "words": 881,
+      "faqCount": 4,
       "appStoreCtas": 3,
       "internalLinksOut": [
         "/",
-        "/quit-smoking-with-nicotine-patch",
-        "/tools/nicotine-patch-plan",
+        "/guides",
         "/go/app",
-        "/nicotine-withdrawal-timeline",
-        "/combination-nrt-quit-smoking",
-        "/nicotine-patch-vs-gum",
-        "/chantix-side-effects",
-        "/how-to-quit-smoking",
-        "/zyn-vs-cigarettes"
+        "/nicotine-withdrawal-symptoms",
+        "/guides/constipation",
+        "/guides/diarrhea",
+        "/guides/headaches",
+        "/guides/cravings",
+        "/quit-smoking-with-anxiety",
+        "/prepare-to-quit-smoking",
+        "/quit-smoking-timeline",
+        "/tools"
       ],
-      "linkedFrom": 4,
-      "primaryKeyword": "nicotine patch side effects",
+      "linkedFrom": 6,
+      "primaryKeyword": "nausea after quitting smoking",
       "secondaryKeywords": null,
       "intent": null,
       "funnelStage": null,
@@ -3810,36 +3679,23 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
-        "clicks": 1,
-        "impressions": 24,
-        "ctr": 0.0417,
-        "position": 31.3,
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 9.1,
         "prev": {
-          "clicks": 0,
-          "impressions": 30,
-          "ctr": 0,
-          "position": 45.8
+          "clicks": 1,
+          "impressions": 131,
+          "ctr": 0.0076,
+          "position": 7.8
         },
-        "topQueries": [
-          {
-            "query": "allergic reaction to nicotine",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 58
-          },
-          {
-            "query": "does nicotine patches have side effects",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 69
-          }
-        ]
+        "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -3889,18 +3745,18 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 22,
         "ctr": 0,
-        "position": 21.3,
+        "position": 24.4,
         "prev": {
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 10,
           "ctr": 0,
-          "position": 14.1
+          "position": 14.5
         },
         "topQueries": [
           {
@@ -3920,179 +3776,20 @@
             "impressions": 1,
             "clicks": 0,
             "position": 30
+          },
+          {
+            "query": "not smoking calculator",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 88
           }
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "page-2"
       ]
-    },
-    {
-      "url": "/can-lungs-heal-after-smoking",
-      "section": "article",
-      "source": "src/app/can-lungs-heal-after-smoking/page.tsx",
-      "status": "live",
-      "title": "Can your lungs heal from smoking? Recovery timeline | Blou",
-      "description": "Can your lungs heal from smoking? What recovers after you quit, month by month and by years smoked (5, 10, 20, 30+), and what damage stays.",
-      "h1": "Can your lungs heal from smoking?",
-      "keywordsMeta": [
-        "can your lungs heal from smoking",
-        "can lungs heal after 20 years of smoking",
-        "do lungs recover after smoking",
-        "how long for lungs to heal after quitting smoking",
-        "lung recovery after quitting smoking"
-      ],
-      "published": "2026-10-15",
-      "modified": "2026-10-15",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 2757,
-      "faqCount": 6,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/tools/lung-recovery",
-        "/go/app",
-        "/guides/what-happens-after-3-days",
-        "/guides/cough",
-        "/quit-smoking-timeline",
-        "/tools/pack-year-calculator",
-        "/health-benefits-of-quitting-smoking",
-        "/how-to-quit-smoking",
-        "/quit-smoking-with-asthma",
-        "/guides/shortness-of-breath",
-        "/smokers-lungs-vs-healthy-lungs"
-      ],
-      "linkedFrom": 5,
-      "primaryKeyword": "can your lungs heal from smoking",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 15,
-        "ctr": 0,
-        "position": 9.8,
-        "prev": {
-          "clicks": 0,
-          "impressions": 51,
-          "ctr": 0,
-          "position": 42.6
-        },
-        "topQueries": [
-          {
-            "query": "does smokers lungs recover",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 41
-          }
-        ]
-      },
-      "amplitude": {
-        "page": "/can-lungs-heal-after-smoking",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/tools",
-      "section": "tool",
-      "source": "src/app/tools/page.tsx",
-      "status": "live",
-      "title": "Free quit smoking tools: calculators & timelines | Blou",
-      "description": "Free tools for people quitting smoking: money saved calculator, lung recovery timeline, and country-specific calculators with locally sourced pack prices.",
-      "h1": "Quit smoking calculators & timelines",
-      "keywordsMeta": [
-        "quit smoking calculator",
-        "money saved calculator",
-        "lung recovery timeline",
-        "smoke free tools"
-      ],
-      "published": null,
-      "modified": null,
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 404,
-      "faqCount": 4,
-      "appStoreCtas": 1,
-      "internalLinksOut": [
-        "/",
-        "/go/app",
-        "/quit-smoking-timeline",
-        "/tools/pack-year-calculator",
-        "/tools/nicotine-patch-plan",
-        "/tools/nicotine-pouch-calculator",
-        "/quit-smoking-help",
-        "/tools/money-saved",
-        "/tools/lung-recovery",
-        "/calculators",
-        "/calculators/united-states",
-        "/calculators/united-kingdom",
-        "/calculators/australia",
-        "/calculators/vietnam",
-        "/calculators/indonesia"
-      ],
-      "linkedFrom": 62,
-      "primaryKeyword": "quit smoking calculator",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 12,
-        "ctr": 0,
-        "position": 9.3,
-        "prev": {
-          "clicks": 0,
-          "impressions": 8,
-          "ctr": 0,
-          "position": 11.9
-        },
-        "topQueries": []
-      },
-      "amplitude": {
-        "page": "/tools",
-        "views": 8,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
-      "issues": []
     },
     {
       "url": "/quit-smoking-help",
@@ -4199,20 +3896,38 @@
       "suppressUntil": "2026-12-15",
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 16,
         "ctr": 0,
-        "position": 11.2,
+        "position": 44.8,
         "prev": {
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 4,
           "ctr": 0,
-          "position": 27.5
+          "position": 17.8
         },
         "topQueries": [
+          {
+            "query": "where can i get free patches to quit smoking",
+            "impressions": 3,
+            "clicks": 0,
+            "position": 85
+          },
+          {
+            "query": "free nicotine patches",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 89
+          },
+          {
+            "query": "free quit smoking",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 69
+          },
           {
             "query": "wv quit smoking",
             "impressions": 1,
@@ -4223,15 +3938,300 @@
       },
       "amplitude": {
         "page": "/quit-smoking-help",
-        "views": 2,
+        "views": 1,
         "appStoreClicks": 0,
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-02",
-      "issues": [
-        "page-2"
-      ]
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/nicotine-patch-side-effects",
+      "section": "article",
+      "source": "src/app/nicotine-patch-side-effects/page.tsx",
+      "status": "live",
+      "title": "Nicotine patch side effects: what’s normal and not | Blou",
+      "description": "Nicotine patch side effects: skin rash, vivid dreams, the 21 mg dose, how long you can wear a patch, overdose signs and when to call a doctor.",
+      "h1": "Nicotine patch side effects: what’s normal and when to call a doctor",
+      "keywordsMeta": [
+        "nicotine patch side effects",
+        "side effects of nicotine patch 21 mg",
+        "nicotine patch skin rash",
+        "how long can you wear a nicotine patch",
+        "nicotine patch vivid dreams"
+      ],
+      "published": "2026-10-15",
+      "modified": "2026-10-15",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 2584,
+      "faqCount": 7,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/quit-smoking-with-nicotine-patch",
+        "/tools/nicotine-patch-plan",
+        "/go/app",
+        "/nicotine-withdrawal-timeline",
+        "/combination-nrt-quit-smoking",
+        "/nicotine-patch-vs-gum",
+        "/chantix-side-effects",
+        "/how-to-quit-smoking",
+        "/zyn-vs-cigarettes"
+      ],
+      "linkedFrom": 4,
+      "primaryKeyword": "nicotine patch side effects",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 1,
+        "impressions": 15,
+        "ctr": 0.0667,
+        "position": 8.9,
+        "prev": {
+          "clicks": 0,
+          "impressions": 40,
+          "ctr": 0,
+          "position": 50
+        },
+        "topQueries": []
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/can-lungs-heal-after-smoking",
+      "section": "article",
+      "source": "src/app/can-lungs-heal-after-smoking/page.tsx",
+      "status": "live",
+      "title": "Can your lungs heal from smoking? Recovery timeline | Blou",
+      "description": "Can your lungs heal from smoking? What recovers after you quit, month by month and by years smoked (5, 10, 20, 30+), and what damage stays.",
+      "h1": "Can your lungs heal from smoking?",
+      "keywordsMeta": [
+        "can your lungs heal from smoking",
+        "can lungs heal after 20 years of smoking",
+        "do lungs recover after smoking",
+        "how long for lungs to heal after quitting smoking",
+        "lung recovery after quitting smoking"
+      ],
+      "published": "2026-10-15",
+      "modified": "2026-10-15",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 2757,
+      "faqCount": 6,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/tools/lung-recovery",
+        "/go/app",
+        "/guides/what-happens-after-3-days",
+        "/guides/cough",
+        "/quit-smoking-timeline",
+        "/tools/pack-year-calculator",
+        "/health-benefits-of-quitting-smoking",
+        "/how-to-quit-smoking",
+        "/quit-smoking-with-asthma",
+        "/guides/shortness-of-breath",
+        "/smokers-lungs-vs-healthy-lungs"
+      ],
+      "linkedFrom": 5,
+      "primaryKeyword": "can your lungs heal from smoking",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 10,
+        "prev": {
+          "clicks": 0,
+          "impressions": 52,
+          "ctr": 0,
+          "position": 41.9
+        },
+        "topQueries": [
+          {
+            "query": "does smokers lungs recover",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 41
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/tools",
+      "section": "tool",
+      "source": "src/app/tools/page.tsx",
+      "status": "live",
+      "title": "Free quit smoking tools: calculators & timelines | Blou",
+      "description": "Free tools for people quitting smoking: money saved calculator, lung recovery timeline, and country-specific calculators with locally sourced pack prices.",
+      "h1": "Quit smoking calculators & timelines",
+      "keywordsMeta": [
+        "quit smoking calculator",
+        "money saved calculator",
+        "lung recovery timeline",
+        "smoke free tools"
+      ],
+      "published": null,
+      "modified": null,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 404,
+      "faqCount": 4,
+      "appStoreCtas": 1,
+      "internalLinksOut": [
+        "/",
+        "/go/app",
+        "/quit-smoking-timeline",
+        "/tools/pack-year-calculator",
+        "/tools/nicotine-patch-plan",
+        "/tools/nicotine-pouch-calculator",
+        "/quit-smoking-help",
+        "/tools/money-saved",
+        "/tools/lung-recovery",
+        "/calculators",
+        "/calculators/united-states",
+        "/calculators/united-kingdom",
+        "/calculators/australia",
+        "/calculators/vietnam",
+        "/calculators/indonesia"
+      ],
+      "linkedFrom": 62,
+      "primaryKeyword": "quit smoking calculator",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 9.6,
+        "prev": {
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 11.2
+        },
+        "topQueries": []
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/blou-vs-quitstart",
+      "section": "comparison",
+      "source": "src/app/blou-vs-quitstart/page.tsx",
+      "status": "live",
+      "title": "Blou vs quitSTART (2026): the CDC app compared | Blou",
+      "description": "Blou vs quitSTART, honestly compared: Blou is an iPhone subscription app that shows your recovery; quitSTART is a free, government-backed app.",
+      "h1": "Blou vs quitSTART",
+      "keywordsMeta": [
+        "blou vs quitstart",
+        "quitstart app review",
+        "CDC quit smoking app",
+        "quitstart vs blou",
+        "best free quit smoking app",
+        "quit smoking app comparison"
+      ],
+      "published": "2026-05-20",
+      "modified": "2026-10-13",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 839,
+      "faqCount": 5,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/best-quit-smoking-apps",
+        "/go/app",
+        "/guides/what-happens-after-1-week",
+        "/how-to-quit-smoking",
+        "/prepare-to-quit-smoking",
+        "/quit-smoking-app-for-iphone"
+      ],
+      "linkedFrom": 2,
+      "primaryKeyword": "blou vs quitstart",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 5.6,
+        "prev": null,
+        "topQueries": []
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
     },
     {
       "url": "/quit-smoking-help/north-dakota",
@@ -4285,8 +4285,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 8,
@@ -4320,73 +4320,10 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "page-2"
       ]
-    },
-    {
-      "url": "/blou-vs-quitstart",
-      "section": "comparison",
-      "source": "src/app/blou-vs-quitstart/page.tsx",
-      "status": "live",
-      "title": "Blou vs quitSTART (2026): the CDC app compared | Blou",
-      "description": "Blou vs quitSTART, honestly compared: Blou is an iPhone subscription app that shows your recovery; quitSTART is a free, government-backed app.",
-      "h1": "Blou vs quitSTART",
-      "keywordsMeta": [
-        "blou vs quitstart",
-        "quitstart app review",
-        "CDC quit smoking app",
-        "quitstart vs blou",
-        "best free quit smoking app",
-        "quit smoking app comparison"
-      ],
-      "published": "2026-05-20",
-      "modified": "2026-10-13",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "Article",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 839,
-      "faqCount": 5,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/best-quit-smoking-apps",
-        "/go/app",
-        "/guides/what-happens-after-1-week",
-        "/how-to-quit-smoking",
-        "/prepare-to-quit-smoking",
-        "/quit-smoking-app-for-iphone"
-      ],
-      "linkedFrom": 2,
-      "primaryKeyword": "blou vs quitstart",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 5.3,
-        "prev": null,
-        "topQueries": []
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
     },
     {
       "url": "/how-to-quit-smoking",
@@ -4455,8 +4392,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 6,
@@ -4472,12 +4409,12 @@
       },
       "amplitude": {
         "page": "/how-to-quit-smoking",
-        "views": 7,
+        "views": 1,
         "appStoreClicks": 0,
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -4528,8 +4465,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 5,
@@ -4539,8 +4476,83 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
+    },
+    {
+      "url": "/quit-smoking-help/connecticut",
+      "section": "state",
+      "source": null,
+      "status": "live",
+      "title": "Free help to quit smoking in Connecticut | Blou",
+      "description": "CT Quitline, free nicotine patches, and what smoking costs in Connecticut: $4.35 state tax per pack. Sourced from CDC data.",
+      "h1": "Free help to quit smoking in Connecticut",
+      "keywordsMeta": [
+        "quit smoking Connecticut",
+        "free nicotine patches Connecticut",
+        "Connecticut quitline",
+        "cigarette tax Connecticut",
+        "cigarette prices in Connecticut"
+      ],
+      "published": "2026-10-15",
+      "modified": "2026-10-15",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 805,
+      "faqCount": 5,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/quit-smoking-help",
+        "/go/app",
+        "/how-to-quit-smoking",
+        "/quit-smoking-timeline",
+        "/quit-smoking-help/arkansas",
+        "/quit-smoking-help/california",
+        "/quit-smoking-help/colorado",
+        "/quit-smoking-help/delaware",
+        "/quit-smoking-help/district-of-columbia",
+        "/quit-smoking-help/florida"
+      ],
+      "linkedFrom": 7,
+      "primaryKeyword": "quit smoking Connecticut",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 20.6,
+        "prev": null,
+        "topQueries": [
+          {
+            "query": "quit vaping connecticut",
+            "impressions": 4,
+            "clicks": 0,
+            "position": 24
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": [
+        "page-2"
+      ]
     },
     {
       "url": "/quit-smoking-with-nicotine-gum",
@@ -4600,8 +4612,8 @@
       "suppressUntil": "2026-12-14",
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 5,
@@ -4609,9 +4621,9 @@
         "position": 54,
         "prev": {
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 40.8
+          "position": 38.2
         },
         "topQueries": [
           {
@@ -4635,86 +4647,132 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
-      "url": "/guides/dreams-and-sleep",
-      "section": "guide",
-      "source": "src/lib/blouGuides.ts",
+      "url": "/blou-vs-flamy",
+      "section": "comparison",
+      "source": "src/app/blou-vs-flamy/page.tsx",
       "status": "live",
-      "title": "Vivid dreams after quitting smoking: why and how long | Blou",
-      "description": "Vivid dreams after quitting smoking often start in week 1 and ease within 2 to 4 weeks. Why they happen, patch and Chantix tips, and when to get help.",
-      "h1": "Vivid dreams after quitting smoking: why and how long they last",
+      "title": "Blou vs Flamy (2026): which quit app fits you? | Blou",
+      "description": "Blou vs Flamy: honest comparison. Flamy emphasizes lightweight daily challenges; Blou emphasizes visual progress and craving speed on iPhone.",
+      "h1": "Blou vs Flamy",
       "keywordsMeta": [
-        "vivid dreams after quitting smoking",
-        "quit smoking",
-        "nicotine withdrawal",
-        "vivid dreams"
+        "blou vs flamy",
+        "flamy quit smoking app",
+        "quit smoking app comparison"
       ],
-      "published": "2026-05-08",
-      "modified": "2026-10-30",
+      "published": "2026-05-13",
+      "modified": "2026-10-13",
       "schemaTypes": [
         "Organization",
         "WebSite",
         "MobileApplication",
-        "MedicalWebPage",
         "Article",
-        "WebPage",
         "BreadcrumbList",
         "FAQPage"
       ],
-      "words": 1588,
-      "faqCount": 6,
+      "words": 577,
+      "faqCount": 4,
       "appStoreCtas": 3,
       "internalLinksOut": [
         "/",
-        "/guides",
+        "/best-quit-smoking-apps",
         "/go/app",
-        "/nicotine-withdrawal-symptoms",
-        "/guides/insomnia",
-        "/guides/cravings",
-        "/guides/caffeine-sensitivity",
-        "/quit-smoking-with-anxiety",
-        "/guides/what-happens-after-3-days",
-        "/guides/what-happens-after-1-week",
-        "/quit-smoking-timeline",
-        "/tools"
+        "/quit-smoking-app-for-iphone",
+        "/how-to-quit-smoking"
       ],
-      "linkedFrom": 9,
-      "primaryKeyword": "vivid dreams after quitting smoking",
+      "linkedFrom": 3,
+      "primaryKeyword": "blou vs flamy",
       "secondaryKeywords": null,
       "intent": null,
       "funnelStage": null,
       "priority": null,
-      "linearIssue": "BLO-12",
+      "linearIssue": null,
       "notes": null,
-      "suppressUntil": "2026-11-20",
+      "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 9,
+        "position": 1.3,
         "prev": {
           "clicks": 0,
-          "impressions": 357,
+          "impressions": 1,
           "ctr": 0,
-          "position": 8.4
+          "position": 10
         },
         "topQueries": []
       },
-      "amplitude": {
-        "page": "/guides/dreams-and-sleep",
-        "views": 2,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/blou-vs-smoke-free",
+      "section": "comparison",
+      "source": "src/app/blou-vs-smoke-free/page.tsx",
+      "status": "live",
+      "title": "Blou vs Smoke Free (2026): which quit app fits you? | Blou",
+      "description": "Blou vs Smoke Free, honestly compared: Blou is an iPhone subscription app that shows your own recovery; Smoke Free offers cross-platform missions.",
+      "h1": "Blou vs Smoke Free",
+      "keywordsMeta": [
+        "blou vs smoke free",
+        "smoke free vs blou",
+        "quit smoking app comparison",
+        "best quit smoking app"
+      ],
+      "published": "2026-05-09",
+      "modified": "2026-10-13",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 696,
+      "faqCount": 4,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/best-quit-smoking-apps",
+        "/go/app",
+        "/tools/money-saved",
+        "/how-to-quit-smoking",
+        "/quit-smoking-with-nicotine-patch",
+        "/quit-smoking-with-nicotine-gum",
+        "/quit-smoking-app-for-iphone"
+      ],
+      "linkedFrom": 2,
+      "primaryKeyword": "blou vs smoke free",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 5.3,
+        "prev": null,
+        "topQueries": []
       },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -4768,18 +4826,18 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 11,
+        "position": 6.3,
         "prev": {
           "clicks": 0,
           "impressions": 15,
           "ctr": 0,
-          "position": 9.7
+          "position": 10.7
         },
         "topQueries": []
       },
@@ -4790,10 +4848,8 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-02",
-      "issues": [
-        "page-2"
-      ]
+      "lastChecked": "2026-12-03",
+      "issues": []
     },
     {
       "url": "/guides/sore-gums",
@@ -4846,244 +4902,23 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 8,
+        "position": 7.7,
         "prev": {
           "clicks": 0,
           "impressions": 11,
           "ctr": 0,
-          "position": 15.4
-        },
-        "topQueries": []
-      },
-      "amplitude": {
-        "page": "/guides/sore-gums",
-        "views": 2,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/are-zyns-bad-for-you",
-      "section": "article",
-      "source": "src/app/are-zyns-bad-for-you/page.tsx",
-      "status": "live",
-      "title": "Are Zyns bad for you? What the evidence says | Blou",
-      "description": "Are Zyns bad for you? What the FDA authorization means, plus the evidence on nicotine addiction, gums, heart rate, youth use and Zyn vs smoking.",
-      "h1": "Are Zyns bad for you? A balanced look at the evidence",
-      "keywordsMeta": [
-        "are zyns bad for you",
-        "are zyn pouches bad for you",
-        "is zyn bad for you",
-        "zyn side effects",
-        "nicotine pouches health risks"
-      ],
-      "published": "2026-10-15",
-      "modified": "2026-10-15",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "MedicalWebPage",
-        "Article",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 2594,
-      "faqCount": 7,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/quit-zyn",
-        "/zyn-vs-cigarettes",
-        "/go/app",
-        "/guides/sore-gums",
-        "/tools/nicotine-pouch-calculator",
-        "/quit-smoking-with-nicotine-gum",
-        "/quit-smoking-with-nicotine-lozenge",
-        "/zyn-withdrawal",
-        "/swallowed-a-zyn"
-      ],
-      "linkedFrom": 6,
-      "primaryKeyword": "are zyns bad for you",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 74,
-        "prev": {
-          "clicks": 0,
-          "impressions": 16,
-          "ctr": 0,
-          "position": 17.9
-        },
-        "topQueries": [
-          {
-            "query": "are zyns bad for your lungs",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 63
-          },
-          {
-            "query": "is zyn bad for your heart",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 62
-          },
-          {
-            "query": "is zyn okay for you",
-            "impressions": 1,
-            "clicks": 0,
-            "position": 97
-          }
-        ]
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/blou-vs-flamy",
-      "section": "comparison",
-      "source": "src/app/blou-vs-flamy/page.tsx",
-      "status": "live",
-      "title": "Blou vs Flamy (2026): which quit app fits you? | Blou",
-      "description": "Blou vs Flamy: honest comparison. Flamy emphasizes lightweight daily challenges; Blou emphasizes visual progress and craving speed on iPhone.",
-      "h1": "Blou vs Flamy",
-      "keywordsMeta": [
-        "blou vs flamy",
-        "flamy quit smoking app",
-        "quit smoking app comparison"
-      ],
-      "published": "2026-05-13",
-      "modified": "2026-10-13",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "Article",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 577,
-      "faqCount": 4,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/best-quit-smoking-apps",
-        "/go/app",
-        "/quit-smoking-app-for-iphone",
-        "/how-to-quit-smoking"
-      ],
-      "linkedFrom": 3,
-      "primaryKeyword": "blou vs flamy",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 1.3,
-        "prev": {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 10
+          "position": 15.2
         },
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/blou-vs-smoke-free",
-      "section": "comparison",
-      "source": "src/app/blou-vs-smoke-free/page.tsx",
-      "status": "live",
-      "title": "Blou vs Smoke Free (2026): which quit app fits you? | Blou",
-      "description": "Blou vs Smoke Free, honestly compared: Blou is an iPhone subscription app that shows your own recovery; Smoke Free offers cross-platform missions.",
-      "h1": "Blou vs Smoke Free",
-      "keywordsMeta": [
-        "blou vs smoke free",
-        "smoke free vs blou",
-        "quit smoking app comparison",
-        "best quit smoking app"
-      ],
-      "published": "2026-05-09",
-      "modified": "2026-10-13",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "Article",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 696,
-      "faqCount": 4,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/best-quit-smoking-apps",
-        "/go/app",
-        "/tools/money-saved",
-        "/how-to-quit-smoking",
-        "/quit-smoking-with-nicotine-patch",
-        "/quit-smoking-with-nicotine-gum",
-        "/quit-smoking-app-for-iphone"
-      ],
-      "linkedFrom": 2,
-      "primaryKeyword": "blou vs smoke free",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 5.3,
-        "prev": null,
-        "topQueries": []
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -5138,8 +4973,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 3,
@@ -5154,7 +4989,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -5209,8 +5044,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 3,
@@ -5227,8 +5062,76 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
+    },
+    {
+      "url": "/quit-smoking-help/wyoming",
+      "section": "state",
+      "source": null,
+      "status": "live",
+      "title": "Free help to quit smoking in Wyoming | Blou",
+      "description": "Wyoming Quit Tobacco Program, free nicotine patches, and what smoking costs in Wyoming: $0.60 state tax per pack. Sourced from CDC data.",
+      "h1": "Free help to quit smoking in Wyoming",
+      "keywordsMeta": [
+        "quit smoking Wyoming",
+        "free nicotine patches Wyoming",
+        "Wyoming quitline",
+        "cigarette tax Wyoming",
+        "cigarette prices in Wyoming"
+      ],
+      "published": "2026-10-15",
+      "modified": "2026-10-15",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 818,
+      "faqCount": 5,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/quit-smoking-help",
+        "/go/app",
+        "/how-to-quit-smoking",
+        "/quit-smoking-timeline",
+        "/quit-smoking-help/alabama",
+        "/quit-smoking-help/alaska",
+        "/quit-smoking-help/arizona",
+        "/quit-smoking-help/washington",
+        "/quit-smoking-help/west-virginia",
+        "/quit-smoking-help/wisconsin"
+      ],
+      "linkedFrom": 7,
+      "primaryKeyword": "quit smoking Wyoming",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 22.3,
+        "prev": null,
+        "topQueries": []
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
+      "issues": [
+        "page-2"
+      ]
     },
     {
       "url": "/quit-vaping",
@@ -5288,8 +5191,8 @@
       "suppressUntil": "2026-12-01",
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 3,
@@ -5304,7 +5207,91 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/are-zyns-bad-for-you",
+      "section": "article",
+      "source": "src/app/are-zyns-bad-for-you/page.tsx",
+      "status": "live",
+      "title": "Are Zyns bad for you? What the evidence says | Blou",
+      "description": "Are Zyns bad for you? What the FDA authorization means, plus the evidence on nicotine addiction, gums, heart rate, youth use and Zyn vs smoking.",
+      "h1": "Are Zyns bad for you? A balanced look at the evidence",
+      "keywordsMeta": [
+        "are zyns bad for you",
+        "are zyn pouches bad for you",
+        "is zyn bad for you",
+        "zyn side effects",
+        "nicotine pouches health risks"
+      ],
+      "published": "2026-10-15",
+      "modified": "2026-10-15",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 2594,
+      "faqCount": 7,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/quit-zyn",
+        "/zyn-vs-cigarettes",
+        "/go/app",
+        "/guides/sore-gums",
+        "/tools/nicotine-pouch-calculator",
+        "/quit-smoking-with-nicotine-gum",
+        "/quit-smoking-with-nicotine-lozenge",
+        "/zyn-withdrawal",
+        "/swallowed-a-zyn"
+      ],
+      "linkedFrom": 6,
+      "primaryKeyword": "are zyns bad for you",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": null,
+      "notes": null,
+      "suppressUntil": null,
+      "gsc": {
+        "window": {
+          "start": "2026-11-03",
+          "end": "2026-11-30"
+        },
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 62.5,
+        "prev": {
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 22.5
+        },
+        "topQueries": [
+          {
+            "query": "are zyns bad for your lungs",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 63
+          },
+          {
+            "query": "is zyn bad for your heart",
+            "impressions": 1,
+            "clicks": 0,
+            "position": 62
+          }
+        ]
+      },
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -5354,8 +5341,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 2,
@@ -5370,7 +5357,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -5423,8 +5410,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 2,
@@ -5432,14 +5419,14 @@
         "position": 7.5,
         "prev": {
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 10,
           "ctr": 0,
-          "position": 25.4
+          "position": 30.8
         },
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -5487,8 +5474,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 1,
@@ -5498,7 +5485,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -5550,8 +5537,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 1,
@@ -5566,76 +5553,10 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
-    },
-    {
-      "url": "/quit-smoking-help/connecticut",
-      "section": "state",
-      "source": null,
-      "status": "live",
-      "title": "Free help to quit smoking in Connecticut | Blou",
-      "description": "CT Quitline, free nicotine patches, and what smoking costs in Connecticut: $4.35 state tax per pack. Sourced from CDC data.",
-      "h1": "Free help to quit smoking in Connecticut",
-      "keywordsMeta": [
-        "quit smoking Connecticut",
-        "free nicotine patches Connecticut",
-        "Connecticut quitline",
-        "cigarette tax Connecticut",
-        "cigarette prices in Connecticut"
-      ],
-      "published": "2026-10-15",
-      "modified": "2026-10-15",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "Article",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 805,
-      "faqCount": 5,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/quit-smoking-help",
-        "/go/app",
-        "/how-to-quit-smoking",
-        "/quit-smoking-timeline",
-        "/quit-smoking-help/arkansas",
-        "/quit-smoking-help/california",
-        "/quit-smoking-help/colorado",
-        "/quit-smoking-help/delaware",
-        "/quit-smoking-help/district-of-columbia",
-        "/quit-smoking-help/florida"
-      ],
-      "linkedFrom": 7,
-      "primaryKeyword": "quit smoking Connecticut",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 7,
-        "prev": null,
-        "topQueries": []
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
     },
     {
       "url": "/quit-smoking-help/mississippi",
@@ -5689,8 +5610,8 @@
       "suppressUntil": null,
       "gsc": {
         "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
+          "start": "2026-11-03",
+          "end": "2026-11-30"
         },
         "clicks": 0,
         "impressions": 1,
@@ -5700,73 +5621,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-02",
-      "issues": []
-    },
-    {
-      "url": "/quit-smoking-help/wyoming",
-      "section": "state",
-      "source": null,
-      "status": "live",
-      "title": "Free help to quit smoking in Wyoming | Blou",
-      "description": "Wyoming Quit Tobacco Program, free nicotine patches, and what smoking costs in Wyoming: $0.60 state tax per pack. Sourced from CDC data.",
-      "h1": "Free help to quit smoking in Wyoming",
-      "keywordsMeta": [
-        "quit smoking Wyoming",
-        "free nicotine patches Wyoming",
-        "Wyoming quitline",
-        "cigarette tax Wyoming",
-        "cigarette prices in Wyoming"
-      ],
-      "published": "2026-10-15",
-      "modified": "2026-10-15",
-      "schemaTypes": [
-        "Organization",
-        "WebSite",
-        "MobileApplication",
-        "Article",
-        "BreadcrumbList",
-        "FAQPage"
-      ],
-      "words": 818,
-      "faqCount": 5,
-      "appStoreCtas": 3,
-      "internalLinksOut": [
-        "/",
-        "/quit-smoking-help",
-        "/go/app",
-        "/how-to-quit-smoking",
-        "/quit-smoking-timeline",
-        "/quit-smoking-help/alabama",
-        "/quit-smoking-help/alaska",
-        "/quit-smoking-help/arizona",
-        "/quit-smoking-help/washington",
-        "/quit-smoking-help/west-virginia",
-        "/quit-smoking-help/wisconsin"
-      ],
-      "linkedFrom": 7,
-      "primaryKeyword": "quit smoking Wyoming",
-      "secondaryKeywords": null,
-      "intent": null,
-      "funnelStage": null,
-      "priority": null,
-      "linearIssue": null,
-      "notes": null,
-      "suppressUntil": null,
-      "gsc": {
-        "window": {
-          "start": "2026-11-01",
-          "end": "2026-11-28"
-        },
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 8,
-        "prev": null,
-        "topQueries": []
-      },
-      "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -5806,7 +5661,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "orphan"
       ]
@@ -5861,7 +5716,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -5907,7 +5762,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -5954,7 +5809,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6002,7 +5857,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -6057,7 +5912,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -6113,7 +5968,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -6170,7 +6025,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6224,7 +6079,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6279,7 +6134,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6332,7 +6187,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6387,14 +6242,8 @@
       "notes": null,
       "suppressUntil": null,
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/caffeine-sensitivity",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6449,7 +6298,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6503,14 +6352,8 @@
       "notes": null,
       "suppressUntil": null,
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/concentration",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6566,14 +6409,8 @@
       "notes": null,
       "suppressUntil": null,
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/constipation",
-        "views": 3,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6626,7 +6463,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6681,7 +6518,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6736,7 +6573,64 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
+      "issues": []
+    },
+    {
+      "url": "/guides/dreams-and-sleep",
+      "section": "guide",
+      "source": "src/lib/blouGuides.ts",
+      "status": "live",
+      "title": "Vivid dreams after quitting smoking: why and how long | Blou",
+      "description": "Vivid dreams after quitting smoking often start in week 1 and ease within 2 to 4 weeks. Why they happen, patch and Chantix tips, and when to get help.",
+      "h1": "Vivid dreams after quitting smoking: why and how long they last",
+      "keywordsMeta": [
+        "vivid dreams after quitting smoking",
+        "quit smoking",
+        "nicotine withdrawal",
+        "vivid dreams"
+      ],
+      "published": "2026-05-08",
+      "modified": "2026-10-30",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "WebPage",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "words": 1588,
+      "faqCount": 6,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/guides",
+        "/go/app",
+        "/nicotine-withdrawal-symptoms",
+        "/guides/insomnia",
+        "/guides/cravings",
+        "/guides/caffeine-sensitivity",
+        "/quit-smoking-with-anxiety",
+        "/guides/what-happens-after-3-days",
+        "/guides/what-happens-after-1-week",
+        "/quit-smoking-timeline",
+        "/tools"
+      ],
+      "linkedFrom": 9,
+      "primaryKeyword": "vivid dreams after quitting smoking",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": "BLO-12",
+      "notes": null,
+      "suppressUntil": "2026-11-20",
+      "gsc": null,
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6790,7 +6684,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6850,7 +6744,7 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6905,7 +6799,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -6957,14 +6851,8 @@
       "notes": null,
       "suppressUntil": null,
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/hair-loss",
-        "views": 2,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7016,14 +6904,8 @@
       "notes": null,
       "suppressUntil": null,
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/headaches",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7077,7 +6959,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7131,7 +7013,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7187,7 +7069,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7241,7 +7123,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7295,14 +7177,8 @@
       "notes": null,
       "suppressUntil": "2026-11-30",
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/libido",
-        "views": 2,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7356,7 +7232,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7410,7 +7286,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7465,7 +7341,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7518,7 +7394,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7572,7 +7448,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7624,14 +7500,8 @@
       "notes": null,
       "suppressUntil": null,
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/skin-changes",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7685,7 +7555,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7738,14 +7608,8 @@
       "notes": null,
       "suppressUntil": null,
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/sneezing",
-        "views": 2,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7799,7 +7663,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7854,7 +7718,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7909,7 +7773,7 @@
       "suppressUntil": "2026-11-27",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -7964,7 +7828,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8018,7 +7882,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8071,7 +7935,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8124,7 +7988,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8178,7 +8042,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8231,14 +8095,8 @@
       "notes": null,
       "suppressUntil": null,
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/what-happens-after-3-months",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8290,14 +8148,8 @@
       "notes": null,
       "suppressUntil": null,
       "gsc": null,
-      "amplitude": {
-        "page": "/guides/what-happens-after-5-years",
-        "views": 1,
-        "appStoreClicks": 0,
-        "toolInputs": 0,
-        "clickRate": 0
-      },
-      "lastChecked": "2026-12-02",
+      "amplitude": null,
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8351,7 +8203,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8413,7 +8265,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8466,7 +8318,7 @@
       "suppressUntil": "2026-12-03",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8521,7 +8373,7 @@
       "suppressUntil": "2026-12-22",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8573,7 +8425,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8625,7 +8477,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -8680,7 +8532,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -8734,7 +8586,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -8837,7 +8689,7 @@
       "suppressUntil": "2026-12-18",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8897,7 +8749,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -8948,7 +8800,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9004,7 +8856,7 @@
       "suppressUntil": "2026-12-17",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9057,7 +8909,7 @@
       "suppressUntil": "2026-12-23",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9095,7 +8947,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9145,7 +8997,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9212,7 +9064,7 @@
         "toolInputs": 0,
         "clickRate": 0.5
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9262,7 +9114,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -9326,7 +9178,7 @@
       "suppressUntil": "2026-12-21",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9381,7 +9233,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9436,7 +9288,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9497,7 +9349,7 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9552,7 +9404,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9607,7 +9459,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9662,7 +9514,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9717,7 +9569,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9772,7 +9624,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9827,7 +9679,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9882,7 +9734,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9937,7 +9789,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -9992,7 +9844,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10047,7 +9899,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10102,7 +9954,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10157,7 +10009,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10212,7 +10064,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10267,7 +10119,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10322,7 +10174,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10377,7 +10229,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10432,7 +10284,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10487,7 +10339,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10542,7 +10394,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10597,7 +10449,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10652,7 +10504,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10707,7 +10559,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10762,7 +10614,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10817,7 +10669,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10872,7 +10724,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10927,7 +10779,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -10982,7 +10834,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11037,7 +10889,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11092,7 +10944,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11147,7 +10999,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11202,7 +11054,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11257,7 +11109,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11312,7 +11164,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11367,7 +11219,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11422,7 +11274,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11477,7 +11329,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11532,7 +11384,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11587,7 +11439,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11642,7 +11494,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11697,7 +11549,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11752,7 +11604,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11802,7 +11654,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -11854,7 +11706,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -11912,7 +11764,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -11967,7 +11819,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12024,7 +11876,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12084,7 +11936,7 @@
       "suppressUntil": "2026-12-02",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12146,7 +11998,7 @@
       "suppressUntil": "2026-11-24",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12198,7 +12050,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -12253,7 +12105,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -12307,7 +12159,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -12361,7 +12213,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12413,7 +12265,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12468,7 +12320,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12524,7 +12376,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12576,7 +12428,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12626,7 +12478,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -12679,7 +12531,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -12734,7 +12586,7 @@
       "suppressUntil": "2026-12-16",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12772,7 +12624,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12826,7 +12678,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12879,7 +12731,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12936,7 +12788,7 @@
         "toolInputs": 1,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -12989,7 +12841,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -13044,7 +12896,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": []
     },
     {
@@ -13094,7 +12946,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]
@@ -13148,7 +13000,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "issues": [
         "thin"
       ]

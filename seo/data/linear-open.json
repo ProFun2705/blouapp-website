@@ -1,6 +1,48 @@
 {
-  "fetchedAt": "2026-11-30T09:45:35.790Z",
+  "fetchedAt": "2026-12-03T13:16:43.801Z",
   "issues": [
+    {
+      "id": "BLO-72",
+      "title": "Refresh /guides/cravings for \"how to stop nicotine cravings\" (880 a month) and duration queries (1,300 + 1,000)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-72/refresh-guidescravings-for-how-to-stop-nicotine-cravings-880-a-month",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "refresh",
+        "source:research"
+      ],
+      "pageUrl": "/guides/cravings",
+      "cluster": "nicotine cravings how to stop and how long",
+      "updatedAt": "2026-11-30T09:46:38.592Z"
+    },
+    {
+      "id": "BLO-71",
+      "title": "New page: /vape-cough for \"vape cough\" (1,000 a month, LOW competition)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-71/new-page-vape-cough-for-vape-cough-1000-a-month-low-competition",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "new-content",
+        "source:research"
+      ],
+      "pageUrl": "/vape-cough",
+      "cluster": "vape cough",
+      "updatedAt": "2026-11-30T09:46:35.630Z"
+    },
+    {
+      "id": "BLO-70",
+      "title": "New page: /smokers-cough for \"smoker's cough\" (6,600 a month, LOW competition)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-70/new-page-smokers-cough-for-smokers-cough-6600-a-month-low-competition",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "new-content",
+        "source:research"
+      ],
+      "pageUrl": "/smokers-cough",
+      "cluster": "smokers cough",
+      "updatedAt": "2026-11-30T09:46:33.046Z"
+    },
     {
       "id": "BLO-69",
       "title": "New page: /is-vaping-worse-than-smoking for \"is vaping worse than smoking\" (14,800 a month, LOW competition)",
@@ -98,20 +140,6 @@
       "pageUrl": "/nicotine-gum-side-effects",
       "cluster": "nicotine gum side effects",
       "updatedAt": "2026-11-16T11:32:33.030Z"
-    },
-    {
-      "id": "BLO-61",
-      "title": "New page: /popcorn-lung-vaping, what popcorn lung is and what vaping does (about 4,400 a month, LOW competition)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-61/new-page-popcorn-lung-vaping-what-popcorn-lung-is-and-what-vaping-does",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "new-content",
-        "source:research"
-      ],
-      "pageUrl": "/popcorn-lung-vaping",
-      "cluster": "popcorn lung vaping",
-      "updatedAt": "2026-11-16T11:32:30.108Z"
     },
     {
       "id": "BLO-59",
@@ -295,34 +323,6 @@
       "pageUrl": "/guides/what-happens-after-2-days",
       "cluster": "2 days without smoking",
       "updatedAt": "2026-11-26T09:45:22.252Z"
-    },
-    {
-      "id": "BLO-44",
-      "title": "Refresh /how-to-help-someone-quit-smoking (demand up 2x, page thin)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-44/refresh-how-to-help-someone-quit-smoking-demand-up-2x-page-thin",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "refresh",
-        "source:research"
-      ],
-      "pageUrl": "/how-to-help-someone-quit-smoking",
-      "cluster": "how to help someone quit smoking",
-      "updatedAt": "2026-11-02T09:49:48.637Z"
-    },
-    {
-      "id": "BLO-43",
-      "title": "Refresh /quit-smoking-cold-turkey (crawled, not indexed since May; 1,600/mo cluster)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-43/refresh-quit-smoking-cold-turkey-crawled-not-indexed-since-may-1600mo",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "refresh",
-        "source:research"
-      ],
-      "pageUrl": "/quit-smoking-cold-turkey",
-      "cluster": "quit smoking cold turkey",
-      "updatedAt": "2026-11-02T09:49:46.058Z"
     },
     {
       "id": "BLO-39",
@@ -581,7 +581,7 @@
       ],
       "pageUrl": "/",
       "cluster": "setup:amplitude",
-      "updatedAt": "2026-11-26T09:46:40.864Z"
+      "updatedAt": "2026-12-01T09:49:07.814Z"
     }
   ]
 }
