@@ -198,7 +198,7 @@ const faqItems = [
   {
     question: "Which quit app helps with vaping?",
     answer:
-      "Blou supports quitting vaping as well as cigarettes. Flamy's release notes mention vaping support, and Quit Genius lists tobacco and nicotine use in its description. Check the listing for the exact features you need.",
+      "Blou supports quitting vaping as well as cigarettes. Flamy's release notes mention vaping support. We did not confirm vaping support for the other apps, so check each listing for the features you need.",
   },
   {
     question: "How much do quit smoking apps cost?",
