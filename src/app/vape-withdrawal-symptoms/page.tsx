@@ -12,7 +12,7 @@ import { buildArticleJsonLd, buildMetadata } from "@/lib/seo";
 import { AUTHOR, MEDICAL_REVIEWER } from "@/lib/site";
 
 const PUBLISHED = "2026-10-15";
-const MODIFIED = "2026-10-15";
+const MODIFIED = "2026-12-04";
 const CAMPAIGN = "article_vape-withdrawal-symptoms";
 const PATH = "/vape-withdrawal-symptoms";
 const TITLE = "Vape withdrawal symptoms: what to expect, how long";
@@ -200,7 +200,7 @@ export default function VapeWithdrawalSymptomsPage() {
         items={[
           { id: "quick-answer", label: "Quick answer" },
           { id: "symptoms", label: "Common vape withdrawal symptoms" },
-          { id: "how-long", label: "How long vape withdrawal lasts" },
+          { id: "how-long", label: "How long vape withdrawal lasts (summary)" },
           { id: "vs-cigarettes", label: "Vape vs cigarette withdrawal" },
           { id: "what-helps", label: "What helps" },
           { id: "when-to-get-help", label: "When to get help" },
@@ -252,52 +252,23 @@ export default function VapeWithdrawalSymptomsPage() {
         className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
       >
         <h2 className="text-xl font-semibold text-teal-950">How long does vape withdrawal last?</h2>
-        <ol className="mt-4 space-y-4 border-l-2 border-teal-200 pl-5 text-sm leading-7 text-teal-900/90">
-          <li>
-            <p className="font-semibold text-teal-950">First few hours</p>
-            <p>
-              Quit says withdrawal usually begins within a few hours of your last vape. Early
-              cravings and restlessness are the first signs.
-            </p>
-          </li>
-          <li>
-            <p className="font-semibold text-teal-950">Days 1–3: the peak</p>
-            <p>
-              In a 2020 clinical trial of daily vapers who stopped, withdrawal scores peaked in the
-              first one to two days and then declined. For comparison, the NHS says withdrawal from
-              cigarettes is strongest in the first week, especially the first 3 days.
-            </p>
-          </li>
-          <li>
-            <p className="font-semibold text-teal-950">Days 4–14: easing</p>
-            <p>
-              Smokefree.gov says the worst symptoms last a few days to a couple of weeks, and that
-              the discomfort generally eases the longer you stay vape-free.
-            </p>
-          </li>
-          <li>
-            <p className="font-semibold text-teal-950">Weeks 2–4: fading</p>
-            <p>
-              Quit says that for many people withdrawal fades and is gone after about two to four
-              weeks. Research on cigarette withdrawal shows the same pattern, with most symptoms
-              lasting 2–4 weeks.
-            </p>
-          </li>
-          <li>
-            <p className="font-semibold text-teal-950">After a month</p>
-            <p>
-              The physical side is usually over, but habit cravings can still surprise you. The NHS
-              notes that some people feel withdrawal symptoms for a few months, so don&apos;t read a
-              late craving as failure.
-            </p>
-          </li>
-        </ol>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          Quit (Australia) says withdrawal usually begins within a few hours of your last vape. In
+          a 2020 clinical trial of daily vapers who stopped, withdrawal scores peaked in the first
+          one to two days and then declined. Smokefree.gov says the worst symptoms last a few days
+          to a couple of weeks. For many people withdrawal is gone after about two to four weeks.
+        </p>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          Habit cravings can still show up after that, and the NHS notes some people feel symptoms
+          for a few months. A late craving is not failure.
+        </p>
         <p className="mt-4 text-sm leading-7 text-teal-900/90">
-          For the full picture of what changes and when, including the benefits, see the{" "}
+          Want the day-by-day picture? The{" "}
           <Link className={linkClass} href="/quit-vaping-timeline">
             quit vaping timeline
-          </Link>
-          . Patches and gum are covered in{" "}
+          </Link>{" "}
+          walks through each stage, how long it takes to quit vaping, and the benefits along the
+          way. Patches and gum are covered in{" "}
           <Link className={linkClass} href="/nrt-for-vaping">
             nicotine replacement therapy for vaping
           </Link>

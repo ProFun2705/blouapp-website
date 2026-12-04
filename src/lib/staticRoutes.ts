@@ -38,6 +38,7 @@ const NOV_5_2026 = "2026-11-05";
 const NOV_10_2026 = "2026-11-10";
 const NOV_11_2026 = "2026-11-11";
 const DEC_1_2026 = "2026-12-01";
+const DEC_4_2026 = "2026-12-04";
 const NOV_23_2026 = "2026-11-23";
 const NOV_30_2026 = "2026-11-30";
 const NOV_24_2026 = "2026-11-24";
@@ -103,7 +104,7 @@ export const staticRoutes: StaticRoute[] = [
   { path: "/social-smoking", lastModified: OCT_2026, label: "Social smoking", group: "Situations and health conditions" },
   { path: "/how-to-help-someone-quit-smoking", lastModified: DEC_1_2026, label: "Helping someone quit", group: "Situations and health conditions" },
   { path: "/quit-vaping", lastModified: NOV_10_2026, label: "How to quit vaping", group: "Situations and health conditions" },
-  { path: "/vape-withdrawal-symptoms", lastModified: OCT_15_2026, label: "Vape withdrawal symptoms", group: "Situations and health conditions" },
+  { path: "/vape-withdrawal-symptoms", lastModified: DEC_4_2026, label: "Vape withdrawal symptoms", group: "Situations and health conditions" },
   { path: "/quit-vaping-timeline", lastModified: OCT_15_2026, label: "Quit vaping timeline", group: "Situations and health conditions" },
   { path: "/popcorn-lung-vaping", lastModified: DEC_2_2026, label: "Popcorn lung and vaping", group: "Situations and health conditions" },
   { path: "/nrt-for-vaping", lastModified: NOV_26_2026, label: "Nicotine replacement therapy for vaping", group: "Situations and health conditions" },
