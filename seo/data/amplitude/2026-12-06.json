@@ -1,0 +1,72 @@
+{
+  "fetchedAt": "2026-12-07T10:03:52.589Z",
+  "window": {
+    "start": "2026-11-09",
+    "end": "2026-12-06"
+  },
+  "pages": [
+    {
+      "page": "/quit-smoking-app-for-iphone",
+      "views": 2,
+      "appStoreClicks": 1,
+      "toolInputs": 0,
+      "clickRate": 0.5
+    },
+    {
+      "page": "/quit-smoking-help/arkansas",
+      "views": 3,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/guides/joint-pain",
+      "views": 2,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/guides/fatigue",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/guides/muscle-aches",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/how-to-quit-smoking",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/quit-smoking-help",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/tools/nicotine-pouch-calculator",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 1,
+      "clickRate": 0
+    },
+    {
+      "page": "/zyn-withdrawal",
+      "views": 1,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    }
+  ]
+}

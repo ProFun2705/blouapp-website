@@ -1,0 +1,46 @@
+
+> site@0.1.0 seo:keywords
+> node scripts/seo/keyword-ideas.mjs how to quit vaping cold turkey smoking triggers how to stop smoking after eating nicotine lozenge side effects nicotine pouch addiction how to quit dipping quit smoking reasons chest tightness after quitting smoking can you quit smoking cold turkey vape addiction weight gain quit vaping how to stop smoking when stressed
+
+Seeds: how to quit vaping cold turkey, smoking triggers, how to stop smoking after eating, nicotine lozenge side effects, nicotine pouch addiction, how to quit dipping, quit smoking reasons, chest tightness after quitting smoking, can you quit smoking cold turkey, vape addiction, weight gain quit vaping, how to stop smoking when stressed · 378 ideas
+
+   3600  LOW       $2.13-5.52    nicotine add
+   1900  MEDIUM    $0.34-5.75    how to quit vaping cold turkey
+   1900  MEDIUM    $0.25-3.67    how to quit smoking cold turkey
+   1900  MEDIUM    $0.25-3.67    how to stop smoking cigarettes cold turkey
+   1900  MEDIUM    $0.25-3.67    how can i quit smoking cold turkey
+   1900  MEDIUM    $0.25-3.67    how can i stop smoking cold turkey
+   1000  LOW       $1.76-4.48    nicotine lozenge side effects
+   1000  LOW       $1.02-4.48    vape addiction
+   1000  MEDIUM    $0.45-2.90    how to quit chewing tobacco
+   1000  MEDIUM    $0.45-2.90    how to stop chewing tobacco
+   1000  MEDIUM    $0.45-2.90    how to quit smokeless tobacco
+   1000  MEDIUM    $0.45-2.90    how to quit dipping tobacco
+   1000  MEDIUM    $0.45-2.90    how to stop dipping tobacco
+   1000  LOW       $1.76-4.48    nicotine mints side effects
+   1000  MEDIUM    $0.45-2.90    how do i quit chewing tobacco
+   1000  MEDIUM    $0.45-2.90    how can i quit chewing tobacco
+   1000  MEDIUM    $0.45-2.90    how can i stop chewing tobacco
+   1000  MEDIUM    $0.45-2.90    how do i stop chewing tobacco
+   1000  MEDIUM    $0.45-2.90    how do you quit chewing tobacco
+   1000  MEDIUM    $0.45-2.90    how do you quit dipping tobacco
+   1000  MEDIUM    $0.45-2.90    how do you stop chewing tobacco
+    880  LOW       $1.31-7.66    cold turkey quit
+    480  MEDIUM    $0.31-5.44    how to stop vaping cold turkey
+    480  LOW       $0.51-5.22    zyn addiction
+    390  MEDIUM    $0.27-5.58    how to quit nicotine cold turkey
+    390  MEDIUM    $0.91-4.32    chewing tobacco how to quit
+    320  LOW       n/a           chest tightness after quitting smoking
+    320  LOW       $0.23-4.31    reasons to stop smoking
+    320  LOW       $0.23-4.31    reasons to give up smoking
+    320  LOW       $0.23-4.31    reasons to avoid smoking
+    260  LOW       $0.55-6.47    reasons not to smoke
+    260  LOW       $1.06-5.23    nicotine lozenges side effects long term use
+    260  LOW       $0.25-3.60    side effects of stopping smoking cold turkey
+    260  LOW       $0.55-6.47    reasons why we should not smoke
+    210  LOW       $0.45-2.49    how to quit dipping
+    210  LOW       $0.45-2.49    how to stop dipping
+    210  LOW       $0.20-15.02   can you quit vaping cold turkey
+    210  LOW       $0.45-2.49    how do i stop dipping
+    210  LOW       $0.45-2.49    how do i quit dipping
+    210  LOW       $0.45-2.49    how can i quit dipping

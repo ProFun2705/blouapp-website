@@ -1,0 +1,42 @@
+[
+  {
+    "title": "New page: /nicotine-lozenge-side-effects for \"nicotine lozenge side effects\" (1,000 a month, LOW competition)",
+    "labels": [
+      "new-content",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /nicotine-lozenge-side-effects\nCluster: nicotine lozenge side effects\nType: new-content\nSource: Keyword Planner US 2026-12-07, GSC 2026-11-07..2026-12-04, inventory 2026-12-07\n\n## Evidence\n- Keyword Planner US (monthly): \"nicotine lozenge side effects\" 1,000 (LOW), \"nicotine mints side effects\" 1,000 (LOW), \"nicotine lozenges side effects long term use\" 260 (LOW).\n- Inventory: /quit-smoking-with-nicotine-lozenge targets how to use lozenges (3 mentions of side effects). No page targets the side-effects intent. Sister pages: /nicotine-patch-side-effects exists, BLO-62 covers gum.\n- Medical risk +2: use NHS, CDC and Smokefree.gov sources only.\n\n## Recommended action\nCreate an answer-first page: common side effects (hiccups, sore mouth, nausea, heartburn), what is normal vs when to talk to a clinician or pharmacist, how to reduce them (technique, dose), and mints as a section. Link to /quit-smoking-with-nicotine-lozenge for how-to-use, do not duplicate it. Do not give dosing advice beyond NHS/CDC wording. Coordinate wording with BLO-62.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage live with sourced answer-first box, FAQ from the cluster, links in from the lozenge page and /quit-smoking-medication."
+  },
+  {
+    "title": "New page: /vape-addiction for \"vape addiction\" (1,000 a month, LOW competition)",
+    "labels": [
+      "new-content",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /vape-addiction\nCluster: vape addiction\nType: new-content\nSource: Keyword Planner US 2026-12-07, GSC 2026-11-07..2026-12-04, inventory 2026-12-07\n\n## Evidence\n- Keyword Planner US (monthly): \"vape addiction\" 1,000 (LOW). Related: \"nicotine addiction\" 3,600 (LOW, head term, do not target).\n- Inventory: no page targets addiction intent. /quit-vaping, /vape-withdrawal-symptoms and /quit-vaping-timeline cover quitting, symptoms and timeline; only passing mentions of vaping addiction.\n- Fit: readers asking \"am I addicted\" are one step from quitting; Blou supports quitting vaping (profile, 2026-10-27). Medical risk +2: CDC, NIH/NIDA, Truth Initiative, FDA sources.\n\n## Recommended action\nCreate an answer-first page: signs of vape addiction, why vapes are easy to overuse, how nicotine strength fits in, and what to do next. Link out to /quit-vaping, /vape-withdrawal-symptoms and /quit-vaping-timeline rather than repeating them. Do not invent vaping-specific app features. Do not recommend e-cigarettes as a quit method.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage live with sourced answer-first box, FAQ, links in from at least 2 vaping pages."
+  },
+  {
+    "title": "Refresh /quit-smoking-cold-turkey for \"how to quit smoking cold turkey\" (1,900 a month, MEDIUM)",
+    "labels": [
+      "refresh",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /quit-smoking-cold-turkey\nCluster: how to quit smoking cold turkey\nType: refresh\nSource: Keyword Planner US 2026-12-07, GSC 2026-11-07..2026-12-04, inventory 2026-12-07\n\n## Evidence\n- Keyword Planner US (monthly): \"how to quit smoking cold turkey\" 1,900 (same for 4 phrasings), \"cold turkey quit\" 880, \"side effects of stopping smoking cold turkey\" 260, \"how to quit nicotine cold turkey\" 390.\n- Inventory: page exists (1,615 words, primary keyword \"quit smoking cold turkey\") but has no GSC impressions in the window, so it is not winning this demand yet.\n- Page is not currently ranking, so a title/meta change carries low risk.\n\n## Recommended action\nCheck the title, H1 and quick answer match the \"how to quit smoking cold turkey\" phrasing, add a first-days survival plan and side-effects section sourced to NHS/CDC, and link in from /guides and /nicotine-withdrawal-timeline. Do not claim cold turkey beats NRT; state the evidence neutrally.\n\n## Next skill\nseo-content-brief\n\n## Done when\nUpdated page live, internal links added, impressions tracked at next audit."
+  },
+  {
+    "title": "CTR check for /prepare-to-quit-smoking (position 5.7, 105 impressions, 0 clicks)",
+    "labels": [
+      "ctr-snippet",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /prepare-to-quit-smoking\nCluster: prepare to quit smoking\nType: ctr-snippet\nSource: Keyword Planner US 2026-12-07, GSC 2026-11-07..2026-12-04, inventory 2026-12-07\n\n## Evidence\n- GSC 2026-11-07..2026-12-04: 105 impressions, 0 clicks, position 5.7. Query \"how to set a quit smoking date\" 83 impressions at position 4.3, 0 clicks.\n- Current title: \"How to prepare to quit smoking: 7-day checklist\".\n\n## Recommended action\nAdd a quit-date section and mention \"quit date\" in the title or description so it matches the 83-impression query. Risk note: page ranks in the top 6, so change one element only, keep the \"prepare to quit smoking\" phrase and the checklist angle, and re-check in 3 weeks.\n\n## Next skill\nseo-content-brief\n\n## Done when\nTitle/meta updated, CTR measured at the next audit after 3 weeks."
+  }
+]

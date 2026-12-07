@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T13:16:43.801Z",
+  "fetchedAt": "2026-12-07T10:04:06.231Z",
   "issues": [
     {
       "id": "BLO-72",
@@ -69,13 +69,13 @@
       ],
       "pageUrl": "/tools/pack-year-calculator",
       "cluster": "pack year calculator",
-      "updatedAt": "2026-11-26T09:46:26.332Z"
+      "updatedAt": "2026-12-03T13:18:47.502Z"
     },
     {
       "id": "BLO-67",
       "title": "New page: /nicotine-pouch-side-effects for \"nicotine pouches side effects\" (4,400 a month, LOW competition)",
       "url": "https://linear.app/blou-site-seo/issue/BLO-67/new-page-nicotine-pouch-side-effects-for-nicotine-pouches-side-effects",
-      "state": "Todo",
+      "state": "In Progress",
       "priority": 3,
       "labels": [
         "new-content",
@@ -83,7 +83,7 @@
       ],
       "pageUrl": "/nicotine-pouch-side-effects",
       "cluster": "nicotine pouches side effects",
-      "updatedAt": "2026-11-23T10:05:13.177Z"
+      "updatedAt": "2026-12-07T10:03:29.518Z"
     },
     {
       "id": "BLO-66",
@@ -97,7 +97,7 @@
       ],
       "pageUrl": "/guides/what-happens-after-2-months",
       "cluster": "2 months without smoking",
-      "updatedAt": "2026-11-26T09:45:16.362Z"
+      "updatedAt": "2026-12-03T13:18:13.694Z"
     },
     {
       "id": "BLO-64",
@@ -198,20 +198,6 @@
       "updatedAt": "2026-11-09T09:44:45.787Z"
     },
     {
-      "id": "BLO-55",
-      "title": "Refresh /best-quit-smoking-apps (position 42.7 and slipping for \"best quit smoking apps\", closest page to conversion)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-55/refresh-best-quit-smoking-apps-position-427-and-slipping-for-best-quit",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "refresh",
-        "source:research"
-      ],
-      "pageUrl": "/best-quit-smoking-apps",
-      "cluster": "best quit smoking apps",
-      "updatedAt": "2026-11-19T10:04:22.882Z"
-    },
-    {
       "id": "BLO-54",
       "title": "New page: /quit-smoking-medication, an overview of quit smoking medication options (8,100 a month)",
       "url": "https://linear.app/blou-site-seo/issue/BLO-54/new-page-quit-smoking-medication-an-overview-of-quit-smoking",
@@ -237,7 +223,7 @@
       ],
       "pageUrl": "/best-quit-smoking-app-for-heavy-smokers",
       "cluster": "best quit smoking app",
-      "updatedAt": "2026-11-26T09:45:07.796Z"
+      "updatedAt": "2026-12-03T13:17:58.382Z"
     },
     {
       "id": "BLO-51",
@@ -251,7 +237,7 @@
       ],
       "pageUrl": "/zyn-withdrawal",
       "cluster": "zyn withdrawal",
-      "updatedAt": "2026-11-26T09:46:36.472Z"
+      "updatedAt": "2026-12-03T13:18:57.187Z"
     },
     {
       "id": "BLO-49",
@@ -266,7 +252,7 @@
       ],
       "pageUrl": "/guides/dreams-and-sleep",
       "cluster": "vivid dreams after quitting smoking",
-      "updatedAt": "2026-11-26T09:45:34.051Z"
+      "updatedAt": "2026-12-03T13:18:07.827Z"
     },
     {
       "id": "BLO-48",
@@ -322,7 +308,7 @@
       ],
       "pageUrl": "/guides/what-happens-after-2-days",
       "cluster": "2 days without smoking",
-      "updatedAt": "2026-11-26T09:45:22.252Z"
+      "updatedAt": "2026-12-03T13:18:21.689Z"
     },
     {
       "id": "BLO-39",
@@ -422,7 +408,7 @@
       ],
       "pageUrl": "/guides",
       "cluster": "guides indexing coverage",
-      "updatedAt": "2026-11-26T09:45:43.182Z"
+      "updatedAt": "2026-12-03T13:18:27.151Z"
     },
     {
       "id": "BLO-22",
@@ -466,7 +452,7 @@
       ],
       "pageUrl": "/calculators/indonesia",
       "cluster": "biaya merokok / smoking cost indonesia",
-      "updatedAt": "2026-11-26T09:46:17.660Z"
+      "updatedAt": "2026-12-03T13:18:32.230Z"
     },
     {
       "id": "BLO-19",
@@ -494,13 +480,13 @@
       ],
       "pageUrl": "/quit-smoking-timeline",
       "cluster": "quit smoking timeline",
-      "updatedAt": "2026-11-26T09:46:31.642Z"
+      "updatedAt": "2026-12-03T13:18:52.639Z"
     },
     {
       "id": "BLO-17",
       "title": "Fix vaping timeline cannibalization (/vape-withdrawal-symptoms vs /quit-vaping-timeline)",
       "url": "https://linear.app/blou-site-seo/issue/BLO-17/fix-vaping-timeline-cannibalization-vape-withdrawal-symptoms-vs-quit",
-      "state": "Todo",
+      "state": "In Review",
       "priority": 3,
       "labels": [
         "internal-links",
@@ -509,7 +495,7 @@
       ],
       "pageUrl": "/vape-withdrawal-symptoms",
       "cluster": "vaping withdrawal timeline",
-      "updatedAt": "2026-11-19T10:04:38.423Z"
+      "updatedAt": "2026-12-04T11:51:45.318Z"
     },
     {
       "id": "BLO-14",
@@ -523,7 +509,7 @@
       ],
       "pageUrl": "/guides/nausea",
       "cluster": "symptom-guides-snippets",
-      "updatedAt": "2026-11-19T10:04:52.575Z"
+      "updatedAt": "2026-12-03T13:18:42.218Z"
     },
     {
       "id": "BLO-13",
@@ -537,7 +523,7 @@
       ],
       "pageUrl": "/guides/joint-pain",
       "cluster": "joint pain after quitting smoking",
-      "updatedAt": "2026-11-19T10:04:32.955Z"
+      "updatedAt": "2026-12-03T13:18:36.631Z"
     },
     {
       "id": "BLO-10",
