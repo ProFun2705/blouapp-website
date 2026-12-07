@@ -91,7 +91,7 @@ const faqItems = [
   {
     question: "Why do nicotine pouches make me feel sick?",
     answer:
-      "Nicotine can upset the stomach, especially if you swallow juice from the pouch, use a strong pouch or use several in a short time. America's Poison Centers lists nausea, vomiting and abdominal pain among the effects. Take the pouch out, rinse your mouth, and sit down. If you feel dizzy or very unwell, get help.",
+      "Nausea is a known effect of nicotine. America's Poison Centers lists nausea, vomiting and abdominal pain among the effects of pouch use. Take the pouch out and rinse your mouth. If you feel dizzy or very unwell, stop using pouches and get help.",
   },
   {
     question: "Can nicotine pouches make your heart race?",
@@ -101,7 +101,7 @@ const faqItems = [
   {
     question: "How long should I leave a nicotine pouch in?",
     answer:
-      "America's Poison Centers says not to leave a pouch in longer than 60 minutes. It says gum irritation and peeling come mostly from leaving a pouch in too long. Using fewer pouches and taking them out sooner gives your mouth a break.",
+      "America's Poison Centers says not to leave a pouch in longer than 60 minutes. It says gum irritation and peeling come mostly from leaving a pouch in too long. The BMC Oral Health review found mouth changes seemed linked to how many pouches people used and for how long.",
   },
   {
     question: "When should I see a doctor about nicotine pouch side effects?",
@@ -321,14 +321,14 @@ export default function NicotinePouchSideEffectsPage() {
         <P>
           In the 2024 study of 15 people who smoke, nausea, the urge to vomit, dizziness, headache
           and lightheadedness were never rated above 3 out of 10 during 20 minutes of use. Those
-          were short sessions in a small group of mostly new pouch users, so your experience may
-          differ.
+          were short sessions in a small group who were not experienced pouch users, so your
+          experience may differ.
         </P>
         <Bullets
           items={[
             "Take the pouch out and rinse your mouth with water.",
-            "Sit down and sip water until you feel steady.",
-            "Next time, try a lower strength or leave the pouch in for less time.",
+            "Stop using pouches if dizziness develops (America's Poison Centers).",
+            "Get help if you feel very unwell, using the steps in the section on when to get help.",
           ]}
         />
       </Section>
@@ -377,12 +377,12 @@ export default function NicotinePouchSideEffectsPage() {
               Poison Centers gives.
             </>,
             <>
-              <strong>Give your mouth a break.</strong> Use fewer pouches, and do not leave one in
-              the same spot all day.
+              <strong>Give your mouth a break.</strong> Mouth changes seemed linked to how many
+              pouches people used and for how long (BMC Oral Health review).
             </>,
             <>
-              <strong>Cut back or quit.</strong> Side effects fade as you use less. Dependence is
-              the bigger issue, since the CDC calls nicotine highly addictive. Start with{" "}
+              <strong>Cut back or quit.</strong> Dependence is the bigger issue, since the CDC calls
+              nicotine highly addictive. Start with{" "}
               <Link className={LINK} href="/quit-zyn">
                 how to quit Zyn
               </Link>{" "}
