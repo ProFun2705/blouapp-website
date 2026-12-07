@@ -535,6 +535,9 @@ export default function ZynWithdrawalPage() {
         <ButtonLink href="/swallowed-a-zyn" variant="secondary">
           Swallowed a Zyn? →
         </ButtonLink>
+        <ButtonLink href="/nicotine-pouch-side-effects" variant="secondary">
+          Nicotine pouch side effects →
+        </ButtonLink>
       </div>
     </div>
   );

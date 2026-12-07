@@ -520,6 +520,10 @@ export default function QuitZynPage() {
           . If you are weighing whether pouches are worth quitting at all, see{" "}
           <Link className={LINK} href="/are-zyns-bad-for-you">
             are Zyns bad for you?
+          </Link>
+          ,{" "}
+          <Link className={LINK} href="/nicotine-pouch-side-effects">
+            nicotine pouch side effects
           </Link>{" "}
           and{" "}
           <Link className={LINK} href="/zyn-vs-cigarettes">

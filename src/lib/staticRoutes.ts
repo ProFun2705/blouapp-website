@@ -39,6 +39,7 @@ const NOV_10_2026 = "2026-11-10";
 const NOV_11_2026 = "2026-11-11";
 const DEC_1_2026 = "2026-12-01";
 const DEC_4_2026 = "2026-12-04";
+const DEC_7_2026 = "2026-12-07";
 const NOV_23_2026 = "2026-11-23";
 const NOV_30_2026 = "2026-11-30";
 const NOV_24_2026 = "2026-11-24";
@@ -126,6 +127,7 @@ export const staticRoutes: StaticRoute[] = [
 
   { path: "/quit-zyn", lastModified: OCT_15_2026, label: "How to quit Zyn and nicotine pouches", group: "Nicotine pouches" },
   { path: "/swallowed-a-zyn", lastModified: NOV_25_2026, label: "Swallowed a Zyn? What happens and what to do", group: "Nicotine pouches" },
+  { path: "/nicotine-pouch-side-effects", lastModified: DEC_7_2026, label: "Nicotine pouch side effects", group: "Nicotine pouches" },
   { path: "/zyn-withdrawal", lastModified: OCT_15_2026, label: "Zyn withdrawal: symptoms and timeline", group: "Nicotine pouches" },
   { path: "/are-zyns-bad-for-you", lastModified: OCT_15_2026, label: "Are Zyns bad for you?", group: "Nicotine pouches" },
   { path: "/zyn-vs-cigarettes", lastModified: NOV_16_2026, label: "Zyn vs cigarettes", group: "Nicotine pouches" },
