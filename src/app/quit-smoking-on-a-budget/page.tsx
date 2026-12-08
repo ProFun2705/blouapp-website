@@ -91,7 +91,14 @@ export default function QuitSmokingOnABudgetPage() {
         <p>
           Money stress is a smoking trigger—so your quit plan should reduce
           financial surprises. Stack free coaching, generic products where
-          appropriate, and visible savings so the quit pays you back.
+          appropriate, and visible savings so the quit pays you back. Our{" "}
+          <Link
+            href="/tools/money-saved"
+            className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2 hover:text-teal-950"
+          >
+            quit smoking money saved calculator
+          </Link>{" "}
+          shows what you keep each week.
         </p>
       </ArticleHeader>
 

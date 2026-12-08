@@ -40,6 +40,7 @@ const NOV_11_2026 = "2026-11-11";
 const DEC_1_2026 = "2026-12-01";
 const DEC_4_2026 = "2026-12-04";
 const DEC_7_2026 = "2026-12-07";
+const DEC_8_2026 = "2026-12-08";
 const NOV_23_2026 = "2026-11-23";
 const NOV_30_2026 = "2026-11-30";
 const NOV_24_2026 = "2026-11-24";
@@ -54,7 +55,7 @@ export const staticRoutes: StaticRoute[] = [
   { path: "/about", lastModified: OCT_2026 },
   { path: "/guides", lastModified: OCT_2026 },
   { path: "/tools", lastModified: OCT_2026 },
-  { path: "/tools/money-saved", lastModified: OCT_2026 },
+  { path: "/tools/money-saved", lastModified: DEC_8_2026 },
   { path: "/tools/lung-recovery", lastModified: OCT_2026 },
   { path: "/calculators", lastModified: OCT_2026 },
 

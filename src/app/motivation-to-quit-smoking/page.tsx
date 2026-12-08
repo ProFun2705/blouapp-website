@@ -146,7 +146,7 @@ export default function MotivationToQuitSmokingPage() {
                 className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2 hover:text-teal-950"
                 href="/tools/money-saved"
               >
-                money saved
+                quit smoking money saved calculator
               </Link>
               .
             </span>
