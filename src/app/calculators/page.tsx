@@ -71,6 +71,18 @@ export default function CalculatorsIndexPage() {
         ]}
       />
 
+      <p className="max-w-3xl text-sm leading-6 text-teal-900/85">
+        Looking for a{" "}
+        <Link
+          href="/calculators/united-kingdom"
+          className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2"
+        >
+          quit smoking calculator for the UK
+        </Link>
+        ? Pick the United Kingdom below for pounds-per-year figures at the
+        local pack price.
+      </p>
+
       <section
         id="country-grid"
         className="scroll-mt-24 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"

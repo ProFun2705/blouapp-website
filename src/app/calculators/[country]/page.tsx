@@ -33,10 +33,14 @@ export async function generateMetadata({
   languages["x-default"] = "/calculators";
 
   return buildMetadata({
-    title: `Cost of smoking in ${placeName(country.name)}: calculator`,
-    description: `What smoking costs in ${placeName(country.name)} at the local pack price (${country.defaultPackPrice} ${country.currencyCode}), and what quitting saves from 1 day to 10 years.`,
+    title:
+      country.seo?.title ??
+      `Cost of smoking in ${placeName(country.name)}: calculator`,
+    description:
+      country.seo?.description ??
+      `What smoking costs in ${placeName(country.name)} at the local pack price (${country.defaultPackPrice} ${country.currencyCode}), and what quitting saves from 1 day to 10 years.`,
     path: `/calculators/${country.slug}`,
-    keywords: [
+    keywords: country.seo?.keywords ?? [
       `quit smoking calculator ${country.name}`,
       `cigarette pack price ${country.name}`,
       "money saved quitting smoking",

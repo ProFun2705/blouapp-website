@@ -13,6 +13,21 @@ export type CountryCalculator = {
   localContext: string[];
   popularBrands?: string[];
   hreflang: string;
+  /** Optional SEO refresh data. Pages without it render as before. */
+  seo?: {
+    title: string;
+    h1: string;
+    intro: string;
+    description: string;
+    keywords: string[];
+    /** Answer-first box above the calculator. */
+    quickAnswer: string;
+    quickFacts: string[];
+    /** Show a savings-by-cigarettes-per-day table at the default pack price. */
+    savingsTable?: boolean;
+    extraFaqs?: Array<{ question: string; answer: string }>;
+    sources?: Array<{ name: string; url: string }>;
+  };
 };
 
 export const countries: CountryCalculator[] = [
@@ -84,6 +99,57 @@ export const countries: CountryCalculator[] = [
     ],
     popularBrands: ["Benson & Hedges", "Mayfair", "Lambert & Butler"],
     hreflang: "en-GB",
+    seo: {
+      title: "Quit Smoking Calculator UK: Money Saved",
+      h1: "Quit smoking calculator UK: how much you save",
+      intro:
+        "This free quit smoking calculator UK page shows what you would keep by quitting, using a default pack price of £16",
+      description:
+        "A pack a day at £16 costs about £5,840 a year in the UK. Use this free quit smoking calculator to see what you save from 1 day to 10 years.",
+      keywords: [
+        "quit smoking calculator uk",
+        "quit smoking calculator",
+        "smoking calculator",
+        "cigarette cost calculator uk",
+        "how much does smoking cost uk",
+        "how much does a pack of cigarettes cost uk",
+        "money saved quitting smoking uk",
+      ],
+      quickAnswer:
+        "At £16 a pack, smoking 20 cigarettes a day costs about £16 a day, or £5,840 a year. Smoking 10 a day costs about £2,920 a year. That is roughly what you keep in your first year smoke-free. Enter your own numbers below.",
+      quickFacts: [
+        "Savings = (pack price ÷ 20) × cigarettes per day × days smoke-free.",
+        "£16 is the calculator's default pack price (ONS, 2025), not a current national average. Change it to what you pay.",
+      ],
+      savingsTable: true,
+      extraFaqs: [
+        {
+          question: "How much does a pack of cigarettes cost in the UK?",
+          answer:
+            "This calculator starts at £16 for a pack of 20, based on ONS price data for 2025. Real prices depend on the brand and where you buy, so change the pack price to match what you pay.",
+        },
+        {
+          question: "How much do you save by quitting smoking for a year in the UK?",
+          answer:
+            "At £16 a pack, 20 cigarettes a day costs about £5,840 a year and 10 a day costs about £2,920. Your own figure depends on your pack price and how much you smoke.",
+        },
+        {
+          question: "How much have I saved since I quit smoking?",
+          answer:
+            "Enter the cigarettes you used to smoke each day and the price you paid, then read the figure for the number of days you have been smoke-free. For the health side, see /quit-smoking-timeline.",
+        },
+      ],
+      sources: [
+        {
+          name: "UK Office for National Statistics, inflation and price indices",
+          url: "https://www.ons.gov.uk/economy/inflationandpriceindices",
+        },
+        {
+          name: "NHS: Quit smoking",
+          url: "https://www.nhs.uk/better-health/quit-smoking/",
+        },
+      ],
+    },
   },
   {
     slug: "australia",

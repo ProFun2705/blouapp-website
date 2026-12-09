@@ -98,7 +98,14 @@ export default function QuitSmokingOnABudgetPage() {
           >
             quit smoking money saved calculator
           </Link>{" "}
-          shows what you keep each week.
+          shows what you keep each week. In the UK, use the{" "}
+          <Link
+            href="/calculators/united-kingdom"
+            className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2 hover:text-teal-950"
+          >
+            quit smoking calculator UK
+          </Link>{" "}
+          for pounds.
         </p>
       </ArticleHeader>
 

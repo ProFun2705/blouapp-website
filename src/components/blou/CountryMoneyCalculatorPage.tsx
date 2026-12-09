@@ -2,6 +2,7 @@ import Link from "next/link";
 import { EndAppCta, InlineAppCta } from "@/components/marketing/AppCta";
 import { FaqSection } from "@/components/blou/FaqSection";
 import { MoneySavedCalculator } from "@/components/blou/MoneySavedCalculator";
+import { QuickAnswerBox } from "@/components/marketing/QuickAnswerBox";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { TableOfContents } from "@/components/site/TableOfContents";
 import type { CountryCalculator } from "@/lib/countryData";
@@ -13,12 +14,28 @@ type CountryMoneyCalculatorPageProps = {
 export function CountryMoneyCalculatorPage({
   country,
 }: CountryMoneyCalculatorPageProps) {
+  const seo = country.seo;
+  const money = new Intl.NumberFormat(country.locale, {
+    style: "currency",
+    currency: country.currencyCode,
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 2,
+  });
+  const perCigarette = country.defaultPackPrice / 20;
+  const tableRows = [5, 10, 20, 30];
+  const tableCols = [
+    { label: "1 week", days: 7 },
+    { label: "30 days", days: 30 },
+    { label: "1 year", days: 365 },
+    { label: "5 years", days: 1825 },
+    { label: "10 years", days: 3650 },
+  ];
   const campaignSlug = `country_calculator_${country.slug}`;
 
   const faqItems = [
     {
       question: `What's the average cigarette pack price in ${country.name}?`,
-      answer: `This page starts with an estimated ${country.defaultPackPrice} ${country.currencyCode} per pack as of ${country.priceAsOf}, based on ${country.priceSource.name}. Prices vary by region, tax policy, and brand — adjust the calculator to match what you were actually paying.`,
+      answer: `This page starts with an estimated ${country.defaultPackPrice} ${country.currencyCode} per pack as of ${country.priceAsOf}, based on ${country.priceSource.name}. Prices vary by region, tax policy, and brand, so adjust the calculator to match what you were actually paying.`,
     },
     {
       question: `What is smoking prevalence in ${country.name}?`,
@@ -27,15 +44,16 @@ export function CountryMoneyCalculatorPage({
     {
       question: `Where can I get free cessation help in ${country.name}?`,
       answer: country.hotlines
-        .map((h) => `${h.name} — ${h.detail}`)
+        .map((h) => `${h.name}: ${h.detail}`)
         .join(" "),
     },
     {
       question: "Can I change cigarettes per day and pack price?",
       answer:
-        "Yes. Both fields are editable, and the result updates instantly. Your inputs are not sent anywhere — the calculation happens in your browser.",
+        "Yes. Both fields are editable, and the result updates instantly. Your inputs are not sent anywhere. The calculation happens in your browser.",
     },
-  ] as const;
+    ...(seo?.extraFaqs ?? []),
+  ];
 
   return (
     <article className="flex flex-col gap-8">
@@ -51,14 +69,18 @@ export function CountryMoneyCalculatorPage({
           Quit smoking calculator · {country.name}
         </p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight text-teal-950">
-          Quit smoking money saved calculator ({country.name})
+          {seo?.h1 ?? `Quit smoking money saved calculator (${country.name})`}
         </h1>
         <p className="mt-3 max-w-3xl text-sm leading-7 text-teal-900/85">
-          Estimate how much you would keep by quitting smoking in {country.name},
-          using a default pack price of{" "}
-          <strong>
-            {country.defaultPackPrice} {country.currencyCode}
-          </strong>{" "}
+          {seo?.intro ?? (
+            <>
+              Estimate how much you would keep by quitting smoking in{" "}
+              {country.name}, using a default pack price of{" "}
+              <strong>
+                {country.defaultPackPrice} {country.currencyCode}
+              </strong>
+            </>
+          )}{" "}
           (
           <a
             href={country.priceSource.url}
@@ -74,13 +96,24 @@ export function CountryMoneyCalculatorPage({
 
       <TableOfContents
         items={[
+          ...(seo ? [{ id: "quick-answer", label: "Quick answer" }] : []),
           { id: "calculator", label: "Money saved calculator" },
+          ...(seo?.savingsTable
+            ? [{ id: "cost-table", label: `How much does smoking cost in ${country.name}?` }]
+            : []),
           { id: "local-context", label: "Local context" },
           { id: "quit-help", label: `Free quit help in ${country.name}` },
           { id: "faq", label: "Frequently asked questions" },
+          ...(seo?.sources?.length ? [{ id: "sources", label: "Sources" }] : []),
           { id: "next-steps", label: "More tools & download" },
         ]}
       />
+
+      {seo ? (
+        <section id="quick-answer" className="scroll-mt-24">
+          <QuickAnswerBox answer={seo.quickAnswer} facts={seo.quickFacts} />
+        </section>
+      ) : null}
 
       <section id="calculator" className="scroll-mt-24">
         <MoneySavedCalculator
@@ -97,6 +130,75 @@ export function CountryMoneyCalculatorPage({
         The money is the part you can calculate. Blou shows the rest of what quitting gives back:
         your photo timeline, your lung checks, and every smoke-free day on one timeline.
       </InlineAppCta>
+
+      {seo?.savingsTable ? (
+        <section id="cost-table" className="scroll-mt-24">
+          <h2 className="text-xl font-semibold text-teal-950">
+            How much does smoking cost in {country.name}?
+          </h2>
+          <p className="mt-2 text-sm leading-6 text-teal-900/85">
+            At the default of {money.format(country.defaultPackPrice)} per pack
+            of 20, each cigarette costs {money.format(perCigarette)}. Here is
+            what that adds up to. Your own price will change the numbers.
+          </p>
+          <div className="mt-4 overflow-x-auto rounded-2xl border border-teal-200 bg-white shadow-sm">
+            <table className="w-full min-w-[34rem] text-left text-sm">
+              <thead className="bg-teal-50 text-teal-950">
+                <tr>
+                  <th scope="col" className="px-4 py-3 font-semibold">
+                    Cigarettes per day
+                  </th>
+                  {tableCols.map((c) => (
+                    <th key={c.label} scope="col" className="px-4 py-3 font-semibold">
+                      {c.label}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody className="text-teal-900/90">
+                {tableRows.map((perDay) => (
+                  <tr key={perDay} className="border-t border-teal-100">
+                    <th scope="row" className="px-4 py-3 font-medium">
+                      {perDay}
+                    </th>
+                    {tableCols.map((c) => (
+                      <td key={c.label} className="px-4 py-3">
+                        {money.format(perCigarette * perDay * c.days)}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-sm leading-6 text-teal-900/85">
+            Already quit? Use the calculator with the cigarettes you used to
+            smoke each day, then read the row for how long you have been
+            smoke-free. For what is happening in your body, see the{" "}
+            <Link
+              href="/quit-smoking-timeline"
+              className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2"
+            >
+              quit smoking timeline
+            </Link>
+            . Prefer a different currency? Try the{" "}
+            <Link
+              href="/tools/money-saved"
+              className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2"
+            >
+              quit smoking money saved calculator
+            </Link>
+            , or see{" "}
+            <Link
+              href="/quit-smoking-on-a-budget"
+              className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2"
+            >
+              how to quit smoking on a budget
+            </Link>
+            .
+          </p>
+        </section>
+      ) : null}
 
       <section className="grid gap-4 md:grid-cols-2">
         <article
@@ -181,6 +283,30 @@ export function CountryMoneyCalculatorPage({
           title={`Frequently asked questions – ${country.name}`}
         />
       </section>
+
+      {seo?.sources?.length ? (
+        <section id="sources" className="scroll-mt-24">
+          <h2 className="text-xl font-semibold text-teal-950">Sources</h2>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm leading-6 text-teal-900/85">
+            {seo.sources.map((src) => (
+              <li key={src.url}>
+                <a
+                  href={src.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-teal-400 underline-offset-4"
+                >
+                  {src.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-xs leading-5 text-ink-muted">
+            Estimates only. Not medical or financial advice. Last updated
+            December 9, 2026.
+          </p>
+        </section>
+      ) : null}
 
       <div id="next-steps" className="scroll-mt-24 flex flex-wrap items-center gap-3">
         <Link
