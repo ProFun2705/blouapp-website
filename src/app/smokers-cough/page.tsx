@@ -92,14 +92,9 @@ const faqItems = [
       "For many people the cough eases after quitting, though it can briefly feel worse first as your airways clear. Our guide to coughing after quitting smoking covers what to expect. If a cough lasts more than 3 weeks, get it checked either way.",
   },
   {
-    question: "Why is my smoker's cough worse in the morning?",
-    answer:
-      "We could not find a reliable source that explains the morning pattern, so we will not guess. What matters is how long the cough lasts and whether it brings up blood or comes with other warning signs. If it has gone on for 3 weeks or more, see a GP.",
-  },
-  {
     question: "Can vapers get a cough like this too?",
     answer:
-      "Vaping can irritate your airways and cause coughing for some people, and a cough that lasts more than 3 weeks should be checked whatever you use. The warning signs in this guide apply to anyone.",
+      "A cough that lasts more than 3 weeks should be checked whatever you smoke or vape, and the warning signs in this guide apply to anyone. Blou also supports quitting vaping.",
   },
   {
     question: "When should I see a doctor about my cough?",
@@ -301,7 +296,7 @@ export default function SmokersCoughPage() {
         <P>
           If you have a cough with phlegm that will not go away, plus breathlessness or frequent
           chest infections, ask a doctor about a breathing test (spirometry). Only a test can tell
-          you. The earlier it is found, the more you can do. The NHS calls quitting smoking the
+          you. The NHS calls quitting smoking the
           main thing you can do to improve COPD.
         </P>
       </Section>
