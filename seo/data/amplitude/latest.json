@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-07T10:03:52.589Z",
+  "fetchedAt": "2026-12-10T09:43:59.706Z",
   "window": {
-    "start": "2026-11-09",
-    "end": "2026-12-06"
+    "start": "2026-11-12",
+    "end": "2026-12-09"
   },
   "pages": [
     {
       "page": "/quit-smoking-app-for-iphone",
-      "views": 2,
-      "appStoreClicks": 1,
+      "views": 4,
+      "appStoreClicks": 2,
       "toolInputs": 0,
       "clickRate": 0.5
     },

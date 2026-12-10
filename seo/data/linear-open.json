@@ -1,6 +1,62 @@
 {
-  "fetchedAt": "2026-12-07T10:04:06.231Z",
+  "fetchedAt": "2026-12-10T09:43:37.365Z",
   "issues": [
+    {
+      "id": "BLO-76",
+      "title": "CTR check for /prepare-to-quit-smoking (position 5.7, 105 impressions, 0 clicks)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-76/ctr-check-for-prepare-to-quit-smoking-position-57-105-impressions-0",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "ctr-snippet",
+        "source:research"
+      ],
+      "pageUrl": "/prepare-to-quit-smoking",
+      "cluster": "prepare to quit smoking",
+      "updatedAt": "2026-12-07T10:05:02.943Z"
+    },
+    {
+      "id": "BLO-75",
+      "title": "Refresh /quit-smoking-cold-turkey for \"how to quit smoking cold turkey\" (1,900 a month, MEDIUM)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-75/refresh-quit-smoking-cold-turkey-for-how-to-quit-smoking-cold-turkey",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "refresh",
+        "source:research"
+      ],
+      "pageUrl": "/quit-smoking-cold-turkey",
+      "cluster": "how to quit smoking cold turkey",
+      "updatedAt": "2026-12-07T10:05:01.009Z"
+    },
+    {
+      "id": "BLO-74",
+      "title": "New page: /vape-addiction for \"vape addiction\" (1,000 a month, LOW competition)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-74/new-page-vape-addiction-for-vape-addiction-1000-a-month-low",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "new-content",
+        "source:research"
+      ],
+      "pageUrl": "/vape-addiction",
+      "cluster": "vape addiction",
+      "updatedAt": "2026-12-07T10:04:58.999Z"
+    },
+    {
+      "id": "BLO-73",
+      "title": "New page: /nicotine-lozenge-side-effects for \"nicotine lozenge side effects\" (1,000 a month, LOW competition)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-73/new-page-nicotine-lozenge-side-effects-for-nicotine-lozenge-side",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "new-content",
+        "source:research"
+      ],
+      "pageUrl": "/nicotine-lozenge-side-effects",
+      "cluster": "nicotine lozenge side effects",
+      "updatedAt": "2026-12-07T10:04:56.836Z"
+    },
     {
       "id": "BLO-72",
       "title": "Refresh /guides/cravings for \"how to stop nicotine cravings\" (880 a month) and duration queries (1,300 + 1,000)",
@@ -72,20 +128,6 @@
       "updatedAt": "2026-12-03T13:18:47.502Z"
     },
     {
-      "id": "BLO-67",
-      "title": "New page: /nicotine-pouch-side-effects for \"nicotine pouches side effects\" (4,400 a month, LOW competition)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-67/new-page-nicotine-pouch-side-effects-for-nicotine-pouches-side-effects",
-      "state": "In Progress",
-      "priority": 3,
-      "labels": [
-        "new-content",
-        "source:research"
-      ],
-      "pageUrl": "/nicotine-pouch-side-effects",
-      "cluster": "nicotine pouches side effects",
-      "updatedAt": "2026-12-07T10:03:29.518Z"
-    },
-    {
       "id": "BLO-66",
       "title": "Page-2 push for /guides/what-happens-after-2-months (position 19.7, split with the 3-weeks guide)",
       "url": "https://linear.app/blou-site-seo/issue/BLO-66/page-2-push-for-guideswhat-happens-after-2-months-position-197-split",
@@ -140,20 +182,6 @@
       "pageUrl": "/nicotine-gum-side-effects",
       "cluster": "nicotine gum side effects",
       "updatedAt": "2026-11-16T11:32:33.030Z"
-    },
-    {
-      "id": "BLO-59",
-      "title": "Push /calculators/united-kingdom to page 1 (position 25.8, 90 impressions, split with /calculators/australia)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-59/push-calculatorsunited-kingdom-to-page-1-position-258-90-impressions",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "page-2-push",
-        "source:audit"
-      ],
-      "pageUrl": "/calculators/united-kingdom",
-      "cluster": "quit smoking calculator uk",
-      "updatedAt": "2026-11-26T09:46:11.193Z"
     },
     {
       "id": "BLO-58",
@@ -423,21 +451,6 @@
       "pageUrl": "/",
       "cluster": "setup:bing",
       "updatedAt": "2026-10-27T14:28:38.799Z"
-    },
-    {
-      "id": "BLO-21",
-      "title": "Push /tools/money-saved to page 1 (position 23, rising from 43)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-21/push-toolsmoney-saved-to-page-1-position-23-rising-from-43",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "page-2-push",
-        "tool",
-        "source:audit"
-      ],
-      "pageUrl": "/tools/money-saved",
-      "cluster": "quit smoking money saved calculator",
-      "updatedAt": "2026-11-26T09:46:04.000Z"
     },
     {
       "id": "BLO-20",
