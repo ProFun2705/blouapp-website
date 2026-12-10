@@ -13392,6 +13392,15 @@
       "issues": [
         "thin"
       ]
+    },
+    {
+      "url": "/smokers-cough",
+      "title": "Smoker's Cough: Causes, Brown Phlegm, What to Do",
+      "h1": "Smoker's cough: what it is and when to see a doctor",
+      "primaryKeyword": "smoker's cough",
+      "linearIssue": "BLO-70",
+      "suppressUntil": "2026-12-31",
+      "notes": "Published 2026-12-10 (BLO-70)"
     }
   ]
 }
