@@ -206,6 +206,9 @@ export default function QuitSmokingTimelinePage() {
         <ButtonLink href="/can-lungs-heal-after-smoking" variant="secondary">
           Can your lungs heal?
         </ButtonLink>
+        <ButtonLink href="/smokers-cough" variant="secondary">
+          Smoker&apos;s cough →
+        </ButtonLink>
         <ButtonLink href="/how-to-quit-smoking" variant="secondary">
           Quit plan
         </ButtonLink>

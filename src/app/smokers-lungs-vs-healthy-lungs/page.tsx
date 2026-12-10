@@ -479,6 +479,9 @@ export default function SmokersLungsVsHealthyLungsPage() {
         <ButtonLink href="/can-lungs-heal-after-smoking" variant="secondary">
           Can lungs heal after smoking? →
         </ButtonLink>
+        <ButtonLink href="/smokers-cough" variant="secondary">
+          Smoker&apos;s cough →
+        </ButtonLink>
         <ButtonLink href="/health-benefits-of-quitting-smoking" variant="secondary">
           Health benefits of quitting →
         </ButtonLink>

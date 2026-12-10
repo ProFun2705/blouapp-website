@@ -41,6 +41,7 @@ const DEC_1_2026 = "2026-12-01";
 const DEC_4_2026 = "2026-12-04";
 const DEC_7_2026 = "2026-12-07";
 const DEC_8_2026 = "2026-12-08";
+const DEC_10_2026 = "2026-12-10";
 const NOV_23_2026 = "2026-11-23";
 const NOV_30_2026 = "2026-11-30";
 const NOV_24_2026 = "2026-11-24";
@@ -125,6 +126,8 @@ export const staticRoutes: StaticRoute[] = [
   { path: "/blou-vs-quitstart", lastModified: OCT_2026, label: "Blou vs quitSTART", group: "Quit apps compared" },
   { path: "/blou-vs-flamy", lastModified: OCT_2026, label: "Blou vs Flamy", group: "Quit apps compared" },
   { path: "/blou-vs-quit-genius", lastModified: OCT_2026, label: "Blou vs Quit Genius", group: "Quit apps compared" },
+
+  { path: "/smokers-cough", lastModified: DEC_10_2026, label: "Smoker's cough: causes, brown phlegm, when to see a doctor", group: "Situations and health conditions" },
 
   { path: "/quit-zyn", lastModified: OCT_15_2026, label: "How to quit Zyn and nicotine pouches", group: "Nicotine pouches" },
   { path: "/swallowed-a-zyn", lastModified: NOV_25_2026, label: "Swallowed a Zyn? What happens and what to do", group: "Nicotine pouches" },

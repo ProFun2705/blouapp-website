@@ -622,6 +622,9 @@ export default function CanLungsHealAfterSmokingPage() {
         <ButtonLink href="/smokers-lungs-vs-healthy-lungs" variant="secondary">
           Smokers&apos; lungs vs healthy lungs →
         </ButtonLink>
+        <ButtonLink href="/smokers-cough" variant="secondary">
+          Smoker&apos;s cough →
+        </ButtonLink>
         <ButtonLink href="/tools/pack-year-calculator" variant="secondary">
           Pack-year calculator →
         </ButtonLink>
