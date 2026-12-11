@@ -13401,6 +13401,15 @@
       "linearIssue": "BLO-70",
       "suppressUntil": "2026-12-31",
       "notes": "Published 2026-12-10 (BLO-70)"
+    },
+    {
+      "url": "/vape-cough",
+      "title": "Vape Cough: Causes, What Helps, When to Worry",
+      "h1": "Vape cough: why it happens and what to do",
+      "primaryKeyword": "vape cough",
+      "linearIssue": "BLO-71",
+      "suppressUntil": "2027-01-01",
+      "notes": "Published 2026-12-11 (BLO-71)"
     }
   ]
 }
