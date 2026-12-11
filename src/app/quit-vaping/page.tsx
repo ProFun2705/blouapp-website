@@ -272,6 +272,10 @@ export default function QuitVapingPage() {
           <Link className={LINK} href="/vape-withdrawal-symptoms">
             vape withdrawal symptoms
           </Link>
+          . Coughing from vaping? Read{" "}
+          <Link className={LINK} href="/vape-cough">
+            vape cough: why it happens and what to do
+          </Link>
           . For what usually happens week by week, see the{" "}
           <Link className={LINK} href="/quit-vaping-timeline">
             quit vaping timeline

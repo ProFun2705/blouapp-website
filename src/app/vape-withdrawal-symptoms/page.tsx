@@ -377,6 +377,10 @@ export default function VapeWithdrawalSymptomsPage() {
           <Link className={linkClass} href="/quit-vaping">
             how to quit vaping
           </Link>
+          . Coughing from vaping? See{" "}
+          <Link className={linkClass} href="/vape-cough">
+            vape cough: causes and when to worry
+          </Link>
           . Worried about your lungs? Read{" "}
           <Link className={linkClass} href="/popcorn-lung-vaping">
             what is known about popcorn lung and vaping
