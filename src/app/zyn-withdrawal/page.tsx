@@ -355,6 +355,10 @@ export default function ZynWithdrawalPage() {
           <Link className={LINK} href="/quit-smoking-timeline">
             quit smoking timeline
           </Link>
+          . To see how fast nicotine and cotinine leave your body, read{" "}
+          <Link className={LINK} href="/how-long-does-nicotine-stay-in-your-system">
+            how long nicotine stays in your system
+          </Link>
           .
         </P>
       </Section>

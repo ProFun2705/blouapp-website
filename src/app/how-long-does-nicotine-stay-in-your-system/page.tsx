@@ -12,7 +12,7 @@ import { buildArticleJsonLd, buildMetadata } from "@/lib/seo";
 import { AUTHOR, MEDICAL_REVIEWER } from "@/lib/site";
 
 const PUBLISHED = "2026-05-20";
-const MODIFIED = "2026-11-12";
+const MODIFIED = "2026-12-14";
 const CAMPAIGN = "article_how-long-does-nicotine-stay-in-your-system";
 const PATH = "/how-long-does-nicotine-stay-in-your-system";
 
@@ -33,6 +33,7 @@ export const metadata: Metadata = buildMetadata({
     "how long does nicotine stay in blood",
     "nicotine urine test how long",
     "cotinine detection time",
+    "how long does nicotine stay in your system from vaping",
   ],
 });
 
@@ -74,6 +75,16 @@ const faqItems = [
     question: "How long does nicotine stay in your blood?",
     answer:
       "Nicotine has a half-life of about 0.5 to 3 hours, so most of it is gone within a day. Tests usually look for cotinine instead. Cotinine has a half-life of about 15 to 20 hours, so it lasts longer. Exact detection times depend on how much you used and the lab's cutoff.",
+  },
+  {
+    question: "What is cotinine?",
+    answer:
+      "Cotinine is what your body makes when it breaks nicotine down. It has a half-life of about 15 to 20 hours, much longer than nicotine, so labs measure it to tell whether someone has used nicotine. A cotinine test does not show which product the nicotine came from.",
+  },
+  {
+    question: "How long does nicotine stay in your system from vaping?",
+    answer:
+      "We did not find a source that gives a different clearance time for vaping. Nicotine and cotinine have the same half-lives (about 0.5 to 3 hours and 15 to 20 hours) whatever the product. How long a test reads positive still depends on the lab's cutoff and how much you used.",
   },
   {
     question: "How long does nicotine stay in urine?",
@@ -167,6 +178,7 @@ export default function HowLongDoesNicotineStayInSystemPage() {
           { id: "quick-answer", label: "Quick answer" },
           { id: "nicotine-vs-cotinine", label: "Nicotine vs cotinine" },
           { id: "detection-by-test", label: "Blood, urine, saliva and hair" },
+          { id: "vaping-pouches", label: "Vaping and pouches" },
           { id: "how-fast", label: "How fast levels fall" },
           { id: "factors", label: "What changes the timing" },
           { id: "withdrawal", label: "Clearance and withdrawal" },
@@ -254,6 +266,34 @@ export default function HowLongDoesNicotineStayInSystemPage() {
           We do not list a single &quot;number of days&quot; for each test. Cutoffs and methods
           differ by lab, and we did not find one source we could stand behind for every test
           type. The next section shows how fast cotinine falls, so you can see the shape of it.
+        </p>
+      </section>
+
+      <section
+        id="vaping-pouches"
+        className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
+      >
+        <h2 className="text-xl font-semibold text-teal-950">
+          Does it change if you vape or use pouches?
+        </h2>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          A cotinine test measures a breakdown product of nicotine, not the product it came
+          from. The half-life figures above are about nicotine and cotinine, so they apply
+          whether the nicotine came from cigarettes, a vape or pouches.
+        </p>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          What differs is how much nicotine you took in. A higher starting level takes longer
+          to fall under a lab&apos;s cutoff. We did not find a source that gives separate
+          day counts for vaping or pouches, so we do not make them up. If you are quitting
+          either one, see the{" "}
+          <Link className={LINK} href="/quit-vaping-timeline">
+            quit vaping timeline
+          </Link>{" "}
+          or{" "}
+          <Link className={LINK} href="/zyn-withdrawal">
+            Zyn withdrawal
+          </Link>
+          .
         </p>
       </section>
 

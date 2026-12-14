@@ -264,6 +264,10 @@ export default function QuitVapingTimelinePage() {
           <Link className={linkClass} href="/nrt-for-vaping">
             nicotine replacement therapy for vaping
           </Link>
+          . Wondering how long nicotine itself stays in your body? Read{" "}
+          <Link className={linkClass} href="/how-long-does-nicotine-stay-in-your-system">
+            how long nicotine stays in your system
+          </Link>
           .
         </p>
       </section>
