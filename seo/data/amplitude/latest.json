@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-10T09:43:59.706Z",
+  "fetchedAt": "2026-12-14T10:02:52.878Z",
   "window": {
-    "start": "2026-11-12",
-    "end": "2026-12-09"
+    "start": "2026-11-16",
+    "end": "2026-12-13"
   },
   "pages": [
     {
@@ -13,6 +13,13 @@
       "clickRate": 0.5
     },
     {
+      "page": "/quit-smoking-help",
+      "views": 3,
+      "appStoreClicks": 2,
+      "toolInputs": 0,
+      "clickRate": 0.6667
+    },
+    {
       "page": "/quit-smoking-help/arkansas",
       "views": 3,
       "appStoreClicks": 0,
@@ -21,6 +28,13 @@
     },
     {
       "page": "/guides/joint-pain",
+      "views": 2,
+      "appStoreClicks": 0,
+      "toolInputs": 0,
+      "clickRate": 0
+    },
+    {
+      "page": "/quit-smoking-help/ohio",
       "views": 2,
       "appStoreClicks": 0,
       "toolInputs": 0,
@@ -42,13 +56,6 @@
     },
     {
       "page": "/how-to-quit-smoking",
-      "views": 1,
-      "appStoreClicks": 0,
-      "toolInputs": 0,
-      "clickRate": 0
-    },
-    {
-      "page": "/quit-smoking-help",
       "views": 1,
       "appStoreClicks": 0,
       "toolInputs": 0,

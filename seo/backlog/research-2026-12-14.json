@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Refresh /how-long-does-nicotine-stay-in-your-system (49,500 a month, position 43)",
+    "labels": [
+      "refresh",
+      "source:research"
+    ],
+    "priority": 2,
+    "state": "Todo",
+    "body": "URL: /how-long-does-nicotine-stay-in-your-system\nCluster: how long does nicotine stay in your system\nType: refresh\nSource: Keyword Planner US 2026-12-14, GSC 2026-11-14..2026-12-11, inventory 2026-12-14\n\n## Evidence\n- Keyword Planner US (monthly): \"how long does nicotine stay in your system\" 49,500 (LOW, trend up to 74,000), \"how long does nicotine stay in blood\" 3,600, \"in urine\" 2,400, \"how to get nicotine out of your system faster\" 2,400, \"from vaping\" 590.\n- GSC 28d: 206 impressions, 0 clicks, position 43 (prev 1 impression). \"how long does nicotine last after smoking?\" pos 8.1 (34 impr), \"...stay in your system?\" pos 9.1.\n- Inventory: 1,554 words, last modified 2026-11-12. Earlier suppression (to 2026-12-03) has expired. Biggest demand cluster this site can reach.\n\n## Recommended action\nRefresh the existing page; do not create a new one. Answer first with ranges by user type (occasional, daily, heavy, vaping, pouches) and separate H2s for blood, urine, saliva and hair, plus cotinine (1,900) and \"how to get nicotine out faster\" (honest: time, water and exercise help little; no detox claims). Source NHS, CDC, NCI, MedlinePlus or peer-reviewed papers. Risk: the page already ranks at 8-9 for some queries, so keep the current title and H1 unless the brief shows a clear gain, and note any change. Medical risk +2: no claims without a cited source.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage covers blood, urine, saliva, hair, vaping and cotinine with cited ranges; position for the head query improves from 43 toward page 2 within 8 weeks.\n"
+  },
+  {
+    "title": "New page: /zyn-vs-vaping for \"zyn vs vaping\" and \"nicotine pouches vs vaping\" (about 2,800 a month, LOW competition)",
+    "labels": [
+      "new-content",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /zyn-vs-vaping\nCluster: zyn vs vaping\nType: new-content\nSource: Keyword Planner US 2026-12-14, GSC 2026-11-14..2026-12-11, inventory 2026-12-14\n\n## Evidence\n- Keyword Planner US (monthly): \"zyn vs vaping\" 1,000, \"are nicotine pouches better than vaping\" 880, \"nicotine pouches vs vaping\" 480, \"nicotine pouch vs vaping\" 480 (all LOW).\n- Inventory: no page covers this comparison. /zyn-vs-cigarettes (BLO-50) and /nicotine-pouch-side-effects are different intents; link to them.\n- Fits topic 2 (pouches and vaping, weak competition).\n\n## Recommended action\nWrite a neutral, sourced comparison (nicotine delivery, health evidence, dependence, quitting each). State the public-health position with sources (CDC, FDA, NHS); do not recommend either as a quit method. End with how to quit either and a soft Blou CTA. Medical risk +2: every claim cited.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage published with comparison table, FAQ, Sources, 2+ inbound links from /zyn-vs-cigarettes and /quit-vaping.\n"
+  },
+  {
+    "title": "New page: /zyn-strengths for \"zyn strengths\" (1,600 a month, MEDIUM competition)",
+    "labels": [
+      "new-content",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /zyn-strengths\nCluster: zyn strengths\nType: new-content\nSource: Keyword Planner US 2026-12-14, GSC 2026-11-14..2026-12-11, inventory 2026-12-14\n\n## Evidence\n- Keyword Planner US (monthly): \"zyn strengths\" 1,600 (MEDIUM). Related: /tools/nicotine-pouch-calculator already exists (695 words) but targets \"zyn nicotine calculator\".\n- Inventory: no page explains 3 mg vs 6 mg and how strength maps to cigarettes or what to do when quitting. Nearby pages: /are-zyns-bad-for-you, /quit-zyn.\n\n## Recommended action\nExplain the strength options with figures taken from the manufacturer's own site and a US regulatory or health source, with check date. Add \"which strength should I taper to\" with a link to /quit-zyn and the calculator. Do not give dosing advice beyond sources. Do not claim a strength is safe.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage published with strength table sourced and dated, links to calculator and /quit-zyn.\n"
+  },
+  {
+    "title": "Refresh /guides/headaches for \"nicotine withdrawal headache\" (1,300 a month, LOW competition)",
+    "labels": [
+      "refresh",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /guides/headaches\nCluster: nicotine withdrawal headache\nType: refresh\nSource: Keyword Planner US 2026-12-14, GSC 2026-11-14..2026-12-11, inventory 2026-12-14\n\n## Evidence\n- Keyword Planner US (monthly): \"nicotine withdrawal headache\" 1,300 (LOW).\n- Inventory: 851 words, last modified 2026-04-20, no GSC impressions in the window. Title targets \"how long do headaches last after quitting smoking\".\n\n## Recommended action\nRefresh in place: answer-first duration, causes, what helps (NHS or CDC sourced), when to see a doctor, FAQ using the exact query wording, links to /nicotine-withdrawal-symptoms and the timeline. Consider adding the query to the title only if brief shows no ranking risk (page has no impressions, so low risk).\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage 1,200+ words with sourced sections and FAQ schema; impressions appear for the cluster within 6 weeks.\n"
+  },
+  {
+    "title": "Page-2 push for /zyn-withdrawal (position 12, up from 57, 111 impressions)",
+    "labels": [
+      "page-2-push",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /zyn-withdrawal\nCluster: zyn withdrawal symptoms\nType: page-2-push\nSource: GSC 2026-11-14..2026-12-11, Keyword Planner US 2026-12-14\n\n## Evidence\n- GSC 28d 2026-11-14..2026-12-11: 111 impressions, 1 click, position 12.0 (prev 231 impressions at position 57.2).\n- Last modified 2026-10-15, 2,104 words. Shares queries with /quit-zyn (separate backlog issue about splitting them).\n- Keyword Planner US: \"nicotine pouches withdrawal symptoms\" 590 (LOW).\n\n## Recommended action\nLight refresh: add \"nicotine pouches withdrawal symptoms\" wording, a day-by-day table near the top, 2 more internal links in from /quit-zyn and /are-zyns-bad-for-you. Risk: the page just reached page 2, so avoid title or H1 changes. Do the cannibalization split with /quit-zyn only via the existing backlog issue.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPosition reaches 10 or better and clicks rise within 6 weeks.\n"
+  },
+  {
+    "title": "Page-2 push for /guides hub (1,009 impressions, position 27.8, up from 59)",
+    "labels": [
+      "page-2-push",
+      "source:research"
+    ],
+    "priority": 4,
+    "state": "Todo",
+    "body": "URL: /guides\nCluster: how long does it take to quit smoking\nType: page-2-push\nSource: GSC 2026-11-14..2026-12-11, inventory 2026-12-14\n\n## Evidence\n- GSC 28d: 1,009 impressions, 0 clicks, position 27.8 (prev 178 impressions, position 59). Queries: \"how long does it take to quit smoking?\" pos 8.4 (61 impr), \"how long does nicotine rush last\" pos 24.8.\n- Inventory: hub, 1,311 words, 4 FAQ items.\n\n## Recommended action\nAdd a short answer-first block for \"how long does it take to quit smoking\" (sourced from NHS or CDC) and a timeline jump list above the cards. Hub page ranks for many long queries, so keep the title and H1; do not duplicate the individual timeline pages.\n\n## Next skill\nseo-content-brief\n\n## Done when\nHub gains clicks for the duration queries; position under 20.\n"
+  }
+]
