@@ -1315,7 +1315,7 @@ export const blouGuides: BlouGuide[] = [
         paragraphs: [
           "The NHS says cravings are hardest in the first 28 days, while your body adjusts to having no nicotine. After that, they often start to get easier.",
           "Withdrawal symptoms, including strong urges to smoke, are usually strongest in the first week, especially the first 3 days. On average they last 3 to 4 weeks. Some people feel them for longer, sometimes for a few months.",
-          "Triggers can bring an urge back even after you have been smoke-free for a while. Smokefree.gov says certain triggers may cause cravings to come back. A single urge passes, and each one you get through makes the next one weaker.",
+          "Triggers can bring an urge back even after you have been smoke-free for a while. Smokefree.gov says certain triggers may cause cravings to come back. A single urge passes, and it does not erase your progress.",
         ],
         bullets: [
           "Days 1 to 3: usually the strongest urges.",
@@ -1344,7 +1344,7 @@ export const blouGuides: BlouGuide[] = [
         heading: "Why cravings come back: triggers",
         paragraphs: [
           "The NHS groups triggers into three kinds. Routine triggers include a coffee, a break at work, or finishing a meal. Emotional triggers include stress, boredom, anger or feeling low. Situation triggers include being offered a cigarette, seeing someone smoke, or drinking alcohol.",
-          "The NHS says alcohol weakens self-control and makes cravings harder to resist, and suggests non-alcoholic drinks for the first 28 days. Writing down your top three triggers and a plan for each is one of the most useful things you can do before a hard day.",
+          "The NHS says alcohol weakens self-control and makes cravings harder to resist, and suggests non-alcoholic drinks for the first 28 days. Knowing your triggers helps you plan for them, so write down your top three and what you will do instead.",
         ],
         bullets: [],
       },
