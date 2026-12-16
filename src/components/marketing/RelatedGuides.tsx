@@ -38,7 +38,7 @@ const RELATED_LINK_MAP: Record<
     category: "Tool",
   },
   [RELATED_PILLAR_SLUGS.iSmokedOneCigarette]: {
-    title: "I smoked one cigarette—what to do next",
+    title: "I smoked one cigarette: what to do next",
     href: "/i-smoked-one-cigarette",
     category: "Relapse & maintenance",
   },

@@ -1294,83 +1294,130 @@ export const blouGuides: BlouGuide[] = [
   // ─────────────────────────── SYMPTOMS ───────────────────────────
   {
     slug: "cravings",
-    title: "How long do cravings last after quitting smoking?",
+    title: "How long do nicotine cravings last? And how to stop them",
     shortTitle: "Cravings",
     category: "symptom",
-    targetKeyword: "how long do cravings last after quitting smoking",
+    targetKeyword: "how long do nicotine cravings last",
     quickAnswer:
-      "Physical nicotine cravings peak in the first 72 hours and mostly fade over 2–4 weeks. Cue-based urges (coffee, alcohol, stress) can still appear for months but are short — usually under 5 minutes.",
+      "How long do nicotine cravings last? They are hardest in the first 28 days after you quit, then they often get easier. The NHS says withdrawal is usually strongest in the first week, especially the first 3 days, and lasts 3 to 4 weeks on average. To stop a craving now, change what you are doing, breathe slowly, drink water, and do not smoke. The urge passes.",
     quickFacts: [
-      "Each individual craving typically lasts 3–5 minutes.",
-      "Cravings are most frequent in the first 3 days, then drop sharply by the end of week 1.",
-      "Cue-based urges can last months; their frequency keeps falling with time.",
+      "NHS: cravings are hardest in the first 28 days, then often start to get easier.",
+      "NHS: withdrawal symptoms are usually strongest in the first week, and last 3 to 4 weeks on average. Some people feel them for months.",
+      "Smokefree.gov: cravings are a normal part of quitting, and they do not last forever.",
     ],
     summary:
-      "Cravings are short episodes that feel long in the middle. The physical part is gone within weeks; the learned trigger part takes longer to retrain.",
+      "How long do nicotine cravings last after you quit smoking? Get the timeline from the NHS and Smokefree.gov, plus steps to stop a craving fast.",
     detail:
-      "Cravings work in two layers: the neurochemical layer (nicotine receptors under-stimulated) fades in 2–4 weeks. The habit layer (your brain predicting 'smoke here' in familiar contexts) takes months to a year but weakens with each unanswered cue.",
+      "Cravings have two causes. One is nicotine withdrawal, which fades over weeks. The other is habit and triggers, such as coffee, stress or alcohol, which can bring an urge back later. Each urge passes if you wait it out.",
     articleSections: [
       {
-        heading: "What a craving actually feels like, minute by minute",
+        heading: "How long do nicotine cravings last?",
         paragraphs: [
-          "Time an early craving with a stopwatch. Most follow the same curve: gradual buildup (1–2 minutes), peak that feels unbearable (roughly 90 seconds), sharp drop, then a tail that fades across the next few minutes.",
-          "Total duration is almost always under 5 minutes. Knowing this at the start of a craving is the single biggest advantage you can carry into the quit.",
+          "The NHS says cravings are hardest in the first 28 days, while your body adjusts to having no nicotine. After that, they often start to get easier.",
+          "Withdrawal symptoms, including strong urges to smoke, are usually strongest in the first week, especially the first 3 days. On average they last 3 to 4 weeks. Some people feel them for longer, sometimes for a few months.",
+          "Triggers can bring an urge back even after you have been smoke-free for a while. Smokefree.gov says certain triggers may cause cravings to come back. A single urge passes, and each one you get through makes the next one weaker.",
         ],
         bullets: [
-          "Build up: restless, heightened attention to smoking cues.",
-          "Peak: racing thoughts, mild tremor, irritability.",
-          "Fade: relief as soon as you change location or activity.",
+          "Days 1 to 3: usually the strongest urges.",
+          "Week 1: symptoms are still strong for most people.",
+          "Weeks 2 to 4: urges are less frequent for many people.",
+          "After 28 days: often easier, though a trigger can still set one off.",
         ],
       },
       {
-        heading: "Three tools with evidence behind them",
+        heading: "How to stop a nicotine craving right now",
         paragraphs: [
-          "Nicotine replacement (patch + short-acting gum or lozenge) roughly doubles long-term quit success, per Cochrane reviews. Combining a long-acting form (patch) with a short-acting form (gum) outperforms either alone.",
-          "Varenicline and bupropion can further improve odds; they require a prescription and clinician follow-up. Behavioral support, even via a free quitline, adds measurable success on top of any medication.",
+          "Smokefree.gov has one rule for every craving: whatever you do, do not smoke. The moment will pass, and you will not lose the progress you have made.",
+          "Pick a few of these ahead of time, so you do not have to think when an urge hits.",
         ],
         bullets: [
-          "Patch + gum/lozenge combo for baseline coverage and breakthrough cravings.",
-          "Daily 5-minute mindfulness or breathwork practice reduces craving intensity over 2–4 weeks.",
-          "Write down the three contexts that produce most of your cravings and pre-commit an escape route.",
+          "Stop what you are doing and do something different. Changing your routine can shake off an urge.",
+          "Take slow, deep breaths. Breathe in through your nose and out through your mouth, 10 times.",
+          "Keep your mouth busy with gum or hard candy, and drink water.",
+          "Walk, or go up and down the stairs a few times. Short bursts of activity can help.",
+          "Call or text someone you trust.",
+          "Read your reasons for quitting, or work out how much money you have saved.",
+          "Go somewhere you cannot smoke, such as a store or a movie.",
         ],
+      },
+      {
+        heading: "Why cravings come back: triggers",
+        paragraphs: [
+          "The NHS groups triggers into three kinds. Routine triggers include a coffee, a break at work, or finishing a meal. Emotional triggers include stress, boredom, anger or feeling low. Situation triggers include being offered a cigarette, seeing someone smoke, or drinking alcohol.",
+          "The NHS says alcohol weakens self-control and makes cravings harder to resist, and suggests non-alcoholic drinks for the first 28 days. Writing down your top three triggers and a plan for each is one of the most useful things you can do before a hard day.",
+        ],
+        bullets: [],
+      },
+      {
+        heading: "What helps with cravings: stop-smoking products",
+        paragraphs: [
+          "The NHS says stop-smoking products can reduce cravings and make withdrawal easier to manage. These include nicotine replacement therapy (patches, gum, lozenges and sprays) and nicotine-free medicines. Combining products gives you a better chance of quitting.",
+          "Smokefree.gov suggests a short-acting form, such as a lozenge or gum, plus a long-acting form, such as the patch, to get past a hard craving. Ask a GP, pharmacist or quitline which options fit you.",
+        ],
+        bullets: [],
+      },
+      {
+        heading: "Cravings after quitting vaping or nicotine pouches",
+        paragraphs: [
+          "Smokefree.gov says cravings to vape are common but temporary, and they fade the longer you stay quit. The same steps work: switch things up, move, breathe slowly, and reach out to someone.",
+          "The US Food and Drug Administration has not approved nicotine replacement, varenicline or bupropion to help people quit vaping. If you are struggling, talk to a doctor or another health professional about whether medication might be right for you.",
+        ],
+        bullets: [],
       },
       {
         heading: "When cravings are not normal",
         paragraphs: [
-          "Cravings that last hours, feel qualitatively different from past attempts, or come with panic attacks, chest pain, or thoughts of self-harm are worth escalating to a clinician.",
-          "If you are on varenicline or bupropion, tell your prescriber about new mood changes, vivid dreams, or anxiety — dose adjustments are common.",
+          "Cravings that last for hours, feel different from past attempts, or come with panic attacks, chest pain, or thoughts of self-harm are worth raising with a clinician right away.",
+          "If you take varenicline or bupropion, tell your prescriber about new mood changes, vivid dreams or anxiety.",
         ],
         bullets: [],
       },
     ],
-    typicalDuration: "Physical cravings: 2–4 weeks. Cue-based urges: up to several months.",
-    commonTriggers: "First coffee, after meals, alcohol, driving, stress, boredom, evenings.",
+    typicalDuration:
+      "Hardest in the first 28 days (NHS). Withdrawal lasts 3 to 4 weeks on average, and longer for some people.",
+    commonTriggers:
+      "Coffee, finishing a meal, work breaks, alcohol, stress, boredom, seeing others smoke.",
     whenToSeekCare:
-      "Seek urgent care if urges come with thoughts of self-harm. See a clinician if cravings feel unmanageable despite support, or if symptoms worsen on varenicline/bupropion.",
+      "Seek urgent help if urges come with thoughts of self-harm. See a clinician if cravings feel unmanageable despite support, or if your mood changes on varenicline or bupropion.",
     whatToExpectNext: [
-      "Delay and breathe through the urge for 3–5 minutes.",
-      "Drink water and change physical location.",
-      "Use a pre-planned replacement routine after meals.",
+      "Pause and breathe slowly for 10 breaths.",
+      "Drink water and change where you are or what you are doing.",
+      "Plan for your top three triggers before they happen.",
     ],
     faq: [
       {
         question: "How long do nicotine cravings last after quitting smoking?",
         answer:
-          "Individual cravings usually last 3–5 minutes. Frequency drops sharply after the first 3 days and keeps falling over the first month. Cue-based urges can appear occasionally for months.",
+          "The NHS says cravings are hardest in the first 28 days, then they often start to get easier. Withdrawal symptoms last 3 to 4 weeks on average, and some people feel them for a few months.",
+      },
+      {
+        question: "How long does it take for nicotine cravings to go away?",
+        answer:
+          "For most people the strong, constant cravings ease within about a month. Urges tied to triggers such as coffee or alcohol can still show up later, but they pass.",
+      },
+      {
+        question: "How do I stop nicotine cravings fast?",
+        answer:
+          "Do something different right away, breathe slowly in through your nose and out through your mouth 10 times, drink water, and keep your mouth busy with gum or candy. Whatever you do, do not smoke. A short-acting nicotine gum or lozenge can also help if you use nicotine replacement.",
       },
       {
         question: "Do cravings ever fully stop?",
         answer:
-          "For many long-term ex-smokers, cravings become rare and fleeting. Some residual cue-based urges can appear years later around old contexts — they do not mean anything has gone wrong.",
+          "They get less frequent over time. Smokefree.gov says certain triggers can bring them back even after you have been smoke-free for a while, and they do not mean you have failed.",
       },
       {
-        question: "What's the fastest way to stop a craving?",
+        question: "Do vape and nicotine pouch cravings last as long?",
         answer:
-          "Change location, drink water, and time it. Pairing that with a short nicotine gum or lozenge if prescribed gives both physical and behavioral relief in under 5 minutes.",
+          "Smokefree.gov says vape cravings are common but temporary and fade the longer you stay quit. Withdrawal looks different for each person, so there is no single timeline. The same coping steps apply.",
+      },
+      {
+        question: "What if I smoke after a craving?",
+        answer:
+          "One slip does not erase your progress. Plan what to do differently next time and start again today. Our guide on what to do after one cigarette walks through it.",
       },
     ],
     datePublished: "2026-03-06",
-    dateModified: "2026-04-20",
+    dateModified: "2026-12-16",
     relatedSlugs: [
       "i-smoked-one-cigarette",
       "what-happens-after-3-days",
@@ -1379,6 +1426,33 @@ export const blouGuides: BlouGuide[] = [
       "irritability",
     ],
     medicalConditionName: "Nicotine craving",
+    references: [
+      {
+        label: "Understand your smoking triggers and cravings",
+        href: "https://www.nhs.uk/better-health/quit-smoking/staying-smoke-free/understand-your-smoking-triggers-and-cravings/",
+        publisher: "NHS Better Health",
+      },
+      {
+        label: "Managing nicotine withdrawal symptoms",
+        href: "https://www.nhs.uk/better-health/quit-smoking/staying-smoke-free/managing-nicotine-withdrawal-symptoms/",
+        publisher: "NHS Better Health",
+      },
+      {
+        label: "How to Manage Cravings",
+        href: "https://smokefree.gov/challenges-when-quitting/cravings-triggers/how-manage-cravings",
+        publisher: "Smokefree.gov (National Cancer Institute)",
+      },
+      {
+        label: "Cravings & Triggers",
+        href: "https://smokefree.gov/challenges-when-quitting/cravings-triggers",
+        publisher: "Smokefree.gov (National Cancer Institute)",
+      },
+      {
+        label: "Dealing with Vape Cravings",
+        href: "https://smokefree.gov/quit-vaping-resources/dealing-with-vape-cravings",
+        publisher: "Smokefree.gov (National Cancer Institute)",
+      },
+    ],
   },
   {
     slug: "cough",
