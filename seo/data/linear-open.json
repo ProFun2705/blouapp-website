@@ -1,6 +1,76 @@
 {
-  "fetchedAt": "2026-12-14T10:03:05.729Z",
+  "fetchedAt": "2026-12-17T09:44:07.123Z",
   "issues": [
+    {
+      "id": "BLO-83",
+      "title": "Page-2 push for /guides hub (1,009 impressions, position 27.8, up from 59)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-83/page-2-push-for-guides-hub-1009-impressions-position-278-up-from-59",
+      "state": "Todo",
+      "priority": 4,
+      "labels": [
+        "page-2-push",
+        "source:research"
+      ],
+      "pageUrl": "/guides",
+      "cluster": "how long does it take to quit smoking",
+      "updatedAt": "2026-12-14T10:04:25.018Z"
+    },
+    {
+      "id": "BLO-82",
+      "title": "Page-2 push for /zyn-withdrawal (position 12, up from 57, 111 impressions)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-82/page-2-push-for-zyn-withdrawal-position-12-up-from-57-111-impressions",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "page-2-push",
+        "source:research"
+      ],
+      "pageUrl": "/zyn-withdrawal",
+      "cluster": "zyn withdrawal symptoms",
+      "updatedAt": "2026-12-14T10:04:22.900Z"
+    },
+    {
+      "id": "BLO-81",
+      "title": "Refresh /guides/headaches for \"nicotine withdrawal headache\" (1,300 a month, LOW competition)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-81/refresh-guidesheadaches-for-nicotine-withdrawal-headache-1300-a-month",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "refresh",
+        "source:research"
+      ],
+      "pageUrl": "/guides/headaches",
+      "cluster": "nicotine withdrawal headache",
+      "updatedAt": "2026-12-14T10:04:20.827Z"
+    },
+    {
+      "id": "BLO-80",
+      "title": "New page: /zyn-strengths for \"zyn strengths\" (1,600 a month, MEDIUM competition)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-80/new-page-zyn-strengths-for-zyn-strengths-1600-a-month-medium",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "new-content",
+        "source:research"
+      ],
+      "pageUrl": "/zyn-strengths",
+      "cluster": "zyn strengths",
+      "updatedAt": "2026-12-14T10:04:18.548Z"
+    },
+    {
+      "id": "BLO-79",
+      "title": "New page: /zyn-vs-vaping for \"zyn vs vaping\" and \"nicotine pouches vs vaping\" (about 2,800 a month, LOW competition)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-79/new-page-zyn-vs-vaping-for-zyn-vs-vaping-and-nicotine-pouches-vs",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "new-content",
+        "source:research"
+      ],
+      "pageUrl": "/zyn-vs-vaping",
+      "cluster": "zyn vs vaping",
+      "updatedAt": "2026-12-14T10:04:16.616Z"
+    },
     {
       "id": "BLO-77",
       "title": "Page-2 push for /zyn-vs-cigarettes (position 16.5, slipped from 10.9, 241 impressions)",
@@ -70,20 +140,6 @@
       "pageUrl": "/nicotine-lozenge-side-effects",
       "cluster": "nicotine lozenge side effects",
       "updatedAt": "2026-12-07T10:04:56.836Z"
-    },
-    {
-      "id": "BLO-72",
-      "title": "Refresh /guides/cravings for \"how to stop nicotine cravings\" (880 a month) and duration queries (1,300 + 1,000)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-72/refresh-guidescravings-for-how-to-stop-nicotine-cravings-880-a-month",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "refresh",
-        "source:research"
-      ],
-      "pageUrl": "/guides/cravings",
-      "cluster": "nicotine cravings how to stop and how long",
-      "updatedAt": "2026-11-30T09:46:38.592Z"
     },
     {
       "id": "BLO-69",
