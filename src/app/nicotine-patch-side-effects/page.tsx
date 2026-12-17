@@ -481,6 +481,10 @@ export default function NicotinePatchSideEffectsPage() {
           <Link className={LINK} href="/chantix-side-effects">
             Chantix side effects
           </Link>
+          . For lozenges, see{" "}
+          <Link className={LINK} href="/nicotine-lozenge-side-effects">
+            nicotine lozenge side effects
+          </Link>
           .
         </P>
         <P>

@@ -384,6 +384,13 @@ export default function QuitSmokingWithNicotineLozengePage() {
           sore throat, an irregular heartbeat or palpitations, or signs of an allergic reaction
           (trouble breathing, rash) appear.
         </P>
+        <P>
+          For more on hiccups, sore mouth, mints and long-term use, see{" "}
+          <Link className={LINK} href="/nicotine-lozenge-side-effects">
+            nicotine lozenge side effects
+          </Link>
+          .
+        </P>
       </Section>
 
       <Section id="with-patch" title="Using a nicotine lozenge with the patch">

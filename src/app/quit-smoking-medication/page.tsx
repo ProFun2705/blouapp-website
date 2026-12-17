@@ -424,6 +424,9 @@ export default function QuitSmokingMedicationPage() {
           ]}
         />
         <P>
+          More detail: <Link className={LINK} href="/nicotine-lozenge-side-effects">nicotine lozenge side effects</Link>, <Link className={LINK} href="/nicotine-patch-side-effects">nicotine patch side effects</Link> and <Link className={LINK} href="/chantix-side-effects">Chantix side effects</Link>.
+        </P>
+        <P>
           The CDC says anyone who is pregnant, breastfeeding or under 18 should not use these
           medicines without talking to a doctor. The nasal spray has extra cautions for people with
           recent heart problems, nose or sinus problems, or severe asthma.

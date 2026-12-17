@@ -42,6 +42,7 @@ const DEC_4_2026 = "2026-12-04";
 const DEC_7_2026 = "2026-12-07";
 const DEC_8_2026 = "2026-12-08";
 const DEC_10_2026 = "2026-12-10";
+const DEC_17_2026 = "2026-12-17";
 const NOV_23_2026 = "2026-11-23";
 const NOV_30_2026 = "2026-11-30";
 const NOV_24_2026 = "2026-11-24";
@@ -89,6 +90,7 @@ export const staticRoutes: StaticRoute[] = [
   { path: "/quit-smoking-with-varenicline", lastModified: OCT_2026, label: "Quitting with varenicline (Chantix / Champix)", group: "Methods and medication" },
   { path: "/quit-smoking-with-bupropion", lastModified: NOV_5_2026, label: "Wellbutrin for quitting smoking (bupropion)", group: "Methods and medication" },
   { path: "/chantix-side-effects", lastModified: NOV_19_2026, label: "Chantix side effects", group: "Methods and medication" },
+  { path: "/nicotine-lozenge-side-effects", lastModified: DEC_17_2026, label: "Nicotine lozenge side effects", group: "Methods and medication" },
   { path: "/nicotine-patch-side-effects", lastModified: NOV_16_2026, label: "Nicotine patch side effects", group: "Methods and medication" },
   { path: "/nrt-and-quit-smoking-app", lastModified: OCT_2026, label: "Using NRT with a quit app", group: "Methods and medication" },
 
