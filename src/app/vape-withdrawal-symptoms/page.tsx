@@ -377,6 +377,10 @@ export default function VapeWithdrawalSymptomsPage() {
           <Link className={linkClass} href="/quit-vaping">
             how to quit vaping
           </Link>
+          . Wondering if you are addicted? See{" "}
+          <Link className={linkClass} href="/vape-addiction">
+            vape addiction: signs and what to do
+          </Link>
           . Coughing from vaping? See{" "}
           <Link className={linkClass} href="/vape-cough">
             vape cough: causes and when to worry

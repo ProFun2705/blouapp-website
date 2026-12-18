@@ -280,6 +280,10 @@ export default function QuitVapingPage() {
           <Link className={LINK} href="/quit-vaping-timeline">
             quit vaping timeline
           </Link>
+          . Not sure if you are hooked? Read{" "}
+          <Link className={LINK} href="/vape-addiction">
+            vape addiction: signs and what to do
+          </Link>
           . Thinking about patches or gum? See{" "}
           <Link className={LINK} href="/nrt-for-vaping">
             nicotine replacement therapy for vaping

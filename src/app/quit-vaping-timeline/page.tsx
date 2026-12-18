@@ -412,6 +412,10 @@ export default function QuitVapingTimelinePage() {
           <Link className={linkClass} href="/quit-vaping">
             how to quit vaping
           </Link>
+          . Not sure if it is addiction? See{" "}
+          <Link className={linkClass} href="/vape-addiction">
+            vape addiction
+          </Link>
           . If your throat or chest is bothering you, see{" "}
           <Link className={linkClass} href="/vape-cough">
             vape cough
