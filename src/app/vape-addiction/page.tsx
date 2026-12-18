@@ -303,8 +303,9 @@ export default function VapeAddictionPage() {
         </P>
         <P>
           We cannot tell you how many cigarettes a pod equals, because we have not found a
-          reliable source for that. Check the nicotine strength on the label of your product. A
-          higher strength, or more puffs per day, makes dependence more likely to feel strong.
+          reliable source for that. Check the nicotine strength on the label of your product, and
+          notice how often you reach for it. The NHS says a specialist vape shop or a stop
+          smoking service can advise on strength.
         </P>
       </Section>
 
