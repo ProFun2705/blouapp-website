@@ -92,6 +92,10 @@ export default function StopSmokingTodayPage() {
           <Link className="font-medium text-teal-800 underline" href="/first-week-quit-smoking">
             week one habits
           </Link>
+          . Stopping all nicotine at once? Here is{" "}
+          <Link className="font-medium text-teal-800 underline" href="/quit-smoking-cold-turkey">
+            how to quit smoking cold turkey
+          </Link>
           .
         </p>
       </ArticleHeader>

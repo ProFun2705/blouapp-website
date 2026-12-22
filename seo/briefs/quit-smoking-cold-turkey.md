@@ -1,65 +1,49 @@
-# Brief: BLO-43 Refresh /quit-smoking-cold-turkey for "quit smoking cold turkey"
+# Brief: BLO-75 Refresh /quit-smoking-cold-turkey for "how to quit smoking cold turkey"
 
-- **Issue:** BLO-43 (refresh, source:research)
-- **Job type:** Refresh in place. Keep URL `/quit-smoking-cold-turkey`. Keep the title and meta (page is crawled-not-indexed with 0 impressions, so no snippet is at risk; the title already carries the keyword).
-- **Target file:** `src/app/quit-smoking-cold-turkey/page.tsx` (plus `lastModified` in `src/lib/staticRoutes.ts`, and inbound links)
-- **Primary keyword (QA):** "quit smoking cold turkey". Secondary: quitting cold turkey, quitting nicotine cold turkey, quitting vaping cold turkey, cold turkey nicotine withdrawal timeline, cold turkey vs NRT.
-- **Intent:** informational method guide. Reader is deciding whether to stop abruptly or use support, or has already decided and wants a plan for the first days.
+- Job type: refresh. Existing page /quit-smoking-cold-turkey (1,618 words) matches the intent. Do not create a new page.
+- Target file: src/app/quit-smoking-cold-turkey/page.tsx
+- Cluster: how to quit smoking cold turkey. Primary keyword: "how to quit smoking cold turkey" (1,900/mo US). Secondary: "cold turkey quit" (880), "how to quit nicotine cold turkey" (390), "side effects of stopping smoking cold turkey" (260). GSC also shows "cold turkey timeline" and "how long does nicotine withdrawal last cold turkey".
+- Evidence: no GSC impressions for the page in 2026-11-07..12-04; title says "quit smoking cold turkey" not "how to".
 
-## Why
-948 raw words in the file (about 687 of body text), flagged thin, 4 internal links in, "Crawled, currently not indexed" since 2026-05-10. BLO-37: the fix is a longer, more useful page that does not overlap stronger pages. No sourced facts on the page today and no Sources section. The FAQ contains a bare path ("Use /i-smoked-one-cigarette") that must become a real link.
+## Reader and intent
+Informational how-to. An adult about to stop all nicotine at once, asking how to do it and what side effects to expect. Steps first, then side effects. Must not become a pro or anti cold turkey argument.
 
-## Intent split (do not cannibalize)
-- This page: the method (what cold turkey is, evidence, day-by-day survival plan, when to add NRT).
-- `/nicotine-withdrawal-timeline`: full symptom timeline. Link, do not copy.
-- `/quit-smoking-without-nrt`: the no-medication angle. Link for "without NRT" detail; do not duplicate.
-- `/quit-smoking-medication`, `/nrt-and-quit-smoking-app`: medication detail. Link.
-- `/quit-vaping`, `/quit-zyn`: vape and pouch detail. One short section here only.
-- `/how-to-quit-smoking`, `/prepare-to-quit-smoking`: general plan and prep.
+## Title/meta policy
+Page has no impressions, so changing title, H1 and meta is low risk. New title (60 chars max): "How to quit smoking cold turkey: plan and side effects". Meta 120-160 chars, lead with "how to quit smoking cold turkey". Keep path. Keep keyword list, put "how to quit smoking cold turkey" first. Update the article JSON-LD title to match.
 
-## Required top of page
-- Header intro and `QuickAnswerBox` answer in 2-4 sentences: cold turkey means stopping all nicotine at once with no taper and no medication; evidence says it can work and that abrupt and gradual quitting give similar long-term results; support (counseling plus medication) gives the best chance per CDC; withdrawal is worst in the first days. Neutral: do not call cold turkey best or worst.
-- Keep `TableOfContents` and update ids to match new sections.
+## Top of page
+1. H1 "How to quit smoking cold turkey". Intro: 2-3 sentences with the steps in brief (pick a date, remove cigarettes, plan for days 2-3, line up support).
+2. QuickAnswerBox answer-first: stop all nicotine on a set date, plan for the first three days, add support if it is hard. Keep the Cochrane and CDC statements already on the page. Facts stay sourced (MedlinePlus 2-3 hours start, peak 2-3 days).
+3. Move the day-by-day plan up: order becomes Quick answer, What it means (short), Plan (id `plan`), First days feel (side effects), Compare, Add support, Vapes/pouches, Slip. Steps before background.
 
-## Outline (target about 1,400 words of body text)
-1. H2 "What quitting cold turkey means" (3 short paragraphs, definition, who it fits, link `/prepare-to-quit-smoking`).
-2. H2 "Cold turkey vs gradual vs NRT or medication" with a table (columns: approach, how it works, upside, downside). Facts allowed: Cochrane 2019 review (Lindson et al., 51 trials) found moderate-certainty evidence that reducing before quitting and quitting abruptly give similar long-term quit rates; CDC says counseling plus medication together give the best chance of quitting for good. No invented percentages. Use a quit-rate number only if you can read it on a permitted source page and cite it.
-3. H2 "What the first 72 hours and first weeks feel like" (short, sourced from NCI/MedlinePlus/CDC; link `/nicotine-withdrawal-timeline`, `/what-happens-after-3-days`, `/guides/cravings`). Keep the existing "protect days 2-3" content, expanded and sourced.
-4. `InlineAppCta` (campaign `article_quit-smoking-cold-turkey`) after the section 3.
-5. H2 "A day-by-day cold turkey plan" (numbered: the day before, day 1, days 2-3, days 4-7, week 2, week 3-4). Concrete actions (clear ashtrays, timer plus move plus water, plan around top cues, sleep, alcohol, track cravings). No medical numbers without a source. Keep the existing links to alcohol and insomnia.
-6. H2 "When to add NRT or medication" (signs: past failed attempts, strong withdrawal, smoking within 30 minutes of waking is NOT a stated approved fact so do not use it; keep it to CDC wording; talk to a clinician or pharmacist; link `/quit-smoking-medication`, `/nrt-and-quit-smoking-app`, `/quit-smoking-with-nicotine-patch`). Never tell anyone to stop prescribed medication.
-7. H2 "Cold turkey from vapes and nicotine pouches" (3-5 sentences; link `/quit-vaping`, `/quit-zyn`, `/zyn-withdrawal`). No claim that vaping is a quit method.
-8. H2 "If you slip" (not a failure, restart same day; real link to `/i-smoked-one-cigarette`).
-9. FAQ (6-7): is cold turkey the best way; how long does cold turkey withdrawal last; is tapering better; does cold turkey work for vaping; can I use NRT after starting cold turkey; hardest days; what if I slip. Keep answers short and sourced; replace the bare path.
-10. Sources section, `RelatedGuides`, `EndAppCta`.
+## Outline changes
+- Add H2 "Side effects of quitting cold turkey" (id `side-effects`): bullet list of common symptoms (cravings, irritability, trouble concentrating, sleep changes, increased appetite, cough/mouth changes only if in NCI or MedlinePlus text; check the page before using), with a one-line coping tip each. Source every symptom to NCI or MedlinePlus. Say when to call a clinician (severe low mood, thoughts of self-harm: point to 988 in the US). Merge with the existing "first days and weeks" section so there is no duplicate.
+- Add "First 24 hours" mini plan inside the plan section: hour-by-hour is not needed; 5 short bullets (morning cue swap, craving 4Ds style response already on page, water, walk, tell one person).
+- Add a short "Is cold turkey right for me?" paragraph, neutral: Cochrane similar-rates finding, CDC counseling plus medication gives the best chance. Do not claim cold turkey beats NRT.
+- FAQ: keep 7, reword Q1 to "How do you quit smoking cold turkey?" (steps in 2-3 sentences), add "What are the side effects of quitting smoking cold turkey?" Total 8 max. Match FAQ JSON-LD (FaqSection already emits it; do not duplicate).
+- Add buildHowToJsonLd for the day-by-day plan if the helper exists in src/lib/seo.ts.
 
-## Product and factual constraints (copied from seo/blou-profile.md)
-- Blou: iPhone only, iOS 17+. Pricing only via `PRICING_SHORT` / `PRICING_CTA_NOTE` / `PRICING_FAQ`; never "free app". Features only: photo timeline, lung checks, SOS craving help, visual milestone timeline. No puff counting, device sync, ratings, user counts, success rates, Android app, cure or treat claims.
-- Every health number needs a source in a `SOURCES` array. Do not recommend cold turkey as best or worst. Do not tell anyone to stop prescribed medication. E-cigarettes are not recommended as a quit method.
-- No em dashes, no AI filler, US spelling, 7th-grade reading level, short paragraphs, second person.
-
-## Sources (3-8; writer may not cite anything weaker)
-- CDC, How to quit (`https://www.cdc.gov/tobacco/about/how-to-quit.html`): counseling and medication together give the best chance; free quitline 1-800-QUIT-NOW; quitSTART.
-- Cochrane, Smoking reduction interventions for smoking cessation (Lindson et al., 2019), `https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD013183.pub2/full` (cite for abrupt vs reduction similar long-term). Do not use PubMed.
-- NCI, Handling nicotine withdrawal and triggers (`https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/withdrawal-fact-sheet`) for withdrawal timing and symptoms.
-- MedlinePlus, Nicotine and tobacco withdrawal (`https://medlineplus.gov/ency/article/000953.htm`).
-- NHS, Quit smoking (`https://www.nhs.uk/better-health/quit-smoking/`): easier with the right support; 28 days smoke free makes quitting for good much more likely.
-- Smokefree.gov home page only (do not fetch the nicotine-patch page, 404).
-Do not use ZipRecruiter or PubMed.
+## Product and factual constraints (from seo/blou-profile.md)
+- Every number needs a source from the existing SOURCES list (CDC, Cochrane, NCI, MedlinePlus, NHS). Add NHS or Smokefree.gov pages only if fetchable (not the smokefree.gov nicotine-patch page, not PubMed).
+- No "free app" wording, no ratings, user counts or success rates, no Android app, no cure or medical-device claims, no fake testimonials.
+- Blou features allowed: photo timeline, lung checks, SOS craving help, visual milestone timeline. Pricing only via site.ts constants (page uses the CTA components only).
+- No em dashes. US spelling. 7th-grade reading level (QA fails above grade 8). Warm, non-preachy.
 
 ## Links and conversion path
-- Out (5+): `/nicotine-withdrawal-timeline`, `/what-happens-after-3-days`, `/guides/cravings`, `/prepare-to-quit-smoking`, `/how-to-quit-smoking`, `/quit-smoking-medication`, `/quit-smoking-without-nrt`, `/quit-vaping`, `/quit-zyn`, `/i-smoked-one-cigarette`, `/quit-smoking-app-for-iphone`.
-- In: already linked from `/quit-smoking-without-nrt`, `/stop-smoking-today`, `/quit-vaping`, `/quit-zyn`. Add links from `/nicotine-withdrawal-timeline`, `/quit-smoking-medication` and `/how-to-quit-smoking` if missing, to reach 7+.
-- Campaign: `article_quit-smoking-cold-turkey`; `InlineAppCta` after section 3; `EndAppCta` at the end.
+- Campaign `article_quit-smoking-cold-turkey`. Keep InlineAppCta after the plan section and EndAppCta before Sources.
+- Inbound (must exist after the change): /nicotine-withdrawal-timeline (already links), /stop-smoking-today (links in a FAQ answer as plain text; add a real Link), plus add a link in /how-to-quit-smoking and /guides hub via staticRoutes label if it lists routes. Add one natural sentence, not a link dump.
+- Outbound (3+): /nicotine-withdrawal-timeline, /guides/cravings, /prepare-to-quit-smoking, /quit-smoking-medication, /quit-smoking-without-nrt, /guides/what-happens-after-3-days, /quit-smoking-app-for-iphone.
+
+## Assets
+None new. Reuse existing components.
 
 ## Schema
-`buildArticleJsonLd` (MedicalWebPage) with `citation` built from `SOURCES`, plus FAQ JSON-LD via `FaqSection`. Bump `MODIFIED` and `staticRoutes` lastModified.
+buildArticleJsonLd (isMedical, citations) kept, FAQ via FaqSection, optional HowTo.
 
 ## QA acceptance
-- `npm run build` passes.
-- `npm run seo:qa -- /quit-smoking-cold-turkey --keyword "quit smoking cold turkey"` passes; rubric 34+/40, no critical fails.
-- No bare paths in prose; no unsourced numbers; neutral on method.
+- Passes `npm run seo:qa -- /quit-smoking-cold-turkey --keyword "how to quit smoking cold turkey"` and scores at least 30/40 with no critical fails.
+- `npm run build` passes. MODIFIED bumped to 2026-12-22 and staticRoutes lastModified updated.
+- Title, H1, quick answer use "how to quit smoking cold turkey". Plan appears before the comparison table. Side-effects section sourced. 2+ inbound links added.
 
-## Risks and open questions
-- Quit-rate comparison numbers could not be verified from a permitted source; the brief limits the comparison to the Cochrane similarity finding and CDC wording.
-- Heavy overlap with `/quit-smoking-without-nrt` and `/nicotine-withdrawal-timeline`: keep this page method-focused and link out.
+## Risks
+Do not overstate cold turkey. Keep NRT neutrality. Side-effect list must not include symptoms not named by NCI or MedlinePlus.

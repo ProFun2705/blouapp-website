@@ -9,11 +9,11 @@ import { QuickAnswerBox } from "@/components/marketing/QuickAnswerBox";
 import { RelatedGuides } from "@/components/marketing/RelatedGuides";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/Button";
-import { buildArticleJsonLd, buildMetadata } from "@/lib/seo";
+import { buildArticleJsonLd, buildHowToJsonLd, buildMetadata } from "@/lib/seo";
 import { AUTHOR, MEDICAL_REVIEWER } from "@/lib/site";
 
 const PUBLISHED = "2026-05-09";
-const MODIFIED = "2026-11-30";
+const MODIFIED = "2026-12-22";
 const CAMPAIGN = "article_quit-smoking-cold-turkey";
 
 const LINK =
@@ -23,15 +23,17 @@ const H2 = "text-xl font-semibold text-teal-950";
 const BODY = "mt-3 text-sm leading-7 text-teal-900/90";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Quit smoking cold turkey: when it works + safer plan",
+  title: "How to quit smoking cold turkey: plan and side effects",
   description:
-    "Thinking about quitting smoking cold turkey? Here’s when it works, when to add NRT/medication support, and a simple plan for days 1–14.",
+    "How to quit smoking cold turkey: a day-by-day plan, the side effects to expect, and when to add NRT or medication if withdrawal is too hard.",
   path: "/quit-smoking-cold-turkey",
   type: "article",
   publishedTime: PUBLISHED,
   modifiedTime: MODIFIED,
   keywords: [
+    "how to quit smoking cold turkey",
     "quit smoking cold turkey",
+    "cold turkey side effects",
     "cold turkey quitting smoking",
     "quitting cold turkey",
     "quitting nicotine cold turkey",
@@ -93,6 +95,16 @@ const compareRows = [
 
 const faqItems = [
   {
+    question: "How do you quit smoking cold turkey?",
+    answer:
+      "Pick a quit date, remove cigarettes and lighters, and stop all nicotine that day. Plan for days 2 and 3, when withdrawal tends to peak (MedlinePlus). Use one response for every craving, and add NRT or medication if it gets too hard.",
+  },
+  {
+    question: "What are the side effects of quitting smoking cold turkey?",
+    answer:
+      "The National Cancer Institute lists cravings, irritability, trouble concentrating, insomnia, restlessness, anxiety, low mood and increased appetite. Headaches, fatigue, dizziness, cough, mouth ulcers and constipation are less common. They usually peak in the first 3 days and ease over the first month.",
+  },
+  {
     question: "Is cold turkey the best way to quit smoking?",
     answer:
       "No single method is best for everyone. Cold turkey works for some people. The CDC says using counseling and medication together gives people the best chance of quitting for good, so adding support is worth considering, especially if you have tried before.",
@@ -129,11 +141,41 @@ const faqItems = [
   },
 ];
 
+const howToSteps = [
+  {
+    name: "The day before",
+    text: "Throw out cigarettes, lighters and ashtrays. Wash anything that smells like smoke. Write down your top three cues.",
+  },
+  {
+    name: "Day 1",
+    text: "Use one craving response every time: start a timer, change location, drink water, then do a 2-minute task. Eat regular meals.",
+  },
+  {
+    name: "Days 2 and 3",
+    text: "Expect the hardest stretch. Cut back on alcohol, protect sleep and keep your day light.",
+  },
+  {
+    name: "Days 4 to 7",
+    text: "Log each craving with the time and cue. Each night, pick one cue to change the next day.",
+  },
+  {
+    name: "Weeks 2 to 4",
+    text: "Test your old cues one at a time with your replacement ready. Keep tracking your smoke-free days.",
+  },
+];
+
 export default function QuitSmokingColdTurkeyPage() {
+  const howToJsonLd = buildHowToJsonLd({
+    name: "How to quit smoking cold turkey",
+    description: "A day-by-day plan for stopping all nicotine at once.",
+    path: "/quit-smoking-cold-turkey",
+    steps: howToSteps,
+  });
+
   const articleJsonLd = buildArticleJsonLd({
-    title: "Quit smoking cold turkey: when it works + safer plan",
+    title: "How to quit smoking cold turkey: plan and side effects",
     description:
-      "A practical plan for quitting cold turkey with predictable withdrawal and cue-based cravings.",
+      "How to quit smoking cold turkey: a day-by-day plan, the side effects to expect, and when to add support.",
     path: "/quit-smoking-cold-turkey",
     datePublished: PUBLISHED,
     dateModified: MODIFIED,
@@ -147,6 +189,7 @@ export default function QuitSmokingColdTurkeyPage() {
   return (
     <div className="flex flex-col gap-10">
       <JsonLd data={articleJsonLd} />
+      <JsonLd data={howToJsonLd} />
 
       <Breadcrumbs
         items={[{ name: "Quit smoking cold turkey", path: "/quit-smoking-cold-turkey" }]}
@@ -154,7 +197,7 @@ export default function QuitSmokingColdTurkeyPage() {
 
       <ArticleHeader
         kicker="Method guide"
-        title="Quit smoking cold turkey"
+        title="How to quit smoking cold turkey"
         datePublished={PUBLISHED}
         dateModified={MODIFIED}
         campaign={CAMPAIGN}
@@ -165,19 +208,20 @@ export default function QuitSmokingColdTurkeyPage() {
         }
       >
         <p>
-          To quit smoking cold turkey, pick a date, stop all nicotine at once, and
-          plan for the first three days. This guide shows how it compares with
-          other methods and gives you a day-by-day plan.
+          To quit smoking cold turkey, pick a date, remove cigarettes, stop all
+          nicotine at once, and plan for the first three days. This guide gives
+          you a day-by-day plan, the side effects to expect, and when to add
+          support.
         </p>
       </ArticleHeader>
 
       <TableOfContents
         items={[
           { id: "quick-answer", label: "Quick answer" },
+          { id: "plan", label: "A day-by-day plan" },
+          { id: "side-effects", label: "Side effects" },
           { id: "what-it-means", label: "What cold turkey means" },
           { id: "compare", label: "Cold turkey vs other methods" },
-          { id: "first-days", label: "The first days and weeks" },
-          { id: "plan", label: "A day-by-day plan" },
           { id: "add-support", label: "When to add NRT or medication" },
           { id: "vapes-pouches", label: "Vapes and nicotine pouches" },
           { id: "slip", label: "If you slip" },
@@ -189,7 +233,7 @@ export default function QuitSmokingColdTurkeyPage() {
 
       <section id="quick-answer" className="scroll-mt-24">
         <QuickAnswerBox
-          answer="Quitting cold turkey means stopping all nicotine at once, with no taper and no medication. It can work. A Cochrane review found quitting abruptly and cutting down first give similar long-term results. The CDC says counseling plus medication gives the best chance, so add support if you have tried before or withdrawal is hard."
+          answer="To quit cold turkey, pick a date, remove cigarettes and stop all nicotine at once, with no taper and no medication. Plan hard for days 2 and 3. It can work. A Cochrane review found quitting abruptly and cutting down first give similar long-term results. The CDC says counseling plus medication gives the best chance, so add support if you have tried before or withdrawal is hard."
           facts={[
             "Withdrawal starts within hours and tends to peak about 2 to 3 days in (MedlinePlus).",
             "Cravings come in short waves. A fast plan helps you outlast each one.",
@@ -198,8 +242,98 @@ export default function QuitSmokingColdTurkeyPage() {
         />
       </section>
 
+      <section id="plan" className={CARD}>
+        <h2 className={H2}>How to quit smoking cold turkey, day by day</h2>
+        <ol className="mt-4 space-y-3 text-sm leading-7 text-teal-900/90">
+          <li>
+            <strong>The day before.</strong> Throw out cigarettes, lighters and
+            ashtrays. Wash anything that smells like smoke. Write down your top
+            three cues.
+          </li>
+          <li>
+            <strong>Day 1.</strong> Use one craving response every time: start a
+            timer, change location, drink water, then do a 2-minute task. Eat
+            regular meals.
+          </li>
+          <li>
+            <strong>Days 2–3.</strong> Expect the hardest stretch. Cut back on
+            alcohol (see{" "}
+            <Link className={LINK} href="/alcohol-and-quitting-smoking">
+              alcohol and quitting smoking
+            </Link>
+            ), protect sleep (see{" "}
+            <Link className={LINK} href="/guides/insomnia">
+              insomnia
+            </Link>
+            ), and keep your day light.
+          </li>
+          <li>
+            <strong>Days 4–7.</strong> Cravings still hit, but they are usually
+            shorter. Log each craving with the time and cue. Each night, pick one
+            cue to change the next day.
+          </li>
+          <li>
+            <strong>Week 2.</strong> Test your old cues one at a time, like the
+            morning coffee, with your replacement ready.
+          </li>
+          <li>
+            <strong>Weeks 3–4.</strong> Keep tracking. The NHS says once you
+            reach 28 days smoke free, you are much more likely to quit for good.
+          </li>
+        </ol>
+        <p className={BODY}>
+          Need the bigger picture? Start with{" "}
+          <Link className={LINK} href="/how-to-quit-smoking">
+            how to quit smoking
+          </Link>
+          .
+        </p>
+      </section>
+
+      <InlineAppCta campaign={CAMPAIGN}>
+        Days 2–3 are usually the hardest. Blou&apos;s SOS button is there the
+        second a craving hits, and your timeline shows every smoke-free day
+        you&apos;ve already put behind you.
+      </InlineAppCta>
+
+      <section id="side-effects" className={CARD}>
+        <h2 className={H2}>Side effects of quitting cold turkey</h2>
+        <p className={BODY}>
+          MedlinePlus says withdrawal symptoms begin within 2 to 3 hours of your
+          last nicotine and peak about 2 to 3 days later. The National Cancer
+          Institute says they are usually worst in the first week, peak in the
+          first 3 days, and drop over the first month. Everyone is different,
+          and some people feel symptoms for months.
+        </p>
+        <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-7 text-teal-900/90">
+          <li><strong>Cravings.</strong> They come in short waves. Start a timer and wait it out.</li>
+          <li><strong>Irritability, restlessness and anxiety.</strong> Walk, stretch or take a few slow breaths.</li>
+          <li><strong>Trouble concentrating.</strong> Keep tasks small for the first week.</li>
+          <li><strong>Insomnia or bad dreams.</strong> Skip late caffeine and keep a steady bedtime.</li>
+          <li><strong>More hunger.</strong> Eat regular meals and keep easy snacks nearby.</li>
+          <li><strong>Low mood.</strong> Tell one person how you feel. If it is severe or you have thoughts of self-harm, call or text 988 in the US or contact a clinician.</li>
+        </ul>
+        <p className={BODY}>
+          The NCI also lists headaches, fatigue, dizziness, cough, mouth ulcers
+          and constipation as less common symptoms. For a full day-by-day view,
+          see the{" "}
+          <Link className={LINK} href="/nicotine-withdrawal-timeline">
+            nicotine withdrawal timeline
+          </Link>
+          , what happens{" "}
+          <Link className={LINK} href="/guides/what-happens-after-3-days">
+            after 3 days
+          </Link>
+          , and our{" "}
+          <Link className={LINK} href="/guides/cravings">
+            craving guide
+          </Link>
+          .
+        </p>
+      </section>
+
       <section id="what-it-means" className={CARD}>
-        <h2 className={H2}>What quitting cold turkey means</h2>
+        <h2 className={H2}>Is cold turkey right for you?</h2>
         <p className={BODY}>
           You choose a quit date. On that day you stop smoking completely. You do
           not cut down first, and you do not use nicotine patches, gum or
@@ -264,90 +398,6 @@ export default function QuitSmokingColdTurkeyPage() {
           . Want the medication side? See{" "}
           <Link className={LINK} href="/quit-smoking-medication">
             quit smoking medication
-          </Link>
-          .
-        </p>
-      </section>
-
-      <section id="first-days" className={CARD}>
-        <h2 className={H2}>What the first days and weeks feel like</h2>
-        <p className={BODY}>
-          MedlinePlus says withdrawal symptoms begin within 2 to 3 hours of your
-          last nicotine and peak about 2 to 3 days later. The National Cancer
-          Institute lists cravings, irritability, trouble concentrating and sleep
-          changes among the common symptoms. They are uncomfortable, and they do
-          ease over the following weeks.
-        </p>
-        <p className={BODY}>
-          Cravings come in short waves. Each one passes whether you smoke or not.
-          Your job is to get through the wave with a plan.
-        </p>
-        <p className={BODY}>
-          For a full day-by-day view, see the{" "}
-          <Link className={LINK} href="/nicotine-withdrawal-timeline">
-            nicotine withdrawal timeline
-          </Link>
-          , what happens{" "}
-          <Link className={LINK} href="/guides/what-happens-after-3-days">
-            after 3 days
-          </Link>
-          , and our{" "}
-          <Link className={LINK} href="/guides/cravings">
-            craving guide
-          </Link>
-          .
-        </p>
-      </section>
-
-      <InlineAppCta campaign={CAMPAIGN}>
-        Days 2–3 are usually the hardest. Blou&apos;s SOS button is there the
-        second a craving hits, and your timeline shows every smoke-free day
-        you&apos;ve already put behind you.
-      </InlineAppCta>
-
-      <section id="plan" className={CARD}>
-        <h2 className={H2}>A day-by-day cold turkey plan</h2>
-        <ol className="mt-4 space-y-3 text-sm leading-7 text-teal-900/90">
-          <li>
-            <strong>The day before.</strong> Throw out cigarettes, lighters and
-            ashtrays. Wash anything that smells like smoke. Write down your top
-            three cues.
-          </li>
-          <li>
-            <strong>Day 1.</strong> Use one craving response every time: start a
-            timer, change location, drink water, then do a 2-minute task. Eat
-            regular meals.
-          </li>
-          <li>
-            <strong>Days 2–3.</strong> Expect the hardest stretch. Cut back on
-            alcohol (see{" "}
-            <Link className={LINK} href="/alcohol-and-quitting-smoking">
-              alcohol and quitting smoking
-            </Link>
-            ), protect sleep (see{" "}
-            <Link className={LINK} href="/guides/insomnia">
-              insomnia
-            </Link>
-            ), and keep your day light.
-          </li>
-          <li>
-            <strong>Days 4–7.</strong> Cravings still hit, but they are usually
-            shorter. Log each craving with the time and cue. Each night, pick one
-            cue to change the next day.
-          </li>
-          <li>
-            <strong>Week 2.</strong> Test your old cues one at a time, like the
-            morning coffee, with your replacement ready.
-          </li>
-          <li>
-            <strong>Weeks 3–4.</strong> Keep tracking. The NHS says once you
-            reach 28 days smoke free, you are much more likely to quit for good.
-          </li>
-        </ol>
-        <p className={BODY}>
-          Need the bigger picture? Start with{" "}
-          <Link className={LINK} href="/how-to-quit-smoking">
-            how to quit smoking
           </Link>
           .
         </p>

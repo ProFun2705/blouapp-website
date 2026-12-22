@@ -233,7 +233,15 @@ export default function HowToQuitSmokingPage() {
           >
             alcohol and quitting smoking
           </Link>{" "}
-          before your next high-risk night.
+          before your next high-risk night. If you plan to stop all nicotine at
+          once, see{" "}
+          <Link
+            className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2 hover:text-teal-950"
+            href="/quit-smoking-cold-turkey"
+          >
+            how to quit smoking cold turkey
+          </Link>
+          .
         </p>
       </section>
 
