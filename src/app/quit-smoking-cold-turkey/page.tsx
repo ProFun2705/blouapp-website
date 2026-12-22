@@ -23,7 +23,7 @@ const H2 = "text-xl font-semibold text-teal-950";
 const BODY = "mt-3 text-sm leading-7 text-teal-900/90";
 
 export const metadata: Metadata = buildMetadata({
-  title: "How to quit smoking cold turkey: plan and side effects",
+  title: "How to quit smoking cold turkey: plan + side effects",
   description:
     "How to quit smoking cold turkey: a day-by-day plan, the side effects to expect, and when to add NRT or medication if withdrawal is too hard.",
   path: "/quit-smoking-cold-turkey",
@@ -173,7 +173,7 @@ export default function QuitSmokingColdTurkeyPage() {
   });
 
   const articleJsonLd = buildArticleJsonLd({
-    title: "How to quit smoking cold turkey: plan and side effects",
+    title: "How to quit smoking cold turkey: plan + side effects",
     description:
       "How to quit smoking cold turkey: a day-by-day plan, the side effects to expect, and when to add support.",
     path: "/quit-smoking-cold-turkey",
