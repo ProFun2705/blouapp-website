@@ -1,6 +1,34 @@
 {
-  "fetchedAt": "2026-12-17T09:44:07.123Z",
+  "fetchedAt": "2026-12-22T10:09:50.721Z",
   "issues": [
+    {
+      "id": "BLO-85",
+      "title": "Page-2 push for /guides/what-happens-after-1-month (position 30.3, 218 impressions, new)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-85/page-2-push-for-guideswhat-happens-after-1-month-position-303-218",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "page-2-push",
+        "source:audit"
+      ],
+      "pageUrl": "/guides/what-happens-after-1-month",
+      "cluster": "1 month without smoking",
+      "updatedAt": "2026-12-17T09:44:56.556Z"
+    },
+    {
+      "id": "BLO-84",
+      "title": "CTR snippet for /guides/diarrhea (position 8.2, 417 impressions, 0.96% CTR)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-84/ctr-snippet-for-guidesdiarrhea-position-82-417-impressions-096percent",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "ctr-snippet",
+        "source:audit"
+      ],
+      "pageUrl": "/guides/diarrhea",
+      "cluster": "diarrhea after quitting smoking",
+      "updatedAt": "2026-12-17T09:44:52.060Z"
+    },
     {
       "id": "BLO-83",
       "title": "Page-2 push for /guides hub (1,009 impressions, position 27.8, up from 59)",
@@ -13,7 +41,7 @@
       ],
       "pageUrl": "/guides",
       "cluster": "how long does it take to quit smoking",
-      "updatedAt": "2026-12-14T10:04:25.018Z"
+      "updatedAt": "2026-12-17T09:45:23.286Z"
     },
     {
       "id": "BLO-82",
@@ -27,7 +55,7 @@
       ],
       "pageUrl": "/zyn-withdrawal",
       "cluster": "zyn withdrawal symptoms",
-      "updatedAt": "2026-12-14T10:04:22.900Z"
+      "updatedAt": "2026-12-17T09:45:28.041Z"
     },
     {
       "id": "BLO-81",
@@ -83,7 +111,7 @@
       ],
       "pageUrl": "/zyn-vs-cigarettes",
       "cluster": "zyn vs cigarettes",
-      "updatedAt": "2026-12-10T09:44:35.081Z"
+      "updatedAt": "2026-12-17T09:45:33.507Z"
     },
     {
       "id": "BLO-76",
@@ -97,7 +125,7 @@
       ],
       "pageUrl": "/prepare-to-quit-smoking",
       "cluster": "prepare to quit smoking",
-      "updatedAt": "2026-12-10T09:45:27.258Z"
+      "updatedAt": "2026-12-17T09:45:38.152Z"
     },
     {
       "id": "BLO-75",
@@ -112,34 +140,6 @@
       "pageUrl": "/quit-smoking-cold-turkey",
       "cluster": "how to quit smoking cold turkey",
       "updatedAt": "2026-12-07T10:05:01.009Z"
-    },
-    {
-      "id": "BLO-74",
-      "title": "New page: /vape-addiction for \"vape addiction\" (1,000 a month, LOW competition)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-74/new-page-vape-addiction-for-vape-addiction-1000-a-month-low",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "new-content",
-        "source:research"
-      ],
-      "pageUrl": "/vape-addiction",
-      "cluster": "vape addiction",
-      "updatedAt": "2026-12-07T10:04:58.999Z"
-    },
-    {
-      "id": "BLO-73",
-      "title": "New page: /nicotine-lozenge-side-effects for \"nicotine lozenge side effects\" (1,000 a month, LOW competition)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-73/new-page-nicotine-lozenge-side-effects-for-nicotine-lozenge-side",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "new-content",
-        "source:research"
-      ],
-      "pageUrl": "/nicotine-lozenge-side-effects",
-      "cluster": "nicotine lozenge side effects",
-      "updatedAt": "2026-12-07T10:04:56.836Z"
     },
     {
       "id": "BLO-69",
@@ -167,7 +167,7 @@
       ],
       "pageUrl": "/tools/pack-year-calculator",
       "cluster": "pack year calculator",
-      "updatedAt": "2026-12-10T09:45:09.850Z"
+      "updatedAt": "2026-12-17T09:45:58.129Z"
     },
     {
       "id": "BLO-66",
@@ -181,7 +181,7 @@
       ],
       "pageUrl": "/guides/what-happens-after-2-months",
       "cluster": "2 months without smoking",
-      "updatedAt": "2026-12-10T09:44:59.677Z"
+      "updatedAt": "2026-12-17T09:45:17.706Z"
     },
     {
       "id": "BLO-64",
@@ -279,7 +279,7 @@
       ],
       "pageUrl": "/quit-smoking-medication",
       "cluster": "quit smoking medication options",
-      "updatedAt": "2026-12-10T09:45:14.317Z"
+      "updatedAt": "2026-12-17T09:46:10.448Z"
     },
     {
       "id": "BLO-52",
@@ -293,7 +293,7 @@
       ],
       "pageUrl": "/best-quit-smoking-app-for-heavy-smokers",
       "cluster": "best quit smoking app",
-      "updatedAt": "2026-12-10T09:44:39.260Z"
+      "updatedAt": "2026-12-17T09:45:12.207Z"
     },
     {
       "id": "BLO-51",
@@ -378,7 +378,7 @@
       ],
       "pageUrl": "/guides/what-happens-after-2-days",
       "cluster": "2 days without smoking",
-      "updatedAt": "2026-12-10T09:45:04.328Z"
+      "updatedAt": "2026-12-17T09:45:42.929Z"
     },
     {
       "id": "BLO-39",
@@ -535,7 +535,7 @@
       ],
       "pageUrl": "/quit-smoking-timeline",
       "cluster": "quit smoking timeline",
-      "updatedAt": "2026-12-03T13:18:52.639Z"
+      "updatedAt": "2026-12-17T09:46:05.288Z"
     },
     {
       "id": "BLO-17",
@@ -550,7 +550,7 @@
       ],
       "pageUrl": "/vape-withdrawal-symptoms",
       "cluster": "vaping withdrawal timeline",
-      "updatedAt": "2026-12-10T09:45:18.299Z"
+      "updatedAt": "2026-12-17T09:46:15.939Z"
     },
     {
       "id": "BLO-14",
@@ -564,7 +564,7 @@
       ],
       "pageUrl": "/guides/nausea",
       "cluster": "symptom-guides-snippets",
-      "updatedAt": "2026-12-10T09:44:51.601Z"
+      "updatedAt": "2026-12-17T09:45:53.272Z"
     },
     {
       "id": "BLO-13",
@@ -578,7 +578,7 @@
       ],
       "pageUrl": "/guides/joint-pain",
       "cluster": "joint pain after quitting smoking",
-      "updatedAt": "2026-12-10T09:44:47.331Z"
+      "updatedAt": "2026-12-17T09:45:48.814Z"
     },
     {
       "id": "BLO-10",

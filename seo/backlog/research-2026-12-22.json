@@ -1,0 +1,22 @@
+[
+  {
+    "title": "New page /how-long-do-nicotine-cravings-last (about 4,500 a month combined)",
+    "labels": [
+      "new-content",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /how-long-do-nicotine-cravings-last\nCluster: how long do nicotine cravings last\nType: new-content\nSource: Keyword Planner US 2026-12-22, GSC 2026-11-22..2026-12-19, inventory 2026-12-22\n\n## Evidence\n- Keyword Planner US (monthly, LOW competition): \"how long do nicotine cravings last\" 1,300, \"how long does the nicotine craving last\" 1,300, \"how long does it take nicotine cravings to go away\" 1,000, \"how long until nicotine cravings go away\" 480, \"how long do cigarette cravings last\" 210, \"...after quitting\" 170 and 140, \"how long do vaping cravings last\" 90.\n- Inventory: no page targets craving duration. /nicotine-withdrawal-timeline covers the whole timeline and /guides hub ranks pos 24 for \"how long does nicotine withdrawal last\" (30 impr). A craving-specific page (minutes per craving, weeks to fade) is a distinct intent.\n- Conversion fit is strong: SOS craving help is a core Blou feature.\n\n## Recommended action\nCreate one page. Answer first: a single craving usually peaks and passes in a few minutes (source NHS or Smokefree.gov), and frequency drops over the first weeks. Cover cigarettes, vaping and pouches in one table, triggers, and what to do during one (4 Ds, walk, water), with InlineAppCta pointing at SOS craving help. Link to /nicotine-withdrawal-timeline and /how-to-stop-a-relapse. Do not claim Blou stops cravings. Only cite NHS, CDC, NCI or Smokefree.gov for numbers.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage is live, in staticRoutes, linked from 2+ pages, and appears in GSC for the craving cluster."
+  },
+  {
+    "title": "New page /nicotine-detox (about 3,000 a month combined)",
+    "labels": [
+      "new-content",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /nicotine-detox\nCluster: nicotine detox\nType: new-content\nSource: Keyword Planner US 2026-12-22, GSC 2026-11-22..2026-12-19, inventory 2026-12-22\n\n## Evidence\n- Keyword Planner US (monthly): \"nicotine detox\" 1,600 (HIGH competition), \"smoking detox\" 880, \"nicotine cleanse\" 320, \"detoxing from cigarettes\" 140, \"nicotine flush\" 110, \"quick nicotine detox\" 90.\n- Inventory: no page uses \"detox\" intent. /how-long-does-nicotine-stay-in-your-system (BLO-78 refresh) is about test windows, a different intent; /nicotine-withdrawal-symptoms is symptoms.\n- Risk: HIGH competition and SERP likely polluted by detox-drink and supplement products. Check the SERP first and downgrade if it is mostly commerce.\n\n## Recommended action\nIf the SERP allows, create one honest page: what a nicotine detox really is (stopping nicotine, the body clears it by itself), a realistic day-by-day plan, what helps (sleep, water, movement, NRT as an option per NHS) and what does not (detox drinks, cleanses, supplements). No detox product claims and no medical claims beyond NHS, CDC or NCI. Link to /how-long-does-nicotine-stay-in-your-system and /nicotine-withdrawal-timeline, and to the app CTA.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage is live with sources, linked from 2+ pages, and GSC shows impressions for the detox cluster."
+  }
+]

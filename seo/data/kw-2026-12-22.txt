@@ -1,0 +1,46 @@
+
+> site@0.1.0 seo:keywords
+> node scripts/seo/keyword-ideas.mjs quit snus nicotine pouch addiction how long do cravings last smoking after meals nicotine detox how much does a pack a day cost per year nicotine pouches vs cigarettes how many cigarettes a day is bad quit smoking at night ex smoker lung capacity
+
+Seeds: quit snus, nicotine pouch addiction, how long do cravings last, smoking after meals, nicotine detox, how much does a pack a day cost per year, nicotine pouches vs cigarettes, how many cigarettes a day is bad, quit smoking at night, ex smoker lung capacity · 219 ideas
+
+  14800  LOW       $0.09-4.06    how long do nicotine withdrawals last
+   1600  HIGH      $0.61-9.61    nicotine detox
+   1600  HIGH      $0.61-9.61    detoxification of nicotine
+   1300  LOW       $0.20-4.48    how long do nicotine cravings last
+   1300  LOW       $0.20-4.48    how long does the nicotine craving last
+   1000  LOW       $0.19-4.33    how long does it take nicotine cravings to go away
+    880  HIGH      $0.29-3.18    smoking detox
+    720  LOW       n/a           how long do nicotine buzzes last
+    480  LOW       $0.14-3.59    how long until nicotine cravings go away
+    480  LOW       $0.17-4.05    how long does it take to get over nicotine withdrawals
+    480  LOW       $0.11-4.47    zyn vs cigarettes
+    480  LOW       $0.16-3.09    nicotine pouch vs vaping
+    390  LOW       $1.77-6.76    how long do cravings last
+    390  LOW       $0.16-7.46    zyn addiction
+    320  HIGH      $0.41-4.23    nicotine cleanse
+    320  LOW       n/a           how long do nicotine high last
+    260  LOW       $0.63-4.26    nicotine pouches vs cigarettes
+    260  LOW       $0.63-4.26    nicotine pouch vs cigarettes
+    210  HIGH      n/a           nicotine detox drink
+    210  LOW       $0.21-2.36    how long do cigarette cravings last
+    210  HIGH      n/a           detox nicotine drink
+    210  LOW       $0.76-7.08    how much nicotine is in a cigarette vs zyn
+    170  LOW       $0.06-3.40    how long do nicotine cravings last after quitting
+    170  LOW       $0.07-4.70    how long do physical nicotine withdrawals last
+    140  LOW       $0.19-2.36    how long do cravings last after quitting smoking
+    140  HIGH      $0.65-6.66    detoxing from cigarettes
+    110  HIGH      n/a           cotinine detox
+    110  HIGH      $0.42-2.98    nicotine flush
+    110  LOW       $0.23-7.58    how long does nicotine withdrawal last from vaping
+    110  LOW       $0.52-3.01    are nicotine pouches better than cigarettes
+    110  LOW       $0.62-3.60    is nicotine pouches better than smoking
+     90  LOW       $0.51-3.34    nicotine pouch addiction
+     90  HIGH      n/a           detox nicotine fast
+     90  LOW       $0.10-2.36    how long after quitting smoking do cravings stop
+     90  HIGH      n/a           detox from nicotine fast
+     90  LOW       n/a           how long do vaping cravings last
+     90  LOW       $0.51-3.34    nicotine pouches addiction
+     90  HIGH      n/a           quick nicotine detox
+     90  LOW       $0.08-4.45    zyn vs smoking
+     70  LOW       n/a           how many cigarettes a day is bad
