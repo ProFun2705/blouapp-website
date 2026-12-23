@@ -308,6 +308,10 @@ export default function NicotinePouchSideEffectsPage() {
           <Link className={LINK} href="/are-zyns-bad-for-you">
             are Zyns bad for you
           </Link>
+          . If you are comparing pouches with vaping, see{" "}
+          <Link className={LINK} href="/zyn-vs-vaping">
+            Zyn vs vaping
+          </Link>
           .
         </P>
       </Section>

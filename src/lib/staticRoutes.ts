@@ -41,6 +41,7 @@ const DEC_1_2026 = "2026-12-01";
 const DEC_4_2026 = "2026-12-04";
 const DEC_7_2026 = "2026-12-07";
 const DEC_22_2026 = "2026-12-22";
+const DEC_23_2026 = "2026-12-23";
 const DEC_8_2026 = "2026-12-08";
 const DEC_10_2026 = "2026-12-10";
 const DEC_17_2026 = "2026-12-17";
@@ -139,7 +140,8 @@ export const staticRoutes: StaticRoute[] = [
   { path: "/nicotine-pouch-side-effects", lastModified: DEC_7_2026, label: "Nicotine pouch side effects", group: "Nicotine pouches" },
   { path: "/zyn-withdrawal", lastModified: OCT_15_2026, label: "Zyn withdrawal: symptoms and timeline", group: "Nicotine pouches" },
   { path: "/are-zyns-bad-for-you", lastModified: OCT_15_2026, label: "Are Zyns bad for you?", group: "Nicotine pouches" },
-  { path: "/zyn-vs-cigarettes", lastModified: NOV_16_2026, label: "Zyn vs cigarettes", group: "Nicotine pouches" },
+  { path: "/zyn-vs-cigarettes", lastModified: DEC_23_2026, label: "Zyn vs cigarettes", group: "Nicotine pouches" },
+  { path: "/zyn-vs-vaping", lastModified: DEC_23_2026, label: "Zyn vs vaping", group: "Nicotine pouches" },
 
   { path: "/tools/pack-year-calculator", lastModified: OCT_28_2026, label: "Pack-year calculator", group: "Free tools" },
   { path: "/tools/nicotine-patch-plan", lastModified: OCT_15_2026, label: "Nicotine patch strength and step-down plan", group: "Free tools" },

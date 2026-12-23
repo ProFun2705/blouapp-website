@@ -13,7 +13,7 @@ import { buildArticleJsonLd, buildMetadata } from "@/lib/seo";
 import { AUTHOR, MEDICAL_REVIEWER } from "@/lib/site";
 
 const PUBLISHED = "2026-10-15";
-const MODIFIED = "2026-11-16";
+const MODIFIED = "2026-12-23";
 const CAMPAIGN = "article_zyn-vs-cigarettes";
 const PATH = "/zyn-vs-cigarettes";
 
@@ -457,6 +457,10 @@ export default function ZynVsCigarettesPage() {
           The details on gums, heart rate and youth use are in{" "}
           <Link className={LINK} href="/are-zyns-bad-for-you">
             are Zyns bad for you?
+          </Link>
+          . Weighing Zyn against a vape instead? See{" "}
+          <Link className={LINK} href="/zyn-vs-vaping">
+            Zyn vs vaping
           </Link>
           .
         </P>

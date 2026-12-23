@@ -352,7 +352,12 @@ export default function QuitVapingPage() {
           <Link className={LINK} href="/vaping-and-smoking-together">
             vaping and smoking together
           </Link>{" "}
-          and pick one clear quit plan, ideally with a clinician.
+          and pick one clear quit plan, ideally with a clinician. Thinking of swapping to
+          nicotine pouches? Read{" "}
+          <Link className={LINK} href="/zyn-vs-vaping">
+            Zyn vs vaping
+          </Link>{" "}
+          first.
         </p>
       </section>
 
