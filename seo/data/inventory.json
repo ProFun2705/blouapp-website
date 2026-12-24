@@ -1874,9 +1874,9 @@
       "intent": null,
       "funnelStage": null,
       "priority": null,
-      "linearIssue": "BLO-55",
+      "linearIssue": "BLO-88",
       "notes": null,
-      "suppressUntil": "2026-12-24",
+      "suppressUntil": "2027-01-14",
       "gsc": {
         "window": {
           "start": "2026-11-24",
