@@ -17,7 +17,7 @@ const LINK =
   "font-medium text-teal-800 underline decoration-teal-300 underline-offset-2 hover:text-teal-950";
 
 const PUBLISHED = "2026-03-10";
-const MODIFIED = "2026-12-03";
+const MODIFIED = "2026-12-24";
 const CAMPAIGN = "article_best-quit-smoking-apps";
 
 export const metadata: Metadata = buildMetadata({
@@ -176,6 +176,11 @@ const SOURCES = [
 
 const faqItems = [
   {
+    question: "What are the best smoking cessation apps?",
+    answer:
+      "It depends on how you want to quit. This page compares Blou, Smoke Free, QuitNow, Quit Genius and Flamy by platform, price model and method. Blou fits iPhone users who want to see their recovery, Flamy fits tapering, QuitNow fits community, and Quit Genius fits clinician support.",
+  },
+  {
     question: "Can I quit smoking without paying for an app?",
     answer:
       "Yes. Smoke Free, QuitNow, Quit Genius and Flamy cost nothing to download, and each sells upgrades through in-app purchases. Blou has a free trial, then a subscription, and you can cancel anytime in the App Store. You do not need a paid app to quit.",
@@ -283,7 +288,10 @@ export default function BestQuitSmokingAppsPage() {
         items={[
           { id: "quick-answer", label: "Quick answer" },
           { id: "at-a-glance", label: "Compare at a glance" },
+          { id: "best-quit-smoking-app", label: "What is the best quit smoking app?" },
           { id: "best-by-situation", label: "Best app by situation" },
+          { id: "heavy-smokers", label: "Best app for heavy smokers" },
+          { id: "beginners", label: "Best app for beginners" },
           ...appReviewToc,
           { id: "how-we-compared", label: "How we compared them" },
           { id: "do-apps-work", label: "Do quit smoking apps work?" },
@@ -346,6 +354,26 @@ export default function BestQuitSmokingAppsPage() {
       </section>
 
       <section
+        id="best-quit-smoking-app"
+        className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
+      >
+        <h2 className="text-xl font-semibold text-teal-950">
+          What is the best quit smoking app?
+        </h2>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          There is no single best quit smoking app. The best one is the app
+          that fits how you want to quit. If you have an iPhone and want to see
+          your own recovery, try Blou. If you want to taper, try Flamy. If you
+          want people to talk to, try QuitNow. If you want a care team, try
+          Quit Genius.
+        </p>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          The same answer covers the best smoking cessation apps. Pick one,
+          give it a week, and switch if it does not help.
+        </p>
+      </section>
+
+      <section
         id="best-by-situation"
         className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
       >
@@ -366,6 +394,52 @@ export default function BestQuitSmokingAppsPage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section
+        id="heavy-smokers"
+        className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
+      >
+        <h2 className="text-xl font-semibold text-teal-950">
+          Best quit smoking app for heavy smokers
+        </h2>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          If you smoke a lot, look for an app with more support than a day
+          counter. Quit Genius offers a care specialist and a prescriber when
+          medication is part of your plan. Flamy lets you cut down on a taper
+          plan and track patches or gum. Blou gives you SOS craving help and a
+          visual timeline on iPhone, but it has no coach and no taper plan.
+        </p>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          Whatever you pick, talk to a doctor or pharmacist about medication.
+          Our{" "}
+          <Link href="/quit-smoking-medication" className={LINK}>
+            quit smoking medication guide
+          </Link>{" "}
+          explains the options.
+        </p>
+      </section>
+
+      <section
+        id="beginners"
+        className="scroll-mt-24 rounded-2xl border border-teal-200 bg-white p-6 shadow-sm"
+      >
+        <h2 className="text-xl font-semibold text-teal-950">
+          Best quit smoking app for beginners
+        </h2>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          If this is your first try, pick something simple. QuitNow has a
+          step-by-step quit course. Smoke Free gives you short daily missions
+          and many techniques to try. Blou keeps it to a photo timeline, lung
+          checks and SOS craving help on iPhone.
+        </p>
+        <p className="mt-3 text-sm leading-7 text-teal-900/90">
+          Start with our{" "}
+          <Link href="/first-week-quit-smoking" className={LINK}>
+            first week playbook
+          </Link>{" "}
+          so you know what to expect.
+        </p>
       </section>
 
       <section className="space-y-6">
