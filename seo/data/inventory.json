@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:02:07.985Z",
+  "generatedAt": "2026-12-25T10:13:35.145Z",
   "gscWindow": {
     "start": "2026-11-24",
     "end": "2026-12-21"
@@ -11,7 +11,7 @@
   "counts": {
     "tool": 12,
     "hub": 2,
-    "article": 62,
+    "article": 63,
     "guide": 56,
     "comparison": 7,
     "state": 52,
@@ -153,7 +153,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -179,7 +179,7 @@
         "BreadcrumbList",
         "FAQPage"
       ],
-      "words": 1328,
+      "words": 1336,
       "faqCount": 4,
       "appStoreCtas": 1,
       "internalLinksOut": [
@@ -308,6 +308,7 @@
         "/quit-zyn",
         "/swallowed-a-zyn",
         "/nicotine-pouch-side-effects",
+        "/zyn-strengths",
         "/zyn-withdrawal",
         "/are-zyns-bad-for-you",
         "/zyn-vs-cigarettes",
@@ -406,7 +407,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -533,7 +534,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -669,7 +670,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -816,7 +817,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -947,7 +948,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -1027,7 +1028,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -1152,7 +1153,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -1288,7 +1289,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "low-ctr"
       ]
@@ -1421,7 +1422,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -1553,7 +1554,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -1582,7 +1583,7 @@
         "BreadcrumbList",
         "FAQPage"
       ],
-      "words": 2840,
+      "words": 2843,
       "faqCount": 7,
       "appStoreCtas": 3,
       "internalLinksOut": [
@@ -1599,9 +1600,10 @@
         "/guides/cravings",
         "/are-zyns-bad-for-you",
         "/nicotine-pouch-side-effects",
-        "/zyn-vs-cigarettes"
+        "/zyn-vs-cigarettes",
+        "/zyn-strengths"
       ],
-      "linkedFrom": 10,
+      "linkedFrom": 11,
       "primaryKeyword": "quit zyn",
       "secondaryKeywords": null,
       "intent": null,
@@ -1689,7 +1691,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -1718,7 +1720,7 @@
         "BreadcrumbList",
         "FAQPage"
       ],
-      "words": 2284,
+      "words": 2287,
       "faqCount": 6,
       "appStoreCtas": 3,
       "internalLinksOut": [
@@ -1730,9 +1732,10 @@
         "/zyn-vs-vaping",
         "/how-to-quit-smoking",
         "/zyn-withdrawal",
-        "/quit-smoking-timeline"
+        "/quit-smoking-timeline",
+        "/zyn-strengths"
       ],
-      "linkedFrom": 9,
+      "linkedFrom": 10,
       "primaryKeyword": "zyn vs cigarettes",
       "secondaryKeywords": null,
       "intent": null,
@@ -1820,7 +1823,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "page-2"
       ]
@@ -1840,7 +1843,7 @@
         "quit tracker app"
       ],
       "published": "2026-03-10",
-      "modified": "2026-12-03",
+      "modified": "2026-12-24",
       "schemaTypes": [
         "Organization",
         "WebSite",
@@ -1849,8 +1852,8 @@
         "BreadcrumbList",
         "FAQPage"
       ],
-      "words": 1955,
-      "faqCount": 6,
+      "words": 2284,
+      "faqCount": 7,
       "appStoreCtas": 3,
       "internalLinksOut": [
         "/",
@@ -1956,7 +1959,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -2087,7 +2090,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -2278,7 +2281,7 @@
         "toolInputs": 0,
         "clickRate": 0.6667
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -2410,7 +2413,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -2482,7 +2485,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "low-ctr"
       ]
@@ -2609,7 +2612,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -2740,7 +2743,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -2869,7 +2872,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -3007,7 +3010,7 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -3056,7 +3059,7 @@
         "/swallowed-a-zyn",
         "/nicotine-pouch-side-effects"
       ],
-      "linkedFrom": 9,
+      "linkedFrom": 10,
       "primaryKeyword": "zyn withdrawal symptoms",
       "secondaryKeywords": null,
       "intent": null,
@@ -3089,7 +3092,7 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "page-2"
       ]
@@ -3224,7 +3227,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -3348,7 +3351,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -3427,7 +3430,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -3563,7 +3566,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -3698,7 +3701,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -3786,7 +3789,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -3910,7 +3913,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -4035,7 +4038,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -4100,7 +4103,7 @@
         "/tools/lung-recovery",
         "/quit-smoking-help"
       ],
-      "linkedFrom": 196,
+      "linkedFrom": 197,
       "primaryKeyword": "Blou quit smoking app",
       "secondaryKeywords": null,
       "intent": null,
@@ -4134,7 +4137,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "page-2"
       ]
@@ -4265,7 +4268,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -4339,7 +4342,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "page-2"
       ]
@@ -4468,7 +4471,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -4549,7 +4552,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -4628,7 +4631,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -4701,7 +4704,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -4785,7 +4788,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -4871,7 +4874,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -4954,7 +4957,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -5027,7 +5030,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin",
         "page-2"
@@ -5123,7 +5126,7 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "page-2"
       ]
@@ -5190,7 +5193,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -5258,7 +5261,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -5331,7 +5334,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -5397,7 +5400,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "page-2"
       ]
@@ -5466,7 +5469,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "page-2"
       ]
@@ -5537,7 +5540,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "page-2"
       ]
@@ -5605,7 +5608,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -5668,7 +5671,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -5734,7 +5737,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -5793,7 +5796,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -5867,7 +5870,7 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -5933,7 +5936,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6001,7 +6004,7 @@
         "topQueries": []
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6085,7 +6088,7 @@
         ]
       },
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6125,7 +6128,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "orphan"
       ]
@@ -6180,7 +6183,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6209,7 +6212,7 @@
         "BreadcrumbList",
         "FAQPage"
       ],
-      "words": 2599,
+      "words": 2602,
       "faqCount": 7,
       "appStoreCtas": 3,
       "internalLinksOut": [
@@ -6222,10 +6225,11 @@
         "/quit-smoking-with-nicotine-gum",
         "/quit-smoking-with-nicotine-lozenge",
         "/zyn-withdrawal",
+        "/zyn-strengths",
         "/swallowed-a-zyn",
         "/nicotine-pouch-side-effects"
       ],
-      "linkedFrom": 8,
+      "linkedFrom": 9,
       "primaryKeyword": "are zyns bad for you",
       "secondaryKeywords": null,
       "intent": null,
@@ -6236,7 +6240,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6282,7 +6286,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6333,7 +6337,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6380,7 +6384,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6428,7 +6432,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -6483,7 +6487,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -6539,7 +6543,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -6596,7 +6600,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6650,7 +6654,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6705,7 +6709,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6758,7 +6762,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6814,7 +6818,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6869,7 +6873,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6924,7 +6928,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -6981,7 +6985,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7034,7 +7038,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7089,7 +7093,7 @@
       "suppressUntil": "2027-01-06",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7144,7 +7148,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7201,7 +7205,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7258,7 +7262,7 @@
       "suppressUntil": "2026-11-20",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7312,7 +7316,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7372,7 +7376,7 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7427,7 +7431,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7480,7 +7484,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7533,7 +7537,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7588,7 +7592,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7642,7 +7646,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7698,7 +7702,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7752,7 +7756,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7807,7 +7811,7 @@
       "suppressUntil": "2026-11-30",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7861,7 +7865,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7915,7 +7919,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -7975,7 +7979,7 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8032,7 +8036,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8087,7 +8091,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8140,7 +8144,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8194,7 +8198,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8247,7 +8251,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8301,7 +8305,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8355,7 +8359,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8409,7 +8413,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8464,7 +8468,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8518,7 +8522,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8573,7 +8577,7 @@
       "suppressUntil": "2026-11-27",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8628,7 +8632,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8682,7 +8686,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8735,7 +8739,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8788,7 +8792,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8842,7 +8846,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8896,7 +8900,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -8949,7 +8953,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9003,7 +9007,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9065,7 +9069,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9120,7 +9124,7 @@
       "suppressUntil": "2026-12-22",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9172,7 +9176,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9224,7 +9228,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -9276,7 +9280,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -9331,7 +9335,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -9389,7 +9393,7 @@
       "suppressUntil": "2027-01-07",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9490,7 +9494,7 @@
       "suppressUntil": "2026-12-18",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9550,7 +9554,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9601,7 +9605,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9657,7 +9661,7 @@
       "suppressUntil": "2026-12-17",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9695,7 +9699,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9745,7 +9749,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9812,7 +9816,7 @@
         "toolInputs": 0,
         "clickRate": 0.4
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9862,7 +9866,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -9929,7 +9933,7 @@
       "suppressUntil": "2027-01-12",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -9984,7 +9988,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10039,7 +10043,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10094,7 +10098,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10149,7 +10153,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10204,7 +10208,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10259,7 +10263,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10314,7 +10318,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10369,7 +10373,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10424,7 +10428,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10479,7 +10483,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10534,7 +10538,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10589,7 +10593,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10644,7 +10648,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10699,7 +10703,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10754,7 +10758,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10809,7 +10813,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10864,7 +10868,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10919,7 +10923,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -10974,7 +10978,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11029,7 +11033,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11084,7 +11088,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11139,7 +11143,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11194,7 +11198,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11249,7 +11253,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11304,7 +11308,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11359,7 +11363,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11414,7 +11418,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11469,7 +11473,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11524,7 +11528,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11585,7 +11589,7 @@
         "toolInputs": 0,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11640,7 +11644,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11695,7 +11699,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11750,7 +11754,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11805,7 +11809,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11860,7 +11864,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11915,7 +11919,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -11970,7 +11974,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12025,7 +12029,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12080,7 +12084,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12135,7 +12139,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12190,7 +12194,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12245,7 +12249,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12300,7 +12304,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12355,7 +12359,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12406,7 +12410,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -12458,7 +12462,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -12516,7 +12520,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12571,7 +12575,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12632,7 +12636,7 @@
       "suppressUntil": "2026-12-02",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12694,7 +12698,7 @@
       "suppressUntil": "2026-11-24",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12746,7 +12750,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -12801,7 +12805,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -12855,7 +12859,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -12921,7 +12925,7 @@
       "suppressUntil": "2026-12-01",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -12973,7 +12977,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13028,7 +13032,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13082,7 +13086,7 @@
       "suppressUntil": "2026-12-31",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13139,7 +13143,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13191,7 +13195,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13241,7 +13245,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -13294,7 +13298,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -13334,7 +13338,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13388,7 +13392,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13441,7 +13445,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13469,7 +13473,7 @@
         "BreadcrumbList",
         "FAQPage"
       ],
-      "words": 695,
+      "words": 698,
       "faqCount": 4,
       "appStoreCtas": 2,
       "internalLinksOut": [
@@ -13479,9 +13483,10 @@
         "/zyn-vs-cigarettes",
         "/quit-zyn",
         "/are-zyns-bad-for-you",
-        "/zyn-withdrawal"
+        "/zyn-withdrawal",
+        "/zyn-strengths"
       ],
-      "linkedFrom": 8,
+      "linkedFrom": 9,
       "primaryKeyword": "zyn nicotine calculator",
       "secondaryKeywords": null,
       "intent": null,
@@ -13498,7 +13503,7 @@
         "toolInputs": 1,
         "clickRate": 0
       },
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13551,7 +13556,7 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
@@ -13608,7 +13613,7 @@
       "suppressUntil": "2027-01-08",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13663,7 +13668,7 @@
       "suppressUntil": "2027-01-01",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     },
     {
@@ -13715,10 +13720,63 @@
       "suppressUntil": null,
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": [
         "thin"
       ]
+    },
+    {
+      "url": "/zyn-strengths",
+      "section": "article",
+      "source": "src/app/zyn-strengths/page.tsx",
+      "status": "live",
+      "title": "Zyn Strengths: 3 mg vs 6 mg and What They Mean | Blou",
+      "description": "Zyn comes in 3 mg and 6 mg in the US. See what the numbers mean, how other brands compare, and what to know before you pick a strength or cut down.",
+      "h1": "Zyn strengths: 3 mg vs 6 mg and what they mean",
+      "keywordsMeta": [
+        "zyn strengths",
+        "zyn mg",
+        "zyn 3mg vs 6mg",
+        "zyn strength levels",
+        "how strong is zyn",
+        "what strength does zyn come in"
+      ],
+      "published": "2026-12-25",
+      "modified": "2026-12-25",
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "MobileApplication",
+        "MedicalWebPage",
+        "Article",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "words": 1490,
+      "faqCount": 6,
+      "appStoreCtas": 3,
+      "internalLinksOut": [
+        "/",
+        "/quit-zyn",
+        "/tools/nicotine-pouch-calculator",
+        "/go/app",
+        "/zyn-vs-cigarettes",
+        "/zyn-withdrawal",
+        "/are-zyns-bad-for-you"
+      ],
+      "linkedFrom": 5,
+      "primaryKeyword": "zyn strengths",
+      "secondaryKeywords": null,
+      "intent": null,
+      "funnelStage": null,
+      "priority": null,
+      "linearIssue": "BLO-80",
+      "notes": null,
+      "suppressUntil": "2027-01-15",
+      "gsc": null,
+      "amplitude": null,
+      "lastChecked": "2026-12-25",
+      "issues": []
     },
     {
       "url": "/zyn-vs-vaping",
@@ -13775,7 +13833,7 @@
       "suppressUntil": "2027-01-13",
       "gsc": null,
       "amplitude": null,
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "issues": []
     }
   ]
