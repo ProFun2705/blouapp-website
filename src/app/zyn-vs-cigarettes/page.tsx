@@ -547,6 +547,9 @@ export default function ZynVsCigarettesPage() {
         <ButtonLink href="/quit-zyn" variant="secondary">
           How to quit Zyn →
         </ButtonLink>
+        <ButtonLink href="/zyn-strengths" variant="secondary">
+          Zyn strengths →
+        </ButtonLink>
         <ButtonLink href="/are-zyns-bad-for-you" variant="secondary">
           Are Zyns bad for you? →
         </ButtonLink>

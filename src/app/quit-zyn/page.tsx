@@ -615,6 +615,9 @@ export default function QuitZynPage() {
         <ButtonLink href="/tools/nicotine-pouch-calculator" variant="secondary">
           Nicotine pouch calculator →
         </ButtonLink>
+        <ButtonLink href="/zyn-strengths" variant="secondary">
+          Zyn strengths →
+        </ButtonLink>
         <ButtonLink href="/are-zyns-bad-for-you" variant="secondary">
           Are Zyns bad for you? →
         </ButtonLink>

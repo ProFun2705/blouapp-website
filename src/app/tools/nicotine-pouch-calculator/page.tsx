@@ -140,6 +140,9 @@ export default function NicotinePouchCalculatorPage() {
         <ButtonLink href="/zyn-withdrawal" variant="secondary">
           Zyn withdrawal timeline
         </ButtonLink>
+        <ButtonLink href="/zyn-strengths" variant="secondary">
+          Zyn strengths →
+        </ButtonLink>
         <ButtonLink href="/zyn-vs-cigarettes" variant="secondary">
           Zyn vs cigarettes
         </ButtonLink>
