@@ -1959,7 +1959,7 @@ export const blouGuides: BlouGuide[] = [
       {
         heading: "When a headache is not just withdrawal",
         paragraphs: [
-          "Do not assume every headache is from quitting. Use this table as a guide, based on the NHS headache advice.",
+          "Do not assume every headache is from quitting. Use this list as a guide, based on the NHS headache advice.",
         ],
         bullets: [
           "Likely manageable at home: a dull headache in the first days of quitting that eases with water, food, rest, and relaxing.",
