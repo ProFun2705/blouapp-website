@@ -1,0 +1,46 @@
+
+> site@0.1.0 seo:keywords
+> node scripts/seo/keyword-ideas.mjs quit smoking apps free smoking cessation app stop smoking hypnosis app nicotine pouch vs vape how to quit nicotine pouches quit vaping reddit quit smoking journal cigarette withdrawal symptoms how much is a pack of cigarettes stop smoking weed and tobacco nicotine vaccine how to quit smoking for good
+
+Seeds: quit smoking apps free, smoking cessation app, stop smoking hypnosis app, nicotine pouch vs vape, how to quit nicotine pouches, quit vaping reddit, quit smoking journal, cigarette withdrawal symptoms, how much is a pack of cigarettes, stop smoking weed and tobacco, nicotine vaccine, how to quit smoking for good · 1824 ideas
+
+  74000  LOW       $0.21-2.94    nicotine withdrawal
+  74000  LOW       $0.21-2.94    withdrawals for nicotine
+  40500  LOW       n/a           how many cigarette in a pack
+  40500  LOW       n/a           how many cigs in a pack
+  14800  LOW       n/a           how much is a pack of cigarettes
+  14800  LOW       $0.09-4.05    how long does nicotine withdrawal last
+  14800  LOW       $0.09-4.05    how long do nicotine withdrawal symptoms last
+  14800  LOW       $0.09-4.05    how long will nicotine withdrawal last
+  14800  LOW       $0.09-4.05    how long does nicotine withdrawal take
+  14800  LOW       $0.09-4.05    how long can nicotine withdrawal symptoms last
+  14800  LOW       $0.09-4.05    how long will nicotine withdrawal symptoms last
+  14800  LOW       n/a           how much a pack of cigarettes
+  14800  LOW       n/a           how much is a box of cigarettes
+  14800  LOW       n/a           how much is a carton of cigarettes
+  14800  LOW       n/a           how much pack of cigarettes
+  14800  LOW       $0.09-4.05    nicotine withdrawal how long does it last
+  12100  LOW       $0.09-3.97    nicotine withdrawal timeline
+  12100  LOW       $0.09-3.97    nicotine withdrawal symptoms timeline
+   8100  LOW       n/a           how many cigarette packs in a carton
+   6600  LOW       $2.59-6.97    nicotine intoxication symptoms
+   5400  LOW       $0.21-2.43    symptoms of nicotine withdrawal
+   5400  LOW       n/a           how many cigarettes per pack
+   5400  LOW       $0.21-2.43    nicotine abstinence symptoms
+   5400  LOW       $0.21-2.43    nicotine withdrawal effect
+   5400  LOW       $0.21-2.43    nicotine withdrawal syndrome
+   5400  LOW       $0.21-2.43    symptoms of withdrawal nicotine
+   4400  LOW       $0.23-2.42    cigarette withdrawal symptoms
+   4400  LOW       $0.23-2.42    tobacco withdrawal symptoms
+   4400  LOW       $0.23-2.42    withdrawal from smoking
+   4400  LOW       $0.23-2.42    symptoms of smoking withdrawal
+   4400  LOW       $0.23-2.42    cigarette withdrawal effects
+   4400  LOW       $0.23-2.42    effects of smoking withdrawal
+   3600  LOW       n/a           how much for a carton of marlboro cigarettes
+   3600  LOW       n/a           how much is a carton of marlboro cigarettes
+   3600  LOW       n/a           how much is a pack of marlboro
+   3600  LOW       n/a           how much is a pack of marlboro cigarettes
+   2900  LOW       $0.21-3.75    what does nicotine withdrawal feel like
+   2900  LOW       $0.21-3.75    what does withdrawal from nicotine feel like
+   2900  LOW       n/a           how much does a pack of cigarettes cost
+   2900  LOW       $0.21-3.75    what do withdrawals from nicotine feel like

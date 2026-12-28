@@ -1,0 +1,32 @@
+[
+  {
+    "title": "New page /how-many-cigarettes-in-a-pack (about 56,000 a month combined)",
+    "labels": [
+      "new-content",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /how-many-cigarettes-in-a-pack\nCluster: how many cigarettes in a pack\nType: new-content\nSource: Keyword Planner US 2026-12-28, GSC 2026-11-28..2026-12-25, inventory 2026-12-28\n\n## Evidence\n- Keyword Planner US (monthly, LOW competition): \"how many cigarette in a pack\" 40,500, \"how many cigs in a pack\" 40,500, \"how many cigarette packs in a carton\" 8,100, \"how many cigarettes per pack\" 5,400.\n- Inventory: no page answers this. /tools/pack-year-calculator and /tools/money-saved only mention packs in passing.\n- Fit: top-of-funnel and low intent, but it leads naturally to the money-saved calculator and the App Store CTA. Young domain, so expect slow ranking; the SERP is likely quick-answer snippets, check before the brief.\n\n## Recommended action\nCreate one short page. Answer first: 20 cigarettes in a standard US pack, 10 packs (200 cigarettes) in a carton; note that sizes differ by country and product (UK 20, some markets 10, 25). Add a small table (cigarettes per day to packs per week, month, year), then link to /tools/money-saved and /tools/pack-year-calculator, and a gentle quit CTA. Do not invent prices or statistics; any health or cost figure needs a CDC, NCI or Smokefree.gov source. Keep it under about 700 words.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage is live with sources, linked from 2+ pages, and GSC shows impressions for the cluster."
+  },
+  {
+    "title": "New page /how-much-does-a-pack-of-cigarettes-cost (about 14,800 a month)",
+    "labels": [
+      "new-content",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /how-much-does-a-pack-of-cigarettes-cost\nCluster: how much is a pack of cigarettes\nType: new-content\nSource: Keyword Planner US 2026-12-28, GSC 2026-11-28..2026-12-25, inventory 2026-12-28\n\n## Evidence\n- Keyword Planner US (monthly, LOW): \"how much is a pack of cigarettes\" 14,800, \"how much is a carton of cigarettes\" 14,800, \"how much does a pack of cigarettes cost\" 2,900, \"how much is a pack of marlboro\" 3,600.\n- Inventory: no page targets price. /calculators and /tools/money-saved cover cost of smoking per person, not shelf price. GSC has a UK \"price of cigarettes uk\" query (12 impr, pos 19.5) on /calculators/united-kingdom.\n- Risk: price data changes by state and tax; competitors are likely news and tax sites. Needs a dated, cited source.\n\n## Recommended action\nCreate one page only if a reliable dated source exists (Tax Foundation, CDC State Tobacco Activities Tracking, or state revenue sites, with the check date). Answer first with a range and the date, add a state table if sourceable, then show what a pack a day costs per year and link to /tools/money-saved and the state quitline pages. Do not name brand prices without a source. If no solid source exists, cancel the issue instead of guessing.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage is live with sources, linked from 2+ pages, and GSC shows impressions for the cluster."
+  },
+  {
+    "title": "Refresh /nicotine-withdrawal-symptoms for the symptom cluster (about 12,000 a month combined)",
+    "labels": [
+      "refresh",
+      "source:research"
+    ],
+    "priority": 3,
+    "state": "Todo",
+    "body": "URL: /nicotine-withdrawal-symptoms\nCluster: nicotine withdrawal symptoms\nType: refresh\nSource: Keyword Planner US 2026-12-28, GSC 2026-11-28..2026-12-25, inventory 2026-12-28\n\n## Evidence\n- Keyword Planner US (monthly, LOW): \"symptoms of nicotine withdrawal\" 5,400, \"nicotine withdrawal syndrome\" 5,400, \"cigarette withdrawal symptoms\" 4,400, \"tobacco withdrawal symptoms\" 4,400, \"what does nicotine withdrawal feel like\" 2,900, \"nicotine intoxication symptoms\" 6,600 (out of scope).\n- Inventory and GSC: the page exists but has no GSC impressions in the 2026-11-28..2026-12-25 window; head terms \"nicotine withdrawal\" 74,000 are too broad.\n- Related and not duplicate: BLO-38 covers /nicotine-withdrawal-timeline; BLO-37 covers indexing coverage.\n\n## Recommended action\nCheck indexing in Search Console first. Then refresh: answer-first symptom list, a what-it-feels-like section in plain language, cigarette, vape and pouch differences, links to the symptom guides under /guides/* and to /nicotine-withdrawal-timeline, and an SOS CTA. Cite NHS, CDC or NCI only. Do not target nicotine intoxication. Low risk: the page has no ranking to protect, so title and meta can change.\n\n## Next skill\nseo-content-brief\n\n## Done when\nPage is live with sources, linked from 2+ pages, and GSC shows impressions for the cluster."
+  }
+]
