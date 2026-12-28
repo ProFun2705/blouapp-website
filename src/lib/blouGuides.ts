@@ -1899,83 +1899,147 @@ export const blouGuides: BlouGuide[] = [
   },
   {
     slug: "headaches",
-    title: "How long do headaches last after quitting smoking?",
+    title: "Nicotine withdrawal headache: how long it lasts and what helps",
     shortTitle: "Headaches",
     category: "symptom",
-    targetKeyword: "headaches after quitting smoking",
+    targetKeyword: "nicotine withdrawal headache",
     quickAnswer:
-      "Withdrawal headaches usually appear in days 1–3 and mostly resolve within 2 weeks. Hydration, regular meals, and steady sleep shorten them.",
+      "A headache is a known but less common nicotine withdrawal symptom. Withdrawal is strongest in the first week and peaks in the first 3 days, and symptoms last 3 to 4 weeks on average. A sudden, extremely painful headache, or one with weakness, trouble speaking, or confusion, is an emergency: call 999 or 911.",
     quickFacts: [
-      "Withdrawal headache peaks alongside other symptoms on days 2–3.",
-      "Most quitters are headache-free by week 2.",
-      "A sudden 'thunderclap' headache is a medical emergency — do not attribute to quitting.",
+      "The National Cancer Institute lists headaches as a less common nicotine withdrawal symptom.",
+      "Withdrawal symptoms are usually worst in the first week and peak in the first 3 days (NCI). On average they last 3 to 4 weeks (NHS).",
+      "A sudden and extremely painful headache, numbness or weakness, trouble speaking, or confusion means call 999 or 911 (NHS).",
     ],
     summary:
-      "Quit headaches are common but short. They track the same 2–14 day withdrawal window as the rest of the acute symptoms.",
+      "A nicotine withdrawal headache is most likely in the first days and fades as withdrawal eases. What helps, how long it lasts, and signs that need a doctor.",
     detail:
-      "Smoking changes blood vessel tone and blood sugar regulation. When you stop, vessels dilate slightly and eating patterns shift — both of which can trigger short-lived headaches.",
+      "Your body got used to nicotine. When you stop, you can get a headache along with cravings, bad sleep, and a short temper. It is usually not dangerous, but a headache can also have other causes, so know the warning signs.",
     articleSections: [
       {
-        heading: "The most common quit-headache patterns",
+        heading: "How long does a nicotine withdrawal headache last?",
         paragraphs: [
-          "Day 1–3: dull frontal or temple headache, often pairs with fatigue and irritability. Very common, usually mild to moderate.",
-          "Week 2–3: tension-type headache tied to poor sleep, skipped meals, or increased caffeine intake. Fixable with routine tweaks.",
+          "No source gives a separate timeline for headaches alone. They follow the pattern of withdrawal as a whole.",
+          "Withdrawal symptoms are usually worst in the first week after quitting and peak in the first 3 days (National Cancer Institute). Smokefree.gov says the worst symptoms usually last less than two weeks. The NHS says symptoms last 3 to 4 weeks on average, and some people feel them for a few months.",
+          "If your headache is getting worse instead of better, or it keeps coming back, talk to a doctor or pharmacist.",
+        ],
+        bullets: [],
+      },
+      {
+        heading: "Why quitting can cause a headache",
+        paragraphs: [
+          "Nicotine is the reason for withdrawal. When it leaves your body, symptoms can show up, and headache is one the National Cancer Institute lists.",
+          "Other things can add to it. The NHS says stress can make headaches worse, and it lists skipped meals and long periods of eye strain from screens as things to avoid.",
+        ],
+        bullets: [],
+      },
+      {
+        heading: "What helps a withdrawal headache",
+        paragraphs: [
+          "The NHS advises these steps for headaches in general. They are safe to try while you ride out withdrawal.",
         ],
         bullets: [
-          "Check hydration first — most quit headaches improve with water + salt.",
-          "Eat something every 3–4 hours during the first week.",
-          "Track caffeine: nicotine used to blunt its half-life, so headaches can now come from coffee, not withdrawal.",
+          "Drink plenty of water.",
+          "Try to relax. Breathe slowly in through your nose and out through your mouth (NHS).",
+          "Do not skip meals.",
+          "Give your eyes a break from screens.",
+          "Skip alcohol while your head hurts.",
+          "Get a short burst of activity to get your blood pumping (NHS).",
+          "Coffee is a common trigger for wanting a cigarette (NHS), so notice if a cup of coffee brings the craving back.",
+          "Ask a pharmacist or GP if you want to take a pain reliever. The NHS lists paracetamol and ibuprofen for headaches.",
         ],
       },
       {
-        heading: "A simple 2-week plan",
+        heading: "Headache after quitting vaping or nicotine pouches",
         paragraphs: [
-          "Drink water with the first and last hour of your day; add a small electrolyte source if you sweat or exercise.",
-          "Eat a protein-containing breakfast — low blood sugar is a frequent trigger in quit week 1.",
-          "Keep caffeine consistent for 2 weeks rather than raising intake to manage fatigue.",
+          "Nicotine withdrawal works the same way whether the nicotine came from cigarettes, vapes, or pouches. The timeline and tips above apply.",
+          "In Blou, SOS craving help can get you through the urge itself, while you wait for the headache to ease.",
         ],
         bullets: [],
       },
       {
-        heading: "Red flags that are not 'just withdrawal'",
+        heading: "When a headache is not just withdrawal",
         paragraphs: [
-          "A sudden, severe 'worst-ever' headache, a headache with neurological symptoms (vision loss, numbness, weakness, confusion), headache with fever and stiff neck, or headache after head injury requires urgent evaluation.",
-          "Migraine sufferers may see a temporary shift in frequency around quitting. If you have a pre-existing headache disorder, let your clinician know you quit — it can affect medication choices.",
+          "Do not assume every headache is from quitting. Use this table as a guide, based on the NHS headache advice.",
         ],
-        bullets: [],
+        bullets: [
+          "Likely manageable at home: a dull headache in the first days of quitting that eases with water, food, rest, and relaxing.",
+          "See a GP: self-care is not helping, the headache is getting worse, or you get headaches regularly.",
+          "Urgent GP appointment or NHS 111: vision problems, a headache that gets worse when you cough, sneeze, bend down, or exercise, a headache with vomiting, jaw pain when eating, or a sore, tender scalp.",
+          "Call 999 or 911: a seizure, numbness or weakness in your face or body, a sudden and extremely painful headache, a head injury in the last 3 months, trouble speaking, balancing, or walking, drowsiness or confusion, loss of vision, a rash that does not fade under a rolled glass, or a very high temperature with a stiff neck or sensitivity to bright light.",
+        ],
       },
     ],
-    typicalDuration: "Days to 2 weeks for most quitters.",
-    commonTriggers: "Dehydration, skipped meals, caffeine changes, poor sleep.",
+    typicalDuration:
+      "Linked to the overall withdrawal window: strongest in week 1, 3 to 4 weeks on average.",
+    commonTriggers: "Nicotine withdrawal, stress, skipped meals, screen strain.",
     whenToSeekCare:
-      "Seek urgent care for sudden 'thunderclap' headache, neurological symptoms, fever with stiff neck, or headache after head injury.",
+      "Call 999 or 911 for a sudden and extremely painful headache, numbness or weakness, trouble speaking, confusion, a seizure, or a head injury. See a GP if it gets worse or keeps coming back.",
     whatToExpectNext: [
-      "Hydrate and eat regular meals.",
-      "Practice short stress resets through breathwork.",
-      "Limit screen strain during acute periods.",
+      "Drink water and eat regular meals.",
+      "Try slow breathing when the headache and a craving hit together.",
+      "Read the full list in the nicotine withdrawal symptoms guide.",
     ],
     faq: [
       {
-        question: "How long do headaches last after quitting smoking?",
+        question: "How long does a nicotine withdrawal headache last?",
         answer:
-          "Most quit-related headaches resolve within 2 weeks. They are most intense in days 1–3 and respond well to hydration, food, and steady caffeine intake.",
+          "No source gives a separate timeline for headaches. Withdrawal symptoms overall are strongest in the first week, peaking in the first 3 days (NCI), and last 3 to 4 weeks on average (NHS).",
       },
       {
-        question: "Are headaches common during nicotine withdrawal?",
+        question: "Can quitting smoking cause headaches?",
         answer:
-          "Yes. Withdrawal headaches are one of the most frequently reported early symptoms. Frequency drops sharply after the first week.",
+          "Yes. The National Cancer Institute lists headaches as a less common nicotine withdrawal symptom.",
       },
       {
-        question: "When should I worry about a post-quit headache?",
+        question: "How do I get rid of a withdrawal headache?",
         answer:
-          "Any sudden, severe, or 'worst-ever' headache, or a headache with neurological symptoms, is an emergency — get care immediately.",
+          "The NHS suggests drinking plenty of water, trying to relax, not skipping meals, and limiting long periods of screen use. A pharmacist can advise on pain relief.",
+      },
+      {
+        question: "Why do I get headaches after quitting vaping?",
+        answer:
+          "Vapes contain nicotine, so stopping can cause the same withdrawal symptoms as quitting cigarettes, including headaches.",
+      },
+      {
+        question: "Can headaches after quitting smoking last for weeks?",
+        answer:
+          "Withdrawal symptoms last 3 to 4 weeks on average and sometimes a few months (NHS). If a headache keeps coming back or gets worse, see a GP.",
+      },
+      {
+        question: "When should I worry about a headache after quitting?",
+        answer:
+          "Call 999 or 911 for a sudden and extremely painful headache, weakness, trouble speaking, confusion, or a head injury. See a GP if it is getting worse or you get headaches often (NHS).",
+      },
+    ],
+    references: [
+      {
+        label: "NCI: Nicotine withdrawal fact sheet",
+        href: "https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/withdrawal-fact-sheet",
+        publisher: "US National Cancer Institute",
+      },
+      {
+        label: "NHS Better Health: Managing nicotine withdrawal symptoms",
+        href: "https://www.nhs.uk/better-health/quit-smoking/staying-smoke-free/managing-nicotine-withdrawal-symptoms",
+        publisher: "UK National Health Service",
+      },
+      {
+        label: "NHS: Headaches",
+        href: "https://www.nhs.uk/conditions/headaches/",
+        publisher: "UK National Health Service",
+      },
+      {
+        label: "Smokefree.gov: Withdrawal",
+        href: "https://smokefree.gov/challenges-when-quitting/withdrawal",
+        publisher: "US National Cancer Institute",
       },
     ],
     datePublished: "2026-03-07",
-    dateModified: "2026-04-20",
+    dateModified: "2026-12-28",
+    dateReviewed: "2026-12-28",
     relatedSlugs: [
-      "what-happens-after-1-day",
       "what-happens-after-3-days",
+      "dizziness",
+      "fatigue",
       "cravings",
     ],
     medicalConditionName: "Nicotine withdrawal headache",

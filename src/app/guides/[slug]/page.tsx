@@ -53,6 +53,7 @@ const SEO_TITLE_OVERRIDES: Record<string, string> = {
   "shortness-of-breath": "Shortness of breath after quitting smoking: how long?",
   "increased-appetite": "Increased appetite after quitting smoking: how long?",
   "tingling-hands-and-feet": "Tingling after quitting smoking: causes and how long",
+  headaches: "Nicotine withdrawal headache: how long and what helps",
   "caffeine-sensitivity": "Caffeine sensitivity after quitting smoking",
   "taste-and-smell": "When do taste and smell return after quitting smoking?",
   anger: "Anger after quitting smoking: why and how long",
