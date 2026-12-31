@@ -467,6 +467,9 @@ export default function NicotineWithdrawalSymptomsPage() {
       <EndAppCta campaign={CAMPAIGN} />
 
       <div className="flex flex-wrap gap-3">
+        <ButtonLink href="/nicotine-detox" variant="secondary">
+          Nicotine detox guide →
+        </ButtonLink>
         <ButtonLink href="/first-week-quit-smoking" variant="secondary">
           Week one playbook →
         </ButtonLink>

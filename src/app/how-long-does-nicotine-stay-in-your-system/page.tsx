@@ -486,6 +486,9 @@ export default function HowLongDoesNicotineStayInSystemPage() {
         <ButtonLink href="/guides/what-happens-after-3-days" variant="secondary">
           Day 3 milestone guide →
         </ButtonLink>
+        <ButtonLink href="/nicotine-detox" variant="secondary">
+          Nicotine detox guide →
+        </ButtonLink>
         <ButtonLink href="/quit-smoking-app-for-iphone" variant="secondary">
           Quit smoking app for iPhone →
         </ButtonLink>

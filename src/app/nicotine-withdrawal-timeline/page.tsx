@@ -297,6 +297,9 @@ export default function NicotineWithdrawalTimelinePage() {
       <EndAppCta campaign={CAMPAIGN} />
 
       <div className="flex flex-wrap gap-3">
+        <ButtonLink href="/nicotine-detox" variant="secondary">
+          Nicotine detox guide →
+        </ButtonLink>
         <ButtonLink href="/" variant="secondary">
           How Blou works →
         </ButtonLink>
