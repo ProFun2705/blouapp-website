@@ -9530,7 +9530,7 @@
         "quit smoking withdrawal timeline"
       ],
       "published": "2026-05-09",
-      "modified": "2026-10-13",
+      "modified": "2026-12-31",
       "schemaTypes": [
         "Organization",
         "WebSite",
@@ -9568,9 +9568,9 @@
       "intent": null,
       "funnelStage": null,
       "priority": null,
-      "linearIssue": null,
+      "linearIssue": "BLO-38",
       "notes": null,
-      "suppressUntil": null,
+      "suppressUntil": "2027-01-21",
       "gsc": null,
       "amplitude": null,
       "lastChecked": "2026-12-31",
