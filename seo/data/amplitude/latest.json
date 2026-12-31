@@ -1,76 +1,27 @@
 {
-  "fetchedAt": "2026-12-28T09:41:32.457Z",
+  "fetchedAt": "2026-12-31T09:43:22.078Z",
   "window": {
-    "start": "2026-11-30",
-    "end": "2026-12-27"
+    "start": "2026-12-03",
+    "end": "2026-12-30"
   },
   "pages": [
     {
-      "page": "/quit-smoking-app-for-iphone",
-      "views": 5,
-      "appStoreClicks": 2,
-      "toolInputs": 0,
-      "clickRate": 0.4
-    },
-    {
       "page": "/quit-smoking-help",
-      "views": 3,
+      "views": 2,
       "appStoreClicks": 2,
       "toolInputs": 0,
-      "clickRate": 0.6667
+      "clickRate": 1
     },
     {
-      "page": "/quit-smoking-help/arkansas",
+      "page": "/quit-smoking-app-for-iphone",
       "views": 3,
-      "appStoreClicks": 0,
+      "appStoreClicks": 1,
       "toolInputs": 0,
-      "clickRate": 0
-    },
-    {
-      "page": "/guides/joint-pain",
-      "views": 2,
-      "appStoreClicks": 0,
-      "toolInputs": 0,
-      "clickRate": 0
+      "clickRate": 0.3333
     },
     {
       "page": "/quit-smoking-help/ohio",
       "views": 2,
-      "appStoreClicks": 0,
-      "toolInputs": 0,
-      "clickRate": 0
-    },
-    {
-      "page": "/guides/fatigue",
-      "views": 1,
-      "appStoreClicks": 0,
-      "toolInputs": 0,
-      "clickRate": 0
-    },
-    {
-      "page": "/guides/muscle-aches",
-      "views": 1,
-      "appStoreClicks": 0,
-      "toolInputs": 0,
-      "clickRate": 0
-    },
-    {
-      "page": "/how-to-quit-smoking",
-      "views": 1,
-      "appStoreClicks": 0,
-      "toolInputs": 0,
-      "clickRate": 0
-    },
-    {
-      "page": "/tools/nicotine-pouch-calculator",
-      "views": 1,
-      "appStoreClicks": 0,
-      "toolInputs": 1,
-      "clickRate": 0
-    },
-    {
-      "page": "/zyn-withdrawal",
-      "views": 1,
       "appStoreClicks": 0,
       "toolInputs": 0,
       "clickRate": 0

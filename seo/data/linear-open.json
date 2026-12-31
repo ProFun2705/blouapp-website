@@ -1,6 +1,48 @@
 {
-  "fetchedAt": "2026-12-28T09:41:46.129Z",
+  "fetchedAt": "2026-12-31T09:43:46.200Z",
   "issues": [
+    {
+      "id": "BLO-92",
+      "title": "Refresh /nicotine-withdrawal-symptoms for the symptom cluster (about 12,000 a month combined)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-92/refresh-nicotine-withdrawal-symptoms-for-the-symptom-cluster-about",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "refresh",
+        "source:research"
+      ],
+      "pageUrl": "/nicotine-withdrawal-symptoms",
+      "cluster": "nicotine withdrawal symptoms",
+      "updatedAt": "2026-12-28T09:50:40.409Z"
+    },
+    {
+      "id": "BLO-91",
+      "title": "New page /how-much-does-a-pack-of-cigarettes-cost (about 14,800 a month)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-91/new-page-how-much-does-a-pack-of-cigarettes-cost-about-14800-a-month",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "new-content",
+        "source:research"
+      ],
+      "pageUrl": "/how-much-does-a-pack-of-cigarettes-cost",
+      "cluster": "how much is a pack of cigarettes",
+      "updatedAt": "2026-12-28T09:50:30.051Z"
+    },
+    {
+      "id": "BLO-90",
+      "title": "New page /how-many-cigarettes-in-a-pack (about 56,000 a month combined)",
+      "url": "https://linear.app/blou-site-seo/issue/BLO-90/new-page-how-many-cigarettes-in-a-pack-about-56000-a-month-combined",
+      "state": "Todo",
+      "priority": 3,
+      "labels": [
+        "new-content",
+        "source:research"
+      ],
+      "pageUrl": "/how-many-cigarettes-in-a-pack",
+      "cluster": "how many cigarettes in a pack",
+      "updatedAt": "2026-12-28T09:42:30.540Z"
+    },
     {
       "id": "BLO-89",
       "title": "Fix overlap between the \"what happens after\" guides (1 month vs 3 weeks, 2 months vs /guides)",
@@ -16,20 +58,6 @@
       "updatedAt": "2026-12-24T10:03:40.552Z"
     },
     {
-      "id": "BLO-87",
-      "title": "New page /nicotine-detox (about 3,000 a month combined)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-87/new-page-nicotine-detox-about-3000-a-month-combined",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "new-content",
-        "source:research"
-      ],
-      "pageUrl": "/nicotine-detox",
-      "cluster": "nicotine detox",
-      "updatedAt": "2026-12-22T10:10:40.846Z"
-    },
-    {
       "id": "BLO-86",
       "title": "New page /how-long-do-nicotine-cravings-last (about 4,500 a month combined)",
       "url": "https://linear.app/blou-site-seo/issue/BLO-86/new-page-how-long-do-nicotine-cravings-last-about-4500-a-month",
@@ -37,11 +65,12 @@
       "priority": 3,
       "labels": [
         "new-content",
-        "source:research"
+        "source:research",
+        "source:human"
       ],
       "pageUrl": "/how-long-do-nicotine-cravings-last",
       "cluster": "how long do nicotine cravings last",
-      "updatedAt": "2026-12-22T10:10:38.696Z"
+      "updatedAt": "2026-12-29T10:02:51.050Z"
     },
     {
       "id": "BLO-85",
@@ -98,20 +127,6 @@
       "pageUrl": "/zyn-withdrawal",
       "cluster": "zyn withdrawal symptoms",
       "updatedAt": "2026-12-24T10:04:43.411Z"
-    },
-    {
-      "id": "BLO-81",
-      "title": "Refresh /guides/headaches for \"nicotine withdrawal headache\" (1,300 a month, LOW competition)",
-      "url": "https://linear.app/blou-site-seo/issue/BLO-81/refresh-guidesheadaches-for-nicotine-withdrawal-headache-1300-a-month",
-      "state": "Todo",
-      "priority": 3,
-      "labels": [
-        "refresh",
-        "source:research"
-      ],
-      "pageUrl": "/guides/headaches",
-      "cluster": "nicotine withdrawal headache",
-      "updatedAt": "2026-12-14T10:04:20.827Z"
     },
     {
       "id": "BLO-77",
