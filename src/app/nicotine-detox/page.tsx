@@ -122,7 +122,7 @@ const plan: Array<{ stage: string; whatHappens: string; whatToDo: string }> = [
   {
     stage: "Days 4–7",
     whatHappens:
-      "Still tough, but most people start to feel the edge come off. The first week as a whole is the hardest.",
+      "Still tough. The first week as a whole tends to be the hardest.",
     whatToDo:
       "Keep avoiding triggers. Walk after meals. Reach out to a friend or a quitline if you feel shaky.",
   },
@@ -330,8 +330,8 @@ export default function NicotineDetoxPage() {
         <Bullets
           items={[
             <>
-              <strong>Stop completely.</strong> A clean stop makes the withdrawal curve shorter
-              than on and off use.
+              <strong>Pick a quit date.</strong> Set a day, clear out nicotine products, and tell
+              someone you trust.
             </>,
             <>
               <strong>Think about medicine.</strong> The NHS and CDC list nicotine replacement
