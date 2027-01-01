@@ -16,7 +16,7 @@ const MODIFIED = "2027-01-01";
 const CAMPAIGN = "article_how-many-cigarettes-in-a-pack";
 const PATH = "/how-many-cigarettes-in-a-pack";
 
-const TITLE = "How many cigarettes are in a pack? Packs and cartons";
+const TITLE = "How many cigarettes in a pack? Packs and cartons";
 const DESCRIPTION =
   "A standard US pack has 20 cigarettes and a carton has 10 packs (200). See how cigarettes per day convert to packs per week, month and year.";
 
@@ -148,7 +148,7 @@ export default function HowManyCigarettesInAPackPage() {
 
       <ArticleHeader
         kicker="Smoking basics"
-        title="How many cigarettes are in a pack?"
+        title="How many cigarettes in a pack?"
         datePublished={PUBLISHED}
         dateModified={MODIFIED}
         campaign={CAMPAIGN}
@@ -159,8 +159,8 @@ export default function HowManyCigarettesInAPackPage() {
         }
       >
         <p>
-          <strong className="font-semibold text-ink">Updated January 2027.</strong> A standard US
-          pack has 20 cigarettes, and a carton has 10 packs. Below is a quick table that turns
+          <strong className="font-semibold text-ink">Updated January 2027.</strong> How many
+          cigarettes in a pack? A standard US pack has 20, and a carton has 10 packs. Below is a quick table that turns
           cigarettes per day into packs per week, month and year.
         </p>
       </ArticleHeader>
