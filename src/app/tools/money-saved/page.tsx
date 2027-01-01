@@ -399,6 +399,17 @@ export default function MoneySavedToolPage() {
         </p>
       </section>
 
+      <p className="text-sm leading-7 text-teal-900/90">
+        Not sure how many packs you smoke? See{" "}
+        <Link
+          className="font-medium text-teal-800 underline decoration-teal-300 underline-offset-2 hover:text-teal-950"
+          href="/how-many-cigarettes-in-a-pack"
+        >
+          how many cigarettes are in a pack
+        </Link>
+        .
+      </p>
+
       <EndAppCta campaign="tool_money-saved" />
     </div>
   );

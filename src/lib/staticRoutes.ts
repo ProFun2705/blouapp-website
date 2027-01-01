@@ -51,6 +51,7 @@ const NOV_30_2026 = "2026-11-30";
 const NOV_24_2026 = "2026-11-24";
 const NOV_25_2026 = "2026-11-25";
 const DEC_2_2026 = "2026-12-02";
+const JAN_1_2027 = "2027-01-01";
 const NOV_26_2026 = "2026-11-26";
 const NOV_16_2026 = "2026-11-16";
 const NOV_19_2026 = "2026-11-19";
@@ -147,6 +148,7 @@ export const staticRoutes: StaticRoute[] = [
   { path: "/zyn-vs-vaping", lastModified: DEC_23_2026, label: "Zyn vs vaping", group: "Nicotine pouches" },
 
   { path: "/tools/pack-year-calculator", lastModified: OCT_28_2026, label: "Pack-year calculator", group: "Free tools" },
+  { path: "/how-many-cigarettes-in-a-pack", lastModified: JAN_1_2027, label: "How many cigarettes are in a pack?", group: "Free tools" },
   { path: "/tools/nicotine-patch-plan", lastModified: OCT_15_2026, label: "Nicotine patch strength and step-down plan", group: "Free tools" },
   { path: "/tools/nicotine-pouch-calculator", lastModified: OCT_15_2026, label: "Nicotine pouch calculator", group: "Free tools" },
   { path: "/quit-smoking-help", lastModified: NOV_24_2026, label: "Free nicotine patches by state", group: "Free tools" },

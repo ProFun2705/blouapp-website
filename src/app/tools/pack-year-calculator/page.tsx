@@ -392,6 +392,9 @@ export default function PackYearCalculatorPage() {
         <ButtonLink href="/quit-smoking-timeline" variant="secondary">
           Quit smoking timeline
         </ButtonLink>
+        <ButtonLink href="/how-many-cigarettes-in-a-pack" variant="secondary">
+          Cigarettes in a pack
+        </ButtonLink>
         <ButtonLink href="/tools" variant="secondary">
           All tools
         </ButtonLink>
