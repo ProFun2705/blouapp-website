@@ -1,111 +1,98 @@
 {
   "property": "sc-domain:tryblou.com",
-  "fetchedAt": "2026-12-31T09:43:02.414Z",
+  "fetchedAt": "2027-01-01T13:16:59.243Z",
   "current": {
-    "start": "2026-12-01",
-    "end": "2026-12-28"
+    "start": "2026-12-02",
+    "end": "2026-12-29"
   },
   "previous": {
-    "start": "2026-11-03",
-    "end": "2026-11-30"
+    "start": "2026-11-04",
+    "end": "2026-12-01"
   },
   "totals": {
     "clicks": 9,
-    "impressions": 8530,
+    "impressions": 8466,
     "prevClicks": 15,
-    "prevImpressions": 7153
+    "prevImpressions": 7286
   },
   "opportunities": {
     "page2Pages": [
       {
         "page": "/guides/diarrhea",
         "clicks": 5,
-        "impressions": 387,
-        "ctr": 0.0129,
-        "position": 11.3,
+        "impressions": 378,
+        "ctr": 0.0132,
+        "position": 12,
         "prev": {
           "clicks": 2,
-          "impressions": 456,
-          "ctr": 0.0044,
+          "impressions": 447,
+          "ctr": 0.0045,
           "position": 8.2
-        }
-      },
-      {
-        "page": "/zyn-vs-cigarettes",
-        "clicks": 0,
-        "impressions": 207,
-        "ctr": 0,
-        "position": 30,
-        "prev": {
-          "clicks": 0,
-          "impressions": 246,
-          "ctr": 0,
-          "position": 11.8
         }
       },
       {
         "page": "/zyn-withdrawal",
         "clicks": 0,
-        "impressions": 60,
+        "impressions": 58,
         "ctr": 0,
-        "position": 14.9,
+        "position": 15.1,
         "prev": {
           "clicks": 1,
-          "impressions": 75,
-          "ctr": 0.0133,
+          "impressions": 76,
+          "ctr": 0.0132,
           "position": 9.6
         }
       }
     ],
     "lowCtrPages": [
       {
-        "page": "/best-quit-smoking-app-for-heavy-smokers",
-        "clicks": 0,
-        "impressions": 394,
-        "ctr": 0,
-        "position": 7.6,
-        "prev": {
-          "clicks": 0,
-          "impressions": 807,
-          "ctr": 0,
-          "position": 10
-        }
-      },
-      {
         "page": "/guides/diarrhea",
         "clicks": 5,
-        "impressions": 387,
-        "ctr": 0.0129,
-        "position": 11.3,
+        "impressions": 378,
+        "ctr": 0.0132,
+        "position": 12,
         "prev": {
           "clicks": 2,
-          "impressions": 456,
-          "ctr": 0.0044,
+          "impressions": 447,
+          "ctr": 0.0045,
           "position": 8.2
         }
       },
       {
         "page": "/prepare-to-quit-smoking",
         "clicks": 0,
-        "impressions": 370,
+        "impressions": 377,
         "ctr": 0,
-        "position": 9.6,
+        "position": 10.6,
         "prev": {
           "clicks": 0,
-          "impressions": 28,
+          "impressions": 37,
           "ctr": 0,
-          "position": 8.7
+          "position": 8.2
+        }
+      },
+      {
+        "page": "/best-quit-smoking-app-for-heavy-smokers",
+        "clicks": 0,
+        "impressions": 357,
+        "ctr": 0,
+        "position": 7.6,
+        "prev": {
+          "clicks": 0,
+          "impressions": 843,
+          "ctr": 0,
+          "position": 9.8
         }
       },
       {
         "page": "/guides/night-sweats",
         "clicks": 0,
-        "impressions": 181,
+        "impressions": 193,
         "ctr": 0,
         "position": 9,
         "prev": {
           "clicks": 0,
-          "impressions": 96,
+          "impressions": 98,
           "ctr": 0,
           "position": 9
         }
@@ -113,14 +100,14 @@
       {
         "page": "/best-quit-smoking-app-for-beginners",
         "clicks": 0,
-        "impressions": 130,
+        "impressions": 112,
         "ctr": 0,
-        "position": 8.7,
+        "position": 8.5,
         "prev": {
           "clicks": 0,
-          "impressions": 143,
+          "impressions": 161,
           "ctr": 0,
-          "position": 10.6
+          "position": 10.5
         }
       }
     ],
@@ -129,14 +116,14 @@
         "query": "quit smoking medication",
         "page": "/quit-smoking-medication",
         "clicks": 0,
-        "impressions": 38,
+        "impressions": 35,
         "ctr": 0,
-        "position": 23.8,
+        "position": 23,
         "prev": {
           "clicks": 0,
-          "impressions": 38,
+          "impressions": 41,
           "ctr": 0,
-          "position": 22.7
+          "position": 23.5
         }
       },
       {
@@ -196,12 +183,12 @@
         "clicks": 0,
         "impressions": 12,
         "ctr": 0,
-        "position": 19.4,
+        "position": 12.8,
         "prev": {
           "clicks": 0,
-          "impressions": 59,
+          "impressions": 60,
           "ctr": 0,
-          "position": 67
+          "position": 67.4
         }
       },
       {
@@ -241,9 +228,9 @@
         "position": 14,
         "prev": {
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 13,
           "ctr": 0,
-          "position": 6.1
+          "position": 6.4
         }
       },
       {
@@ -279,34 +266,6 @@
         "prev": null
       },
       {
-        "query": "how to quit snus",
-        "page": "/quit-zyn",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 28,
-        "prev": {
-          "clicks": 0,
-          "impressions": 6,
-          "ctr": 0,
-          "position": 37.7
-        }
-      },
-      {
-        "query": "nys quit smoking",
-        "page": "/quit-smoking-help/new-york",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 16.3,
-        "prev": {
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 37
-        }
-      },
-      {
         "query": "zyn vs cigarettes",
         "page": "/zyn-vs-cigarettes",
         "clicks": 0,
@@ -319,6 +278,15 @@
           "ctr": 0,
           "position": 24.8
         }
+      },
+      {
+        "query": "day 3 of not smoking",
+        "page": "/guides",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 21.4,
+        "prev": null
       },
       {
         "query": "how long does it take to quit smoking",
@@ -349,27 +317,32 @@
         }
       },
       {
-        "query": "how much is 20 cigarettes in the uk",
-        "page": "/calculators/united-kingdom",
+        "query": "how to quit snus",
+        "page": "/quit-zyn",
         "clicks": 0,
         "impressions": 5,
         "ctr": 0,
-        "position": 18.6,
+        "position": 27.6,
         "prev": {
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 7,
           "ctr": 0,
-          "position": 15
+          "position": 36.6
         }
       },
       {
-        "query": "new york quit smoking",
+        "query": "nys quit smoking",
         "page": "/quit-smoking-help/new-york",
         "clicks": 0,
         "impressions": 5,
         "ctr": 0,
-        "position": 23.6,
-        "prev": null
+        "position": 11.2,
+        "prev": {
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 38.7
+        }
       },
       {
         "query": "popcorn lungs",
@@ -432,40 +405,40 @@
         "query": "how to set a quit smoking date",
         "page": "/prepare-to-quit-smoking",
         "clicks": 0,
-        "impressions": 261,
+        "impressions": 260,
         "ctr": 0,
-        "position": 4.3,
+        "position": 4.9,
         "prev": {
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 19,
           "ctr": 0,
-          "position": 7.3
+          "position": 7.2
         }
       },
       {
         "query": "what are the best smoking cessation apps?",
         "page": "/best-quit-smoking-app-for-heavy-smokers",
         "clicks": 0,
-        "impressions": 210,
+        "impressions": 183,
         "ctr": 0,
         "position": 5.1,
         "prev": {
           "clicks": 0,
-          "impressions": 391,
+          "impressions": 418,
           "ctr": 0,
-          "position": 6.3
+          "position": 6.2
         }
       },
       {
         "query": "what is the best quit smoking app",
         "page": "/best-quit-smoking-app-for-heavy-smokers",
         "clicks": 0,
-        "impressions": 122,
+        "impressions": 117,
         "ctr": 0,
-        "position": 9.5,
+        "position": 9.6,
         "prev": {
           "clicks": 0,
-          "impressions": 246,
+          "impressions": 251,
           "ctr": 0,
           "position": 8.3
         }
@@ -474,28 +447,14 @@
         "query": "what are the best smoking cessation apps?",
         "page": "/best-quit-smoking-app-for-beginners",
         "clicks": 0,
-        "impressions": 102,
+        "impressions": 87,
         "ctr": 0,
-        "position": 8.5,
+        "position": 8.4,
         "prev": {
           "clicks": 0,
-          "impressions": 43,
+          "impressions": 58,
           "ctr": 0,
           "position": 8.9
-        }
-      },
-      {
-        "query": "how long does it take to quit smoking?",
-        "page": "/guides/what-happens-after-2-months",
-        "clicks": 0,
-        "impressions": 48,
-        "ctr": 0,
-        "position": 9.4,
-        "prev": {
-          "clicks": 0,
-          "impressions": 109,
-          "ctr": 0,
-          "position": 9.1
         }
       },
       {
@@ -508,43 +467,29 @@
         "prev": null
       },
       {
+        "query": "how long does it take to quit smoking?",
+        "page": "/guides/what-happens-after-2-months",
+        "clicks": 0,
+        "impressions": 46,
+        "ctr": 0,
+        "position": 9.4,
+        "prev": {
+          "clicks": 0,
+          "impressions": 111,
+          "ctr": 0,
+          "position": 9.1
+        }
+      },
+      {
         "query": "what is the best quit smoking app",
         "page": "/best-quit-smoking-app-for-beginners",
         "clicks": 0,
-        "impressions": 22,
-        "ctr": 0,
-        "position": 8.6,
-        "prev": {
-          "clicks": 0,
-          "impressions": 66,
-          "ctr": 0,
-          "position": 9
-        }
-      },
-      {
-        "query": "what happens to your body after a month of quitting smoking?",
-        "page": "/guides/what-happens-after-1-month",
-        "clicks": 0,
         "impressions": 20,
         "ctr": 0,
-        "position": 7.7,
+        "position": 8.5,
         "prev": {
           "clicks": 0,
-          "impressions": 36,
-          "ctr": 0,
-          "position": 8
-        }
-      },
-      {
-        "query": "what happens to your body after a month of quitting smoking?",
-        "page": "/guides/what-happens-after-3-weeks",
-        "clicks": 0,
-        "impressions": 20,
-        "ctr": 0,
-        "position": 8.9,
-        "prev": {
-          "clicks": 0,
-          "impressions": 53,
+          "impressions": 68,
           "ctr": 0,
           "position": 9.1
         }
@@ -585,16 +530,31 @@
         "query": "smoking cessation drugs",
         "page": "/quit-smoking-medication",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 11,
         "ctr": 0,
-        "position": 31.8,
+        "position": 34.9,
         "prev": {
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
           "position": 95
         },
-        "delta": 63.2
+        "delta": 60.1
+      },
+      {
+        "query": "nicotine withdrawal timeline",
+        "page": "/guides",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 12.8,
+        "prev": {
+          "clicks": 0,
+          "impressions": 60,
+          "ctr": 0,
+          "position": 67.4
+        },
+        "delta": 54.6
       },
       {
         "query": "how long does nicotine withdrawal last",
@@ -627,19 +587,19 @@
         "delta": -47.8
       },
       {
-        "query": "nicotine withdrawal timeline",
-        "page": "/guides",
+        "query": "smoking pills",
+        "page": "/quit-smoking-medication",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 7,
         "ctr": 0,
-        "position": 19.4,
+        "position": 65.1,
         "prev": {
           "clicks": 0,
-          "impressions": 59,
+          "impressions": 2,
           "ctr": 0,
-          "position": 67
+          "position": 20.5
         },
-        "delta": 47.6
+        "delta": -44.6
       },
       {
         "query": "stop smoking medications",
@@ -657,19 +617,34 @@
         "delta": -43.6
       },
       {
-        "query": "tobacco cessation medications",
-        "page": "/quit-smoking-medication",
+        "query": "3 weeks without smoking",
+        "page": "/guides/what-happens-after-3-weeks",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 5,
         "ctr": 0,
-        "position": 58,
+        "position": 77.6,
         "prev": {
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 7,
           "ctr": 0,
-          "position": 95
+          "position": 37.9
         },
-        "delta": 37
+        "delta": -39.7
+      },
+      {
+        "query": "3 weeks no smoking",
+        "page": "/guides/what-happens-after-3-weeks",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 78,
+        "prev": {
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 40.3
+        },
+        "delta": -37.7
       },
       {
         "query": "3 weeks not smoking",
@@ -687,6 +662,21 @@
         "delta": -36.3
       },
       {
+        "query": "smoking medication",
+        "page": "/quit-smoking-medication",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 63.7,
+        "prev": {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 28
+        },
+        "delta": -35.7
+      },
+      {
         "query": "packyears",
         "page": "/tools/pack-year-calculator",
         "clicks": 0,
@@ -702,64 +692,79 @@
         "delta": 34.6
       },
       {
+        "query": "tobacco cessation medications",
+        "page": "/quit-smoking-medication",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 61.9,
+        "prev": {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 95
+        },
+        "delta": 33.1
+      },
+      {
         "query": "day 2 of not smoking",
         "page": "/guides/what-happens-after-2-days",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "ctr": 0,
-        "position": 95.7,
+        "position": 96.1,
         "prev": {
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 6,
           "ctr": 0,
-          "position": 61.4
+          "position": 66.7
         },
-        "delta": -34.3
-      },
-      {
-        "query": "smoking pills",
-        "page": "/quit-smoking-medication",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 48.5,
-        "prev": {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 16
-        },
-        "delta": -32.5
-      },
-      {
-        "query": "smoking medication",
-        "page": "/quit-smoking-medication",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 57,
-        "prev": {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 28
-        },
-        "delta": -29
+        "delta": -29.4
       },
       {
         "query": "medication to stop smoking",
         "page": "/quit-smoking-medication",
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 30,
         "ctr": 0,
-        "position": 76.4,
+        "position": 78.8,
         "prev": {
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 10,
           "ctr": 0,
-          "position": 49.4
+          "position": 49.7
         },
-        "delta": -27
+        "delta": -29.1
+      },
+      {
+        "query": "nys quit smoking",
+        "page": "/quit-smoking-help/new-york",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 11.2,
+        "prev": {
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 38.7
+        },
+        "delta": 27.5
+      },
+      {
+        "query": "1 month smoke free",
+        "page": "/guides/what-happens-after-1-month",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 41.3,
+        "prev": {
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 15
+        },
+        "delta": -26.3
       },
       {
         "query": "smoking pack years formula",
@@ -792,6 +797,21 @@
         "delta": 23.6
       },
       {
+        "query": "stop smoking meds",
+        "page": "/quit-smoking-medication",
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 33.1,
+        "prev": {
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 10
+        },
+        "delta": -23.1
+      },
+      {
         "query": "smoking cessation pills",
         "page": "/quit-smoking-medication",
         "clicks": 0,
@@ -807,21 +827,6 @@
         "delta": -22.9
       },
       {
-        "query": "best way to quit zyn",
-        "page": "/quit-zyn",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 45,
-        "prev": {
-          "clicks": 0,
-          "impressions": 9,
-          "ctr": 0,
-          "position": 67.2
-        },
-        "delta": 22.2
-      },
-      {
         "query": "quit smoking calculator",
         "page": "/calculators/united-kingdom",
         "clicks": 0,
@@ -830,7 +835,7 @@
         "position": 66.8,
         "prev": {
           "clicks": 0,
-          "impressions": 24,
+          "impressions": 23,
           "ctr": 0,
           "position": 45.2
         },
@@ -852,109 +857,79 @@
         "delta": -21.2
       },
       {
-        "query": "stop smoking meds",
-        "page": "/quit-smoking-medication",
-        "clicks": 0,
-        "impressions": 17,
-        "ctr": 0,
-        "position": 31.1,
-        "prev": {
-          "clicks": 0,
-          "impressions": 3,
-          "ctr": 0,
-          "position": 10
-        },
-        "delta": -21.1
-      },
-      {
-        "query": "nys quit smoking",
-        "page": "/quit-smoking-help/new-york",
+        "query": "best way to quit zyn",
+        "page": "/quit-zyn",
         "clicks": 0,
         "impressions": 6,
         "ctr": 0,
-        "position": 16.3,
+        "position": 45,
         "prev": {
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 8,
           "ctr": 0,
-          "position": 37
+          "position": 65.4
         },
-        "delta": 20.7
+        "delta": 20.4
       },
       {
-        "query": "no smoking timeline",
-        "page": "/quit-smoking-timeline",
+        "query": "wellbutrin to quit smoking",
+        "page": "/quit-smoking-with-bupropion",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 10,
         "ctr": 0,
-        "position": 87.4,
+        "position": 44.7,
         "prev": {
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 4,
           "ctr": 0,
-          "position": 68.2
+          "position": 24.5
         },
-        "delta": -19.2
+        "delta": -20.2
       },
       {
         "query": "how to quit nicotine pouches",
         "page": "/quit-zyn",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 8,
         "ctr": 0,
-        "position": 68.7,
+        "position": 68.9,
         "prev": {
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 14,
           "ctr": 0,
-          "position": 87.7
+          "position": 86.2
         },
-        "delta": 19
+        "delta": 17.3
       },
       {
         "query": "pack year formula",
         "page": "/tools/pack-year-calculator",
         "clicks": 0,
-        "impressions": 34,
+        "impressions": 33,
         "ctr": 0,
         "position": 73.2,
         "prev": {
           "clicks": 0,
-          "impressions": 30,
+          "impressions": 29,
           "ctr": 0,
-          "position": 54.7
+          "position": 57
         },
-        "delta": -18.5
+        "delta": -16.2
       },
       {
-        "query": "pack year history calculator",
+        "query": "lung cancer screening pack years",
         "page": "/tools/pack-year-calculator",
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 56,
         "ctr": 0,
-        "position": 58.5,
+        "position": 73.2,
         "prev": {
           "clicks": 0,
-          "impressions": 32,
+          "impressions": 24,
           "ctr": 0,
-          "position": 44.2
+          "position": 87.7
         },
-        "delta": -14.3
-      },
-      {
-        "query": "smoking pack years calculator",
-        "page": "/tools/pack-year-calculator",
-        "clicks": 0,
-        "impressions": 34,
-        "ctr": 0,
-        "position": 62,
-        "prev": {
-          "clicks": 0,
-          "impressions": 32,
-          "ctr": 0,
-          "position": 47.7
-        },
-        "delta": -14.3
+        "delta": 14.5
       },
       {
         "query": "zyn vs smoking",
@@ -987,94 +962,109 @@
         "delta": -13.7
       },
       {
-        "query": "pack year calculator",
+        "query": "pack year history calculator",
         "page": "/tools/pack-year-calculator",
         "clicks": 0,
-        "impressions": 49,
+        "impressions": 31,
         "ctr": 0,
-        "position": 60.8,
+        "position": 58.4,
         "prev": {
           "clicks": 0,
-          "impressions": 54,
+          "impressions": 32,
           "ctr": 0,
-          "position": 47.2
+          "position": 45.4
         },
-        "delta": -13.6
-      },
-      {
-        "query": "lung cancer screening pack years",
-        "page": "/tools/pack-year-calculator",
-        "clicks": 0,
-        "impressions": 52,
-        "ctr": 0,
-        "position": 74.3,
-        "prev": {
-          "clicks": 0,
-          "impressions": 22,
-          "ctr": 0,
-          "position": 87.7
-        },
-        "delta": 13.4
-      },
-      {
-        "query": "how to quit zyn",
-        "page": "/quit-zyn",
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 63,
-        "prev": {
-          "clicks": 0,
-          "impressions": 17,
-          "ctr": 0,
-          "position": 75.5
-        },
-        "delta": 12.5
+        "delta": -13
       },
       {
         "query": "5 days no smoking",
         "page": "/guides/what-happens-after-5-days",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 8,
         "ctr": 0,
-        "position": 76,
+        "position": 76.3,
         "prev": {
           "clicks": 0,
           "impressions": 5,
           "ctr": 0,
           "position": 63.8
         },
-        "delta": -12.2
+        "delta": -12.5
       },
       {
-        "query": "pack years smoking calculator",
+        "query": "no smoking timeline",
+        "page": "/quit-smoking-timeline",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 86.4,
+        "prev": {
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 73.9
+        },
+        "delta": -12.5
+      },
+      {
+        "query": "smoking pack years calculator",
         "page": "/tools/pack-year-calculator",
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 34,
         "ctr": 0,
-        "position": 60.7,
+        "position": 61.8,
         "prev": {
           "clicks": 0,
           "impressions": 31,
           "ctr": 0,
-          "position": 48.8
+          "position": 49.5
         },
-        "delta": -11.9
+        "delta": -12.3
       },
       {
-        "query": "wellbutrin to quit smoking",
-        "page": "/quit-smoking-with-bupropion",
+        "query": "day 5 no smoking",
+        "page": "/guides/what-happens-after-5-days",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 9,
         "ctr": 0,
-        "position": 41.4,
+        "position": 87.8,
         "prev": {
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 5,
           "ctr": 0,
-          "position": 30
+          "position": 75.6
         },
-        "delta": -11.4
+        "delta": -12.2
+      },
+      {
+        "query": "pack year calculator",
+        "page": "/tools/pack-year-calculator",
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 60.5,
+        "prev": {
+          "clicks": 0,
+          "impressions": 53,
+          "ctr": 0,
+          "position": 49.2
+        },
+        "delta": -11.3
+      },
+      {
+        "query": "best way to quit zyns",
+        "page": "/quit-zyn",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 77.2,
+        "prev": {
+          "clicks": 0,
+          "impressions": 14,
+          "ctr": 0,
+          "position": 66.1
+        },
+        "delta": -11.1
       },
       {
         "query": "smoking cessation medication",
@@ -1092,17 +1082,32 @@
         "delta": -10.8
       },
       {
-        "query": "day 5 no smoking",
-        "page": "/guides/what-happens-after-5-days",
+        "query": "how to quit zyn",
+        "page": "/quit-zyn",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 8,
         "ctr": 0,
-        "position": 86.2,
+        "position": 63,
         "prev": {
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 15,
           "ctr": 0,
-          "position": 75.6
+          "position": 73.6
+        },
+        "delta": 10.6
+      },
+      {
+        "query": "pack years smoking calculator",
+        "page": "/tools/pack-year-calculator",
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 60.7,
+        "prev": {
+          "clicks": 0,
+          "impressions": 30,
+          "ctr": 0,
+          "position": 50.1
         },
         "delta": -10.6
       },
@@ -1125,76 +1130,16 @@
         "query": "pack year history",
         "page": "/tools/pack-year-calculator",
         "clicks": 0,
-        "impressions": 30,
+        "impressions": 29,
         "ctr": 0,
-        "position": 72.1,
+        "position": 72.2,
         "prev": {
           "clicks": 0,
-          "impressions": 34,
+          "impressions": 35,
           "ctr": 0,
-          "position": 61.6
+          "position": 62.5
         },
-        "delta": -10.5
-      },
-      {
-        "query": "stopping smoking timeline",
-        "page": "/quit-smoking-timeline",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 89.7,
-        "prev": {
-          "clicks": 0,
-          "impressions": 8,
-          "ctr": 0,
-          "position": 79.4
-        },
-        "delta": -10.3
-      },
-      {
-        "query": "smoking cost calculator",
-        "page": "/calculators/united-states",
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 50.9,
-        "prev": {
-          "clicks": 0,
-          "impressions": 6,
-          "ctr": 0,
-          "position": 40.7
-        },
-        "delta": -10.2
-      },
-      {
-        "query": "best way to quit zyns",
-        "page": "/quit-zyn",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 75.6,
-        "prev": {
-          "clicks": 0,
-          "impressions": 14,
-          "ctr": 0,
-          "position": 65.5
-        },
-        "delta": -10.1
-      },
-      {
-        "query": "how to quit snus",
-        "page": "/quit-zyn",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 28,
-        "prev": {
-          "clicks": 0,
-          "impressions": 6,
-          "ctr": 0,
-          "position": 37.7
-        },
-        "delta": 9.7
+        "delta": -9.7
       },
       {
         "query": "best stop smoking app",
@@ -1212,34 +1157,49 @@
         "delta": 9.5
       },
       {
-        "query": "how to work out pack years",
-        "page": "/tools/pack-year-calculator",
+        "query": "how to quit snus",
+        "page": "/quit-zyn",
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 5,
         "ctr": 0,
-        "position": 65.3,
+        "position": 27.6,
         "prev": {
           "clicks": 0,
-          "impressions": 35,
+          "impressions": 7,
           "ctr": 0,
-          "position": 56.2
+          "position": 36.6
         },
-        "delta": -9.1
+        "delta": 9
       },
       {
-        "query": "pack years calculator",
-        "page": "/tools/pack-year-calculator",
+        "query": "smoking cost calculator",
+        "page": "/calculators/united-states",
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 8,
         "ctr": 0,
-        "position": 56.3,
+        "position": 50.3,
         "prev": {
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 7,
           "ctr": 0,
-          "position": 47.6
+          "position": 41.6
         },
         "delta": -8.7
+      },
+      {
+        "query": "smoking cessation timeline",
+        "page": "/quit-smoking-timeline",
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 87.7,
+        "prev": {
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0,
+          "position": 79.3
+        },
+        "delta": -8.4
       },
       {
         "query": "stoppen met roken dag 5",
@@ -1257,19 +1217,19 @@
         "delta": 8.4
       },
       {
-        "query": "bupropion smoking cessation dose",
-        "page": "/quit-smoking-with-bupropion",
+        "query": "stopping smoking timeline",
+        "page": "/quit-smoking-timeline",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 5,
         "ctr": 0,
-        "position": 14,
+        "position": 88.8,
         "prev": {
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 8,
           "ctr": 0,
-          "position": 6.1
+          "position": 80.5
         },
-        "delta": -7.9
+        "delta": -8.3
       },
       {
         "query": "death row vs zyn",
@@ -1287,17 +1247,32 @@
         "delta": 7.9
       },
       {
-        "query": "smoking cessation timeline",
-        "page": "/quit-smoking-timeline",
+        "query": "how to work out pack years",
+        "page": "/tools/pack-year-calculator",
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 32,
         "ctr": 0,
-        "position": 87.7,
+        "position": 64.7,
         "prev": {
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 35,
           "ctr": 0,
-          "position": 80.1
+          "position": 56.9
+        },
+        "delta": -7.8
+      },
+      {
+        "query": "bupropion smoking cessation dose",
+        "page": "/quit-smoking-with-bupropion",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 14,
+        "prev": {
+          "clicks": 0,
+          "impressions": 13,
+          "ctr": 0,
+          "position": 6.4
         },
         "delta": -7.6
       },
@@ -1332,64 +1307,19 @@
         "delta": -7.5
       },
       {
-        "query": "stop smoking timetable",
-        "page": "/quit-smoking-timeline",
+        "query": "pack years calculator",
+        "page": "/tools/pack-year-calculator",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 16,
         "ctr": 0,
-        "position": 92.4,
+        "position": 56.1,
         "prev": {
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 16,
           "ctr": 0,
-          "position": 85
-        },
-        "delta": -7.4
-      },
-      {
-        "query": "day two of not smoking",
-        "page": "/guides/what-happens-after-2-days",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 94.2,
-        "prev": {
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 87
+          "position": 48.9
         },
         "delta": -7.2
-      },
-      {
-        "query": "stop smoking timeline",
-        "page": "/quit-smoking-timeline",
-        "clicks": 0,
-        "impressions": 27,
-        "ctr": 0,
-        "position": 88.8,
-        "prev": {
-          "clicks": 0,
-          "impressions": 48,
-          "ctr": 0,
-          "position": 81.6
-        },
-        "delta": -7.2
-      },
-      {
-        "query": "quit smoking timeline",
-        "page": "/quit-smoking-timeline",
-        "clicks": 0,
-        "impressions": 96,
-        "ctr": 0,
-        "position": 87.4,
-        "prev": {
-          "clicks": 0,
-          "impressions": 96,
-          "ctr": 0,
-          "position": 80.4
-        },
-        "delta": -7
       },
       {
         "query": "how long does it take to quit smoking",
@@ -1437,6 +1367,21 @@
         "delta": 6.8
       },
       {
+        "query": "quit smoking timeline",
+        "page": "/quit-smoking-timeline",
+        "clicks": 0,
+        "impressions": 86,
+        "ctr": 0,
+        "position": 87.7,
+        "prev": {
+          "clicks": 0,
+          "impressions": 101,
+          "ctr": 0,
+          "position": 81
+        },
+        "delta": -6.7
+      },
+      {
         "query": "smoking cessation day 5",
         "page": "/guides/what-happens-after-5-days",
         "clicks": 0,
@@ -1470,76 +1415,76 @@
         "query": "the best quit smoking app",
         "page": "/best-quit-smoking-apps",
         "clicks": 0,
-        "impressions": 51,
+        "impressions": 47,
         "ctr": 0,
-        "position": 62.9,
+        "position": 62.8,
         "prev": {
           "clicks": 0,
-          "impressions": 41,
+          "impressions": 45,
           "ctr": 0,
-          "position": 69
+          "position": 68.6
         },
-        "delta": 6.1
-      },
-      {
-        "query": "smoking quit timeline",
-        "page": "/quit-smoking-timeline",
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 89.6,
-        "prev": {
-          "clicks": 0,
-          "impressions": 4,
-          "ctr": 0,
-          "position": 83.8
-        },
-        "delta": -5.8
+        "delta": 5.8
       },
       {
         "query": "5 days without smoking",
         "page": "/guides/what-happens-after-5-days",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 8,
         "ctr": 0,
-        "position": 83,
+        "position": 83.1,
         "prev": {
           "clicks": 0,
           "impressions": 6,
           "ctr": 0,
           "position": 77.7
         },
-        "delta": -5.3
+        "delta": -5.4
       },
       {
-        "query": "quitting cigarettes timeline",
-        "page": "/quit-smoking-timeline",
+        "query": "good quit smoking apps",
+        "page": "/best-quit-smoking-apps",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 6,
         "ctr": 0,
-        "position": 88.5,
+        "position": 67.2,
         "prev": {
           "clicks": 0,
-          "impressions": 21,
+          "impressions": 4,
           "ctr": 0,
-          "position": 83.4
+          "position": 61.8
         },
-        "delta": -5.1
+        "delta": -5.4
       },
       {
         "query": "quitting smoking timeline",
         "page": "/quit-smoking-timeline",
         "clicks": 0,
-        "impressions": 37,
+        "impressions": 36,
         "ctr": 0,
-        "position": 88.9,
+        "position": 88.7,
         "prev": {
           "clicks": 0,
-          "impressions": 64,
+          "impressions": 63,
+          "ctr": 0,
+          "position": 83.7
+        },
+        "delta": -5
+      },
+      {
+        "query": "stop smoking timeline",
+        "page": "/quit-smoking-timeline",
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 88.8,
+        "prev": {
+          "clicks": 0,
+          "impressions": 41,
           "ctr": 0,
           "position": 83.8
         },
-        "delta": -5.1
+        "delta": -5
       }
     ],
     "newQueries": [
@@ -1583,9 +1528,9 @@
         "query": "day 3 of not smoking",
         "page": "/guides/what-happens-after-3-weeks",
         "clicks": 0,
-        "impressions": 20,
+        "impressions": 21,
         "ctr": 0,
-        "position": 93.3,
+        "position": 93.1,
         "prev": null
       },
       {
@@ -1742,15 +1687,6 @@
         "prev": null
       },
       {
-        "query": "1 month smoke free",
-        "page": "/guides/what-happens-after-1-month",
-        "clicks": 0,
-        "impressions": 9,
-        "ctr": 0,
-        "position": 38.3,
-        "prev": null
-      },
-      {
         "query": "how to compute pack years",
         "page": "/tools/pack-year-calculator",
         "clicks": 0,
@@ -1766,6 +1702,15 @@
         "impressions": 9,
         "ctr": 0,
         "position": 43.9,
+        "prev": null
+      },
+      {
+        "query": "stop smoking app",
+        "page": "/best-quit-smoking-apps",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 60.9,
         "prev": null
       },
       {
@@ -1859,15 +1804,6 @@
         "prev": null
       },
       {
-        "query": "free patches",
-        "page": "/quit-smoking-help",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 80.1,
-        "prev": null
-      },
-      {
         "query": "how to calculate pack years for smoking",
         "page": "/tools/pack-year-calculator",
         "clicks": 0,
@@ -1895,6 +1831,15 @@
         "prev": null
       },
       {
+        "query": "pills to quit smoking",
+        "page": "/quit-smoking-medication",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 49.9,
+        "prev": null
+      },
+      {
         "query": "popcorn lungs from vape",
         "page": "/popcorn-lung-vaping",
         "clicks": 0,
@@ -1910,6 +1855,15 @@
         "impressions": 7,
         "ctr": 0,
         "position": 54,
+        "prev": null
+      },
+      {
+        "query": "what smoking cessation products do doctors recommend?",
+        "page": "/quit-smoking-medication",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 8.7,
         "prev": null
       },
       {
@@ -1967,15 +1921,6 @@
         "prev": null
       },
       {
-        "query": "what smoking cessation products do doctors recommend?",
-        "page": "/quit-smoking-medication",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 8.8,
-        "prev": null
-      },
-      {
         "query": "2 months no smoking benefits",
         "page": "/guides/what-happens-after-2-months",
         "clicks": 0,
@@ -2021,6 +1966,15 @@
         "prev": null
       },
       {
+        "query": "day 3 of not smoking",
+        "page": "/guides",
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 21.4,
+        "prev": null
+      },
+      {
         "query": "free smoking cessation program",
         "page": "/quit-smoking-help",
         "clicks": 0,
@@ -2057,30 +2011,12 @@
         "prev": null
       },
       {
-        "query": "new york quit smoking",
-        "page": "/quit-smoking-help/new-york",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 23.6,
-        "prev": null
-      },
-      {
         "query": "nicotine blood",
         "page": "/how-long-does-nicotine-stay-in-your-system",
         "clicks": 0,
         "impressions": 5,
         "ctr": 0,
         "position": 53.6,
-        "prev": null
-      },
-      {
-        "query": "nyc quit smoking",
-        "page": "/quit-smoking-help/new-york",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 39.4,
         "prev": null
       },
       {
@@ -2120,15 +2056,6 @@
         "prev": null
       },
       {
-        "query": "stop smoking app",
-        "page": "/best-quit-smoking-apps",
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 61.6,
-        "prev": null
-      },
-      {
         "query": "stop smoking medicine",
         "page": "/quit-smoking-medication",
         "clicks": 0,
@@ -2162,13 +2089,13 @@
         "pages": [
           {
             "page": "/best-quit-smoking-app-for-heavy-smokers",
-            "impressions": 210,
+            "impressions": 183,
             "position": 5.1
           },
           {
             "page": "/best-quit-smoking-app-for-beginners",
-            "impressions": 102,
-            "position": 8.5
+            "impressions": 87,
+            "position": 8.4
           }
         ]
       },
@@ -2177,28 +2104,13 @@
         "pages": [
           {
             "page": "/best-quit-smoking-app-for-heavy-smokers",
-            "impressions": 122,
-            "position": 9.5
+            "impressions": 117,
+            "position": 9.6
           },
           {
             "page": "/best-quit-smoking-app-for-beginners",
-            "impressions": 22,
-            "position": 8.6
-          }
-        ]
-      },
-      {
-        "query": "what happens to your body after a month of quitting smoking?",
-        "pages": [
-          {
-            "page": "/guides/what-happens-after-1-month",
             "impressions": 20,
-            "position": 7.7
-          },
-          {
-            "page": "/guides/what-happens-after-3-weeks",
-            "impressions": 20,
-            "position": 8.9
+            "position": 8.5
           }
         ]
       },
@@ -2223,14 +2135,14 @@
     {
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
-      "impressions": 1163,
+      "impressions": 1145,
       "ctr": 0,
-      "position": 67.5,
+      "position": 67.3,
       "prev": {
         "clicks": 0,
-        "impressions": 850,
+        "impressions": 874,
         "ctr": 0,
-        "position": 60.4
+        "position": 61.7
       }
     },
     {
@@ -2244,92 +2156,92 @@
     {
       "page": "/quit-smoking-medication",
       "clicks": 0,
-      "impressions": 529,
+      "impressions": 542,
       "ctr": 0,
-      "position": 43.5,
+      "position": 44.8,
       "prev": {
         "clicks": 0,
-        "impressions": 118,
+        "impressions": 132,
         "ctr": 0,
-        "position": 32.9
+        "position": 33
       }
     },
     {
       "page": "/quit-smoking-timeline",
       "clicks": 1,
-      "impressions": 501,
-      "ctr": 0.002,
-      "position": 82.5,
+      "impressions": 474,
+      "ctr": 0.0021,
+      "position": 82.3,
       "prev": {
         "clicks": 1,
-        "impressions": 581,
-        "ctr": 0.0017,
-        "position": 64.3
+        "impressions": 567,
+        "ctr": 0.0018,
+        "position": 65
       }
     },
     {
       "page": "/guides/what-happens-after-2-months",
       "clicks": 0,
-      "impressions": 407,
+      "impressions": 416,
       "ctr": 0,
-      "position": 52.6,
+      "position": 53.4,
       "prev": {
         "clicks": 0,
-        "impressions": 315,
+        "impressions": 325,
         "ctr": 0,
-        "position": 22.5
-      }
-    },
-    {
-      "page": "/best-quit-smoking-app-for-heavy-smokers",
-      "clicks": 0,
-      "impressions": 394,
-      "ctr": 0,
-      "position": 7.6,
-      "prev": {
-        "clicks": 0,
-        "impressions": 807,
-        "ctr": 0,
-        "position": 10
+        "position": 23.7
       }
     },
     {
       "page": "/guides/diarrhea",
       "clicks": 5,
-      "impressions": 387,
-      "ctr": 0.0129,
-      "position": 11.3,
+      "impressions": 378,
+      "ctr": 0.0132,
+      "position": 12,
       "prev": {
         "clicks": 2,
-        "impressions": 456,
-        "ctr": 0.0044,
+        "impressions": 447,
+        "ctr": 0.0045,
         "position": 8.2
       }
     },
     {
       "page": "/prepare-to-quit-smoking",
       "clicks": 0,
-      "impressions": 370,
+      "impressions": 377,
       "ctr": 0,
-      "position": 9.6,
+      "position": 10.6,
       "prev": {
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 37,
         "ctr": 0,
-        "position": 8.7
+        "position": 8.2
       }
     },
     {
       "page": "/guides",
       "clicks": 0,
-      "impressions": 365,
+      "impressions": 364,
       "ctr": 0,
-      "position": 35,
+      "position": 34.5,
       "prev": {
         "clicks": 0,
         "impressions": 1023,
         "ctr": 0,
-        "position": 32
+        "position": 31.7
+      }
+    },
+    {
+      "page": "/best-quit-smoking-app-for-heavy-smokers",
+      "clicks": 0,
+      "impressions": 357,
+      "ctr": 0,
+      "position": 7.6,
+      "prev": {
+        "clicks": 0,
+        "impressions": 843,
+        "ctr": 0,
+        "position": 9.8
       }
     },
     {
@@ -2343,103 +2255,103 @@
     {
       "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
-      "impressions": 322,
+      "impressions": 329,
       "ctr": 0,
-      "position": 63.2,
+      "position": 66.5,
       "prev": {
         "clicks": 1,
-        "impressions": 413,
+        "impressions": 415,
         "ctr": 0.0024,
-        "position": 22.1
+        "position": 21.4
       }
     },
     {
       "page": "/quit-smoking-help",
       "clicks": 1,
-      "impressions": 291,
+      "impressions": 298,
       "ctr": 0.0034,
-      "position": 73.8,
+      "position": 73.4,
       "prev": {
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 24,
         "ctr": 0,
-        "position": 44.8
+        "position": 52.4
       }
     },
     {
       "page": "/best-quit-smoking-apps",
       "clicks": 0,
-      "impressions": 248,
+      "impressions": 251,
       "ctr": 0,
       "position": 61.6,
       "prev": {
         "clicks": 2,
-        "impressions": 156,
-        "ctr": 0.0128,
-        "position": 53.2
+        "impressions": 163,
+        "ctr": 0.0123,
+        "position": 54.8
       }
     },
     {
       "page": "/quit-zyn",
       "clicks": 0,
-      "impressions": 229,
+      "impressions": 226,
       "ctr": 0,
       "position": 62.4,
       "prev": {
         "clicks": 0,
-        "impressions": 230,
+        "impressions": 221,
         "ctr": 0,
-        "position": 62.5
-      }
-    },
-    {
-      "page": "/guides/what-happens-after-1-month",
-      "clicks": 0,
-      "impressions": 212,
-      "ctr": 0,
-      "position": 52.6,
-      "prev": {
-        "clicks": 0,
-        "impressions": 112,
-        "ctr": 0,
-        "position": 21.5
-      }
-    },
-    {
-      "page": "/zyn-vs-cigarettes",
-      "clicks": 0,
-      "impressions": 207,
-      "ctr": 0,
-      "position": 30,
-      "prev": {
-        "clicks": 0,
-        "impressions": 246,
-        "ctr": 0,
-        "position": 11.8
+        "position": 62.4
       }
     },
     {
       "page": "/guides/what-happens-after-5-days",
       "clicks": 0,
-      "impressions": 204,
+      "impressions": 215,
       "ctr": 0,
-      "position": 54.2,
+      "position": 57,
       "prev": {
         "clicks": 0,
-        "impressions": 79,
+        "impressions": 84,
         "ctr": 0,
-        "position": 58.2
+        "position": 55.9
+      }
+    },
+    {
+      "page": "/guides/what-happens-after-1-month",
+      "clicks": 0,
+      "impressions": 205,
+      "ctr": 0,
+      "position": 52.6,
+      "prev": {
+        "clicks": 0,
+        "impressions": 120,
+        "ctr": 0,
+        "position": 23.7
+      }
+    },
+    {
+      "page": "/zyn-vs-cigarettes",
+      "clicks": 0,
+      "impressions": 202,
+      "ctr": 0,
+      "position": 30.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 248,
+        "ctr": 0,
+        "position": 12.7
       }
     },
     {
       "page": "/guides/night-sweats",
       "clicks": 0,
-      "impressions": 181,
+      "impressions": 193,
       "ctr": 0,
       "position": 9,
       "prev": {
         "clicks": 0,
-        "impressions": 96,
+        "impressions": 98,
         "ctr": 0,
         "position": 9
       }
@@ -2447,27 +2359,14 @@
     {
       "page": "/guides/what-happens-after-2-days",
       "clicks": 0,
-      "impressions": 152,
+      "impressions": 162,
       "ctr": 0,
-      "position": 57.5,
+      "position": 59.4,
       "prev": {
         "clicks": 0,
-        "impressions": 262,
+        "impressions": 266,
         "ctr": 0,
-        "position": 10.3
-      }
-    },
-    {
-      "page": "/quit-smoking-help/new-york",
-      "clicks": 0,
-      "impressions": 150,
-      "ctr": 0,
-      "position": 37.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 58,
-        "ctr": 0,
-        "position": 35
+        "position": 12.3
       }
     },
     {
@@ -2478,9 +2377,9 @@
       "position": 51,
       "prev": {
         "clicks": 0,
-        "impressions": 98,
+        "impressions": 107,
         "ctr": 0,
-        "position": 54.1
+        "position": 52.3
       }
     },
     {
@@ -2492,16 +2391,29 @@
       "prev": null
     },
     {
-      "page": "/best-quit-smoking-app-for-beginners",
+      "page": "/quit-smoking-help/new-york",
       "clicks": 0,
-      "impressions": 130,
+      "impressions": 122,
       "ctr": 0,
-      "position": 8.7,
+      "position": 36.1,
       "prev": {
         "clicks": 0,
-        "impressions": 143,
+        "impressions": 87,
         "ctr": 0,
-        "position": 10.6
+        "position": 38.6
+      }
+    },
+    {
+      "page": "/best-quit-smoking-app-for-beginners",
+      "clicks": 0,
+      "impressions": 112,
+      "ctr": 0,
+      "position": 8.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 161,
+        "ctr": 0,
+        "position": 10.5
       }
     },
     {
@@ -2509,77 +2421,77 @@
       "clicks": 1,
       "impressions": 104,
       "ctr": 0.0096,
-      "position": 43.3,
+      "position": 44,
       "prev": {
         "clicks": 4,
-        "impressions": 158,
-        "ctr": 0.0253,
-        "position": 9.5
+        "impressions": 151,
+        "ctr": 0.0265,
+        "position": 9.7
       }
     },
     {
       "page": "/calculators/united-kingdom",
       "clicks": 0,
-      "impressions": 102,
+      "impressions": 101,
       "ctr": 0,
-      "position": 45.3,
+      "position": 45.6,
       "prev": {
         "clicks": 0,
-        "impressions": 112,
+        "impressions": 109,
         "ctr": 0,
-        "position": 35.3
-      }
-    },
-    {
-      "page": "/quit-smoking-with-bupropion",
-      "clicks": 0,
-      "impressions": 69,
-      "ctr": 0,
-      "position": 40.6,
-      "prev": {
-        "clicks": 0,
-        "impressions": 98,
-        "ctr": 0,
-        "position": 54.1
+        "position": 34.7
       }
     },
     {
       "page": "/tools/money-saved",
       "clicks": 0,
-      "impressions": 61,
+      "impressions": 63,
       "ctr": 0,
-      "position": 54,
+      "position": 53.9,
       "prev": {
         "clicks": 0,
-        "impressions": 70,
+        "impressions": 65,
         "ctr": 0,
-        "position": 39.1
+        "position": 39.2
+      }
+    },
+    {
+      "page": "/quit-smoking-with-bupropion",
+      "clicks": 0,
+      "impressions": 60,
+      "ctr": 0,
+      "position": 41.7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 52.3
       }
     },
     {
       "page": "/zyn-withdrawal",
       "clicks": 0,
-      "impressions": 60,
+      "impressions": 58,
       "ctr": 0,
-      "position": 14.9,
+      "position": 15.1,
       "prev": {
         "clicks": 1,
-        "impressions": 75,
-        "ctr": 0.0133,
+        "impressions": 76,
+        "ctr": 0.0132,
         "position": 9.6
       }
     },
     {
       "page": "/calculators/australia",
       "clicks": 0,
-      "impressions": 54,
+      "impressions": 55,
       "ctr": 0,
-      "position": 59.1,
+      "position": 58.1,
       "prev": {
         "clicks": 0,
-        "impressions": 50,
+        "impressions": 49,
         "ctr": 0,
-        "position": 43.9
+        "position": 44.7
       }
     },
     {
@@ -2593,14 +2505,35 @@
     {
       "page": "/guides/what-happens-after-3-days",
       "clicks": 0,
-      "impressions": 50,
+      "impressions": 51,
       "ctr": 0,
-      "position": 9.1,
+      "position": 8.9,
       "prev": {
         "clicks": 0,
-        "impressions": 46,
+        "impressions": 47,
         "ctr": 0,
-        "position": 6.4
+        "position": 6.7
+      }
+    },
+    {
+      "page": "/zyn-vs-vaping",
+      "clicks": 0,
+      "impressions": 37,
+      "ctr": 0,
+      "position": 46.6,
+      "prev": null
+    },
+    {
+      "page": "/calculators/united-states",
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 55.1,
+      "prev": {
+        "clicks": 0,
+        "impressions": 48,
+        "ctr": 0,
+        "position": 44.9
       }
     },
     {
@@ -2611,35 +2544,35 @@
       "position": 8.7,
       "prev": {
         "clicks": 2,
-        "impressions": 172,
-        "ctr": 0.0116,
-        "position": 6.6
-      }
-    },
-    {
-      "page": "/calculators/united-states",
-      "clicks": 0,
-      "impressions": 35,
-      "ctr": 0,
-      "position": 54.4,
-      "prev": {
-        "clicks": 0,
-        "impressions": 47,
-        "ctr": 0,
-        "position": 44.1
+        "impressions": 162,
+        "ctr": 0.0123,
+        "position": 6.8
       }
     },
     {
       "page": "/guides/sore-gums",
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 35,
       "ctr": 0,
-      "position": 54.8,
+      "position": 55.8,
       "prev": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 7.7
+        "position": 6
+      }
+    },
+    {
+      "page": "/guides/heart-palpitations",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 50.2,
+      "prev": {
+        "clicks": 1,
+        "impressions": 28,
+        "ctr": 0.0357,
+        "position": 9
       }
     },
     {
@@ -2651,37 +2584,16 @@
       "prev": null
     },
     {
-      "page": "/guides/heart-palpitations",
-      "clicks": 0,
-      "impressions": 28,
-      "ctr": 0,
-      "position": 48.3,
-      "prev": {
-        "clicks": 1,
-        "impressions": 34,
-        "ctr": 0.0294,
-        "position": 9
-      }
-    },
-    {
-      "page": "/zyn-vs-vaping",
-      "clicks": 0,
-      "impressions": 24,
-      "ctr": 0,
-      "position": 48.1,
-      "prev": null
-    },
-    {
       "page": "/",
       "clicks": 1,
-      "impressions": 22,
-      "ctr": 0.0455,
+      "impressions": 24,
+      "ctr": 0.0417,
       "position": 5.3,
       "prev": {
         "clicks": 0,
-        "impressions": 53,
+        "impressions": 50,
         "ctr": 0,
-        "position": 5.3
+        "position": 5.5
       }
     },
     {
@@ -2692,9 +2604,9 @@
       "position": 70.3,
       "prev": {
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 13,
         "ctr": 0,
-        "position": 10
+        "position": 10.5
       }
     },
     {
@@ -2714,19 +2626,6 @@
       "prev": null
     },
     {
-      "page": "/quit-smoking-help/north-dakota",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 38.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 21.9
-      }
-    },
-    {
       "page": "/tools",
       "clicks": 0,
       "impressions": 12,
@@ -2740,16 +2639,16 @@
       }
     },
     {
-      "page": "/nicotine-patch-side-effects",
+      "page": "/quit-smoking-help/north-dakota",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 11,
       "ctr": 0,
-      "position": 71,
+      "position": 41.4,
       "prev": {
-        "clicks": 1,
-        "impressions": 15,
-        "ctr": 0.0667,
-        "position": 8.9
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 20.2
       }
     },
     {
@@ -2774,16 +2673,29 @@
       }
     },
     {
-      "page": "/quit-smoking-help/connecticut",
+      "page": "/nicotine-patch-side-effects",
       "clicks": 0,
       "impressions": 9,
       "ctr": 0,
-      "position": 44.6,
+      "position": 70.1,
+      "prev": {
+        "clicks": 1,
+        "impressions": 16,
+        "ctr": 0.0625,
+        "position": 13.3
+      }
+    },
+    {
+      "page": "/quit-smoking-help/connecticut",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 48.8,
       "prev": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 6,
         "ctr": 0,
-        "position": 20.6
+        "position": 19
       }
     },
     {
@@ -2831,19 +2743,6 @@
         "impressions": 8,
         "ctr": 0,
         "position": 5.6
-      }
-    },
-    {
-      "page": "/how-to-stop-a-relapse",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 10.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 7.5
       }
     },
     {
@@ -2895,6 +2794,19 @@
         "ctr": 0,
         "position": 40.9
       }
+    },
+    {
+      "page": "/how-to-stop-a-relapse",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10.5
+      }
     }
   ],
   "queryPages": [
@@ -2902,40 +2814,40 @@
       "query": "how to set a quit smoking date",
       "page": "/prepare-to-quit-smoking",
       "clicks": 0,
-      "impressions": 261,
+      "impressions": 260,
       "ctr": 0,
-      "position": 4.3,
+      "position": 4.9,
       "prev": {
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 19,
         "ctr": 0,
-        "position": 7.3
+        "position": 7.2
       }
     },
     {
       "query": "what are the best smoking cessation apps?",
       "page": "/best-quit-smoking-app-for-heavy-smokers",
       "clicks": 0,
-      "impressions": 210,
+      "impressions": 183,
       "ctr": 0,
       "position": 5.1,
       "prev": {
         "clicks": 0,
-        "impressions": 391,
+        "impressions": 418,
         "ctr": 0,
-        "position": 6.3
+        "position": 6.2
       }
     },
     {
       "query": "what is the best quit smoking app",
       "page": "/best-quit-smoking-app-for-heavy-smokers",
       "clicks": 0,
-      "impressions": 122,
+      "impressions": 117,
       "ctr": 0,
-      "position": 9.5,
+      "position": 9.6,
       "prev": {
         "clicks": 0,
-        "impressions": 246,
+        "impressions": 251,
         "ctr": 0,
         "position": 8.3
       }
@@ -2944,12 +2856,12 @@
       "query": "what are the best smoking cessation apps?",
       "page": "/best-quit-smoking-app-for-beginners",
       "clicks": 0,
-      "impressions": 102,
+      "impressions": 87,
       "ctr": 0,
-      "position": 8.5,
+      "position": 8.4,
       "prev": {
         "clicks": 0,
-        "impressions": 43,
+        "impressions": 58,
         "ctr": 0,
         "position": 8.9
       }
@@ -2958,14 +2870,14 @@
       "query": "quit smoking timeline",
       "page": "/quit-smoking-timeline",
       "clicks": 0,
-      "impressions": 96,
+      "impressions": 86,
       "ctr": 0,
-      "position": 87.4,
+      "position": 87.7,
       "prev": {
         "clicks": 0,
-        "impressions": 96,
+        "impressions": 101,
         "ctr": 0,
-        "position": 80.4
+        "position": 81
       }
     },
     {
@@ -2981,12 +2893,12 @@
       "query": "lung cancer screening pack years",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
-      "impressions": 52,
+      "impressions": 56,
       "ctr": 0,
-      "position": 74.3,
+      "position": 73.2,
       "prev": {
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 24,
         "ctr": 0,
         "position": 87.7
       }
@@ -2995,28 +2907,14 @@
       "query": "pack years",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
-      "impressions": 52,
-      "ctr": 0,
-      "position": 77.2,
-      "prev": {
-        "clicks": 0,
-        "impressions": 43,
-        "ctr": 0,
-        "position": 75.5
-      }
-    },
-    {
-      "query": "the best quit smoking app",
-      "page": "/best-quit-smoking-apps",
-      "clicks": 0,
       "impressions": 51,
       "ctr": 0,
-      "position": 62.9,
+      "position": 77.3,
       "prev": {
         "clicks": 0,
-        "impressions": 41,
+        "impressions": 44,
         "ctr": 0,
-        "position": 69
+        "position": 75.8
       }
     },
     {
@@ -3025,26 +2923,12 @@
       "clicks": 0,
       "impressions": 49,
       "ctr": 0,
-      "position": 60.8,
+      "position": 60.5,
       "prev": {
         "clicks": 0,
-        "impressions": 54,
+        "impressions": 53,
         "ctr": 0,
-        "position": 47.2
-      }
-    },
-    {
-      "query": "how long does it take to quit smoking?",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 48,
-      "ctr": 0,
-      "position": 9.4,
-      "prev": {
-        "clicks": 0,
-        "impressions": 109,
-        "ctr": 0,
-        "position": 9.1
+        "position": 49.2
       }
     },
     {
@@ -3057,31 +2941,59 @@
       "prev": null
     },
     {
+      "query": "the best quit smoking app",
+      "page": "/best-quit-smoking-apps",
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 62.8,
+      "prev": {
+        "clicks": 0,
+        "impressions": 45,
+        "ctr": 0,
+        "position": 68.6
+      }
+    },
+    {
+      "query": "how long does it take to quit smoking?",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 46,
+      "ctr": 0,
+      "position": 9.4,
+      "prev": {
+        "clicks": 0,
+        "impressions": 111,
+        "ctr": 0,
+        "position": 9.1
+      }
+    },
+    {
       "query": "how to calculate pack years",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 44,
       "ctr": 0,
-      "position": 67.9,
+      "position": 67.3,
       "prev": {
         "clicks": 0,
         "impressions": 33,
         "ctr": 0,
-        "position": 63.9
+        "position": 64.1
       }
     },
     {
       "query": "pack year",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 42,
       "ctr": 0,
-      "position": 78.8,
+      "position": 78.6,
       "prev": {
         "clicks": 0,
-        "impressions": 37,
+        "impressions": 39,
         "ctr": 0,
-        "position": 76.2
+        "position": 76.4
       }
     },
     {
@@ -3090,54 +3002,40 @@
       "clicks": 0,
       "impressions": 40,
       "ctr": 0,
-      "position": 75.9,
+      "position": 75.7,
       "prev": {
         "clicks": 0,
         "impressions": 42,
         "ctr": 0,
-        "position": 74
-      }
-    },
-    {
-      "query": "quit smoking medication",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 38,
-      "ctr": 0,
-      "position": 23.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 38,
-        "ctr": 0,
-        "position": 22.7
+        "position": 74.2
       }
     },
     {
       "query": "quitting smoking timeline",
       "page": "/quit-smoking-timeline",
       "clicks": 0,
-      "impressions": 37,
+      "impressions": 36,
       "ctr": 0,
-      "position": 88.9,
+      "position": 88.7,
       "prev": {
         "clicks": 0,
-        "impressions": 64,
+        "impressions": 63,
         "ctr": 0,
-        "position": 83.8
+        "position": 83.7
       }
     },
     {
-      "query": "pack year formula",
-      "page": "/tools/pack-year-calculator",
+      "query": "quit smoking medication",
+      "page": "/quit-smoking-medication",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 35,
       "ctr": 0,
-      "position": 73.2,
+      "position": 23,
       "prev": {
         "clicks": 0,
-        "impressions": 30,
+        "impressions": 41,
         "ctr": 0,
-        "position": 54.7
+        "position": 23.5
       }
     },
     {
@@ -3146,12 +3044,40 @@
       "clicks": 0,
       "impressions": 34,
       "ctr": 0,
-      "position": 62,
+      "position": 61.8,
       "prev": {
         "clicks": 0,
-        "impressions": 32,
+        "impressions": 31,
         "ctr": 0,
-        "position": 47.7
+        "position": 49.5
+      }
+    },
+    {
+      "query": "pack year formula",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 73.2,
+      "prev": {
+        "clicks": 0,
+        "impressions": 29,
+        "ctr": 0,
+        "position": 57
+      }
+    },
+    {
+      "query": "how to work out pack years",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 64.7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 56.9
       }
     },
     {
@@ -3160,12 +3086,12 @@
       "clicks": 0,
       "impressions": 32,
       "ctr": 0,
-      "position": 77.8,
+      "position": 77.5,
       "prev": {
         "clicks": 0,
         "impressions": 27,
         "ctr": 0,
-        "position": 80.9
+        "position": 81.1
       }
     },
     {
@@ -3174,7 +3100,7 @@
       "clicks": 0,
       "impressions": 32,
       "ctr": 0,
-      "position": 84,
+      "position": 83.7,
       "prev": {
         "clicks": 0,
         "impressions": 27,
@@ -3183,59 +3109,31 @@
       }
     },
     {
-      "query": "how to work out pack years",
+      "query": "pack year history calculator",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
       "impressions": 31,
       "ctr": 0,
-      "position": 65.3,
+      "position": 58.4,
       "prev": {
         "clicks": 0,
-        "impressions": 35,
+        "impressions": 32,
         "ctr": 0,
-        "position": 56.2
+        "position": 45.4
       }
     },
     {
       "query": "medication to stop smoking",
       "page": "/quit-smoking-medication",
       "clicks": 0,
-      "impressions": 31,
-      "ctr": 0,
-      "position": 76.4,
-      "prev": {
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 49.4
-      }
-    },
-    {
-      "query": "pack year history calculator",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 31,
-      "ctr": 0,
-      "position": 58.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 32,
-        "ctr": 0,
-        "position": 44.2
-      }
-    },
-    {
-      "query": "pack year history",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
       "impressions": 30,
       "ctr": 0,
-      "position": 72.1,
+      "position": 78.8,
       "prev": {
         "clicks": 0,
-        "impressions": 34,
+        "impressions": 10,
         "ctr": 0,
-        "position": 61.6
+        "position": 49.7
       }
     },
     {
@@ -3244,12 +3142,26 @@
       "clicks": 0,
       "impressions": 29,
       "ctr": 0,
-      "position": 75.5,
+      "position": 75.2,
       "prev": {
         "clicks": 0,
         "impressions": 23,
         "ctr": 0,
-        "position": 71.7
+        "position": 72.3
+      }
+    },
+    {
+      "query": "pack year history",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 72.2,
+      "prev": {
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 62.5
       }
     },
     {
@@ -3275,23 +3187,9 @@
       "position": 60.7,
       "prev": {
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 30,
         "ctr": 0,
-        "position": 48.8
-      }
-    },
-    {
-      "query": "stop smoking timeline",
-      "page": "/quit-smoking-timeline",
-      "clicks": 0,
-      "impressions": 27,
-      "ctr": 0,
-      "position": 88.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 48,
-        "ctr": 0,
-        "position": 81.6
+        "position": 50.1
       }
     },
     {
@@ -3309,6 +3207,20 @@
       }
     },
     {
+      "query": "stop smoking timeline",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 88.8,
+      "prev": {
+        "clicks": 0,
+        "impressions": 41,
+        "ctr": 0,
+        "position": 83.8
+      }
+    },
+    {
       "query": "pack years roll ups",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
@@ -3317,7 +3229,7 @@
       "position": 66,
       "prev": {
         "clicks": 0,
-        "impressions": 20,
+        "impressions": 21,
         "ctr": 0,
         "position": 68.1
       }
@@ -3349,32 +3261,18 @@
       "position": 87.7,
       "prev": {
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 10,
         "ctr": 0,
-        "position": 80.1
-      }
-    },
-    {
-      "query": "what is the best quit smoking app",
-      "page": "/best-quit-smoking-app-for-beginners",
-      "clicks": 0,
-      "impressions": 22,
-      "ctr": 0,
-      "position": 8.6,
-      "prev": {
-        "clicks": 0,
-        "impressions": 66,
-        "ctr": 0,
-        "position": 9
+        "position": 79.3
       }
     },
     {
       "query": "day 3 of not smoking",
       "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 21,
       "ctr": 0,
-      "position": 93.3,
+      "position": 93.1,
       "prev": null
     },
     {
@@ -3396,45 +3294,17 @@
       "prev": null
     },
     {
-      "query": "what happens to your body after a month of quitting smoking?",
-      "page": "/guides/what-happens-after-1-month",
+      "query": "what is the best quit smoking app",
+      "page": "/best-quit-smoking-app-for-beginners",
       "clicks": 0,
       "impressions": 20,
       "ctr": 0,
-      "position": 7.7,
+      "position": 8.5,
       "prev": {
         "clicks": 0,
-        "impressions": 36,
-        "ctr": 0,
-        "position": 8
-      }
-    },
-    {
-      "query": "what happens to your body after a month of quitting smoking?",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 20,
-      "ctr": 0,
-      "position": 8.9,
-      "prev": {
-        "clicks": 0,
-        "impressions": 53,
+        "impressions": 68,
         "ctr": 0,
         "position": 9.1
-      }
-    },
-    {
-      "query": "pack years calculator",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 18,
-      "ctr": 0,
-      "position": 56.3,
-      "prev": {
-        "clicks": 0,
-        "impressions": 14,
-        "ctr": 0,
-        "position": 47.6
       }
     },
     {
@@ -3456,6 +3326,34 @@
       "prev": null
     },
     {
+      "query": "stop smoking meds",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 33.1,
+      "prev": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 10
+      }
+    },
+    {
+      "query": "what happens to your body after a month of quitting smoking?",
+      "page": "/guides/what-happens-after-1-month",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 8,
+      "prev": {
+        "clicks": 0,
+        "impressions": 38,
+        "ctr": 0,
+        "position": 7.8
+      }
+    },
+    {
       "query": "how long does nicotine withdrawal last",
       "page": "/guides",
       "clicks": 0,
@@ -3467,20 +3365,6 @@
         "impressions": 41,
         "ctr": 0,
         "position": 60.4
-      }
-    },
-    {
-      "query": "stop smoking meds",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 17,
-      "ctr": 0,
-      "position": 31.1,
-      "prev": {
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 10
       }
     },
     {
@@ -3505,6 +3389,20 @@
       "ctr": 0,
       "position": 8.6,
       "prev": null
+    },
+    {
+      "query": "pack years calculator",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 56.1,
+      "prev": {
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 48.9
+      }
     },
     {
       "query": "popcorn lung",
@@ -3598,34 +3496,6 @@
       }
     },
     {
-      "query": "bupropion smoking cessation dose",
-      "page": "/quit-smoking-with-bupropion",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 6.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 11,
-        "ctr": 0,
-        "position": 6.1
-      }
-    },
-    {
-      "query": "is zyn safer than smoking?",
-      "page": "/zyn-vs-cigarettes",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 6.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 2.7
-      }
-    },
-    {
       "query": "is zyn healthier than smoking?",
       "page": "/zyn-vs-cigarettes",
       "clicks": 0,
@@ -3645,12 +3515,12 @@
       "clicks": 0,
       "impressions": 12,
       "ctr": 0,
-      "position": 19.4,
+      "position": 12.8,
       "prev": {
         "clicks": 0,
-        "impressions": 59,
+        "impressions": 60,
         "ctr": 0,
-        "position": 67
+        "position": 67.4
       }
     },
     {
@@ -3662,9 +3532,9 @@
       "position": 88.5,
       "prev": {
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 16,
         "ctr": 0,
-        "position": 83.4
+        "position": 84.4
       }
     },
     {
@@ -3682,17 +3552,45 @@
       }
     },
     {
-      "query": "giving up smoking timeline",
-      "page": "/quit-smoking-timeline",
+      "query": "bupropion smoking cessation dose",
+      "page": "/quit-smoking-with-bupropion",
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 93,
+      "position": 6.5,
       "prev": {
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 13,
         "ctr": 0,
-        "position": 90
+        "position": 6.4
+      }
+    },
+    {
+      "query": "is zyn safer than smoking?",
+      "page": "/zyn-vs-cigarettes",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 3.4
+      }
+    },
+    {
+      "query": "pack years formula",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 71.4,
+      "prev": {
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 68
       }
     },
     {
@@ -3756,17 +3654,17 @@
       }
     },
     {
-      "query": "wellbutrin to quit smoking",
-      "page": "/quit-smoking-with-bupropion",
+      "query": "smoking cessation drugs",
+      "page": "/quit-smoking-medication",
       "clicks": 0,
       "impressions": 11,
       "ctr": 0,
-      "position": 41.4,
+      "position": 34.9,
       "prev": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 1,
         "ctr": 0,
-        "position": 30
+        "position": 95
       }
     },
     {
@@ -3777,6 +3675,20 @@
       "ctr": 0,
       "position": 5,
       "prev": null
+    },
+    {
+      "query": "giving up smoking timeline",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 92.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 20,
+        "ctr": 0,
+        "position": 90.3
+      }
     },
     {
       "query": "nicotine pouches side effects",
@@ -3799,20 +3711,6 @@
         "impressions": 5,
         "ctr": 0,
         "position": 24
-      }
-    },
-    {
-      "query": "pack years formula",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 71,
-      "prev": {
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 68.4
       }
     },
     {
@@ -3839,20 +3737,6 @@
       "prev": null
     },
     {
-      "query": "smoking cessation drugs",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 31.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 95
-      }
-    },
-    {
       "query": "stop smoking medications",
       "page": "/quit-smoking-medication",
       "clicks": 0,
@@ -3864,6 +3748,34 @@
         "impressions": 1,
         "ctr": 0,
         "position": 4
+      }
+    },
+    {
+      "query": "tobacco cessation medications",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 61.9,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 95
+      }
+    },
+    {
+      "query": "wellbutrin to quit smoking",
+      "page": "/quit-smoking-with-bupropion",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 44.7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 24.5
       }
     },
     {
@@ -3881,13 +3793,18 @@
       }
     },
     {
-      "query": "1 month smoke free",
-      "page": "/guides/what-happens-after-1-month",
+      "query": "day 5 no smoking",
+      "page": "/guides/what-happens-after-5-days",
       "clicks": 0,
       "impressions": 9,
       "ctr": 0,
-      "position": 38.3,
-      "prev": null
+      "position": 87.8,
+      "prev": {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 75.6
+      }
     },
     {
       "query": "how to compute pack years",
@@ -3899,34 +3816,6 @@
       "prev": null
     },
     {
-      "query": "how to quit nicotine pouches",
-      "page": "/quit-zyn",
-      "clicks": 0,
-      "impressions": 9,
-      "ctr": 0,
-      "position": 68.7,
-      "prev": {
-        "clicks": 0,
-        "impressions": 13,
-        "ctr": 0,
-        "position": 87.7
-      }
-    },
-    {
-      "query": "how to quit zyn cold turkey",
-      "page": "/quit-zyn",
-      "clicks": 0,
-      "impressions": 9,
-      "ctr": 0,
-      "position": 76.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 11,
-        "ctr": 0,
-        "position": 76.7
-      }
-    },
-    {
       "query": "how to quit zyn pouches",
       "page": "/quit-zyn",
       "clicks": 0,
@@ -3935,9 +3824,9 @@
       "position": 59.2,
       "prev": {
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 58.2
+        "position": 58.6
       }
     },
     {
@@ -3950,32 +3839,13 @@
       "prev": null
     },
     {
-      "query": "no smoking timeline",
-      "page": "/quit-smoking-timeline",
+      "query": "stop smoking app",
+      "page": "/best-quit-smoking-apps",
       "clicks": 0,
       "impressions": 9,
       "ctr": 0,
-      "position": 87.4,
-      "prev": {
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 68.2
-      }
-    },
-    {
-      "query": "tobacco cessation medications",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 9,
-      "ctr": 0,
-      "position": 58,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 95
-      }
+      "position": 60.9,
+      "prev": null
     },
     {
       "query": "vape popcorn lung",
@@ -3985,6 +3855,48 @@
       "ctr": 0,
       "position": 78.4,
       "prev": null
+    },
+    {
+      "query": "1 month smoke free",
+      "page": "/guides/what-happens-after-1-month",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 41.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 15
+      }
+    },
+    {
+      "query": "5 days no smoking",
+      "page": "/guides/what-happens-after-5-days",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 76.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 63.8
+      }
+    },
+    {
+      "query": "5 days without smoking",
+      "page": "/guides/what-happens-after-5-days",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 83.1,
+      "prev": {
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 77.7
+      }
     },
     {
       "query": "can vaping cause popcorn lung",
@@ -4014,6 +3926,20 @@
       "prev": null
     },
     {
+      "query": "how to quit nicotine pouches",
+      "page": "/quit-zyn",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 68.9,
+      "prev": {
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 86.2
+      }
+    },
+    {
       "query": "how to quit zyn",
       "page": "/quit-zyn",
       "clicks": 0,
@@ -4022,9 +3948,23 @@
       "position": 63,
       "prev": {
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 15,
         "ctr": 0,
-        "position": 75.5
+        "position": 73.6
+      }
+    },
+    {
+      "query": "how to quit zyn cold turkey",
+      "page": "/quit-zyn",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 75.1,
+      "prev": {
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 79
       }
     },
     {
@@ -4065,54 +4005,12 @@
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 50.9,
+      "position": 50.3,
       "prev": {
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "ctr": 0,
-        "position": 40.7
-      }
-    },
-    {
-      "query": "smoking quit timeline",
-      "page": "/quit-smoking-timeline",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 89.6,
-      "prev": {
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 83.8
-      }
-    },
-    {
-      "query": "stop smoking timetable",
-      "page": "/quit-smoking-timeline",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 92.4,
-      "prev": {
-        "clicks": 0,
-        "impressions": 20,
-        "ctr": 0,
-        "position": 85
-      }
-    },
-    {
-      "query": "timeline of quitting smoking",
-      "page": "/quit-smoking-timeline",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 90.3,
-      "prev": {
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 91.3
+        "position": 41.6
       }
     },
     {
@@ -4134,31 +4032,17 @@
       "prev": null
     },
     {
-      "query": "5 days no smoking",
-      "page": "/guides/what-happens-after-5-days",
+      "query": "3 weeks not smoking skin",
+      "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 76,
+      "position": 84,
       "prev": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 1,
         "ctr": 0,
-        "position": 63.8
-      }
-    },
-    {
-      "query": "best way to quit zyns",
-      "page": "/quit-zyn",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 75.6,
-      "prev": {
-        "clicks": 0,
-        "impressions": 14,
-        "ctr": 0,
-        "position": 65.5
+        "position": 85
       }
     },
     {
@@ -4170,9 +4054,9 @@
       "position": 14,
       "prev": {
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 13,
         "ctr": 0,
-        "position": 6.1
+        "position": 6.4
       }
     },
     {
@@ -4187,6 +4071,20 @@
         "impressions": 3,
         "ctr": 0,
         "position": 85
+      }
+    },
+    {
+      "query": "day 2 of not smoking",
+      "page": "/guides/what-happens-after-2-days",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 96.1,
+      "prev": {
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 66.7
       }
     },
     {
@@ -4206,29 +4104,6 @@
       "ctr": 0,
       "position": 78.9,
       "prev": null
-    },
-    {
-      "query": "free patches",
-      "page": "/quit-smoking-help",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 80.1,
-      "prev": null
-    },
-    {
-      "query": "good quit smoking apps",
-      "page": "/best-quit-smoking-apps",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 66.4,
-      "prev": {
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 61.7
-      }
     },
     {
       "query": "how to calculate pack years for smoking",
@@ -4272,6 +4147,29 @@
       }
     },
     {
+      "query": "no smoking timeline",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 86.4,
+      "prev": {
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 73.9
+      }
+    },
+    {
+      "query": "pills to quit smoking",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 49.9,
+      "prev": null
+    },
+    {
       "query": "popcorn lungs from vape",
       "page": "/popcorn-lung-vaping",
       "clicks": 0,
@@ -4295,6 +4193,20 @@
       }
     },
     {
+      "query": "quit smoking app",
+      "page": "/best-quit-smoking-apps",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 66,
+      "prev": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 68
+      }
+    },
+    {
       "query": "quit zyn",
       "page": "/quit-zyn",
       "clicks": 0,
@@ -4314,12 +4226,40 @@
       "clicks": 0,
       "impressions": 7,
       "ctr": 0,
-      "position": 68,
+      "position": 68.6,
       "prev": {
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 11,
         "ctr": 0,
-        "position": 65.9
+        "position": 66
+      }
+    },
+    {
+      "query": "smoking pills",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 65.1,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 20.5
+      }
+    },
+    {
+      "query": "smoking quit timeline",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 89.9,
+      "prev": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 85.5
       }
     },
     {
@@ -4346,6 +4286,29 @@
       }
     },
     {
+      "query": "what happens to your body after a month of quitting smoking?",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 7.9,
+      "prev": {
+        "clicks": 0,
+        "impressions": 66,
+        "ctr": 0,
+        "position": 9.2
+      }
+    },
+    {
+      "query": "what smoking cessation products do doctors recommend?",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 8.7,
+      "prev": null
+    },
+    {
       "query": "3 weeks not smoking",
       "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
@@ -4357,34 +4320,6 @@
         "impressions": 17,
         "ctr": 0,
         "position": 17.9
-      }
-    },
-    {
-      "query": "3 weeks not smoking skin",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 84.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 85
-      }
-    },
-    {
-      "query": "5 days without smoking",
-      "page": "/guides/what-happens-after-5-days",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 83,
-      "prev": {
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 77.7
       }
     },
     {
@@ -4410,9 +4345,23 @@
       "position": 45,
       "prev": {
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 8,
         "ctr": 0,
-        "position": 67.2
+        "position": 65.4
+      }
+    },
+    {
+      "query": "best way to quit zyns",
+      "page": "/quit-zyn",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 77.2,
+      "prev": {
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 66.1
       }
     },
     {
@@ -4427,34 +4376,6 @@
         "impressions": 3,
         "ctr": 0,
         "position": 87.3
-      }
-    },
-    {
-      "query": "day 2 of not smoking",
-      "page": "/guides/what-happens-after-2-days",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 95.7,
-      "prev": {
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 61.4
-      }
-    },
-    {
-      "query": "day 5 no smoking",
-      "page": "/guides/what-happens-after-5-days",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 86.2,
-      "prev": {
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0,
-        "position": 75.6
       }
     },
     {
@@ -4479,6 +4400,34 @@
       "ctr": 0,
       "position": 20.3,
       "prev": null
+    },
+    {
+      "query": "free patches",
+      "page": "/quit-smoking-help",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 80.7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 77
+      }
+    },
+    {
+      "query": "good quit smoking apps",
+      "page": "/best-quit-smoking-apps",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 67.2,
+      "prev": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 61.8
+      }
     },
     {
       "query": "how long does chewing tobacco stay in your system",
@@ -4522,20 +4471,6 @@
       }
     },
     {
-      "query": "how to quit snus",
-      "page": "/quit-zyn",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 28,
-      "prev": {
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 37.7
-      }
-    },
-    {
       "query": "nd quits",
       "page": "/quit-smoking-help/north-dakota",
       "clicks": 0,
@@ -4543,34 +4478,6 @@
       "ctr": 0,
       "position": 54.5,
       "prev": null
-    },
-    {
-      "query": "nys quit smoking",
-      "page": "/quit-smoking-help/new-york",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 16.3,
-      "prev": {
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 37
-      }
-    },
-    {
-      "query": "quit smoking app",
-      "page": "/best-quit-smoking-apps",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 66.2,
-      "prev": {
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 68
-      }
     },
     {
       "query": "quitting chewing tobacco timeline",
@@ -4596,55 +4503,46 @@
       }
     },
     {
-      "query": "smoking pills",
+      "query": "smoking medication",
       "page": "/quit-smoking-medication",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 48.5,
+      "position": 63.7,
       "prev": {
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 16
+        "position": 28
       }
     },
     {
-      "query": "smoking timeline",
+      "query": "stop smoking timetable",
       "page": "/quit-smoking-timeline",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 86.3,
+      "position": 90.8,
       "prev": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 21,
         "ctr": 0,
-        "position": 88.5
+        "position": 86.1
       }
     },
     {
-      "query": "stopping smoking timeline",
+      "query": "timeline of quitting smoking",
       "page": "/quit-smoking-timeline",
       "clicks": 0,
       "impressions": 6,
       "ctr": 0,
-      "position": 89.7,
+      "position": 91.2,
       "prev": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 5,
         "ctr": 0,
-        "position": 79.4
+        "position": 88.8
       }
-    },
-    {
-      "query": "what smoking cessation products do doctors recommend?",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 8.8,
-      "prev": null
     },
     {
       "query": "zyn vs cigarettes",
@@ -4670,6 +4568,20 @@
       "prev": null
     },
     {
+      "query": "3 weeks no smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 78,
+      "prev": {
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 40.3
+      }
+    },
+    {
       "query": "3 weeks no smoking benefits",
       "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
@@ -4681,6 +4593,20 @@
         "impressions": 1,
         "ctr": 0,
         "position": 2
+      }
+    },
+    {
+      "query": "3 weeks without smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 77.6,
+      "prev": {
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 37.9
       }
     },
     {
@@ -4734,18 +4660,13 @@
       }
     },
     {
-      "query": "day two of not smoking",
-      "page": "/guides/what-happens-after-2-days",
+      "query": "day 3 of not smoking",
+      "page": "/guides",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 94.2,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 87
-      }
+      "position": 21.4,
+      "prev": null
     },
     {
       "query": "free smoking cessation program",
@@ -4803,20 +4724,6 @@
       }
     },
     {
-      "query": "how much is 20 cigarettes in the uk",
-      "page": "/calculators/united-kingdom",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 18.6,
-      "prev": {
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 15
-      }
-    },
-    {
       "query": "how to know if you have popcorn lung",
       "page": "/popcorn-lung-vaping",
       "clicks": 0,
@@ -4824,6 +4731,20 @@
       "ctr": 0,
       "position": 53.6,
       "prev": null
+    },
+    {
+      "query": "how to quit snus",
+      "page": "/quit-zyn",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 27.6,
+      "prev": {
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 36.6
+      }
     },
     {
       "query": "medication to quit smoking",
@@ -4838,15 +4759,6 @@
         "ctr": 0,
         "position": 21
       }
-    },
-    {
-      "query": "new york quit smoking",
-      "page": "/quit-smoking-help/new-york",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 23.6,
-      "prev": null
     },
     {
       "query": "nicotine blood",
@@ -4866,19 +4778,24 @@
       "position": 87.6,
       "prev": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 85.7
+        "position": 87.5
       }
     },
     {
-      "query": "nyc quit smoking",
+      "query": "nys quit smoking",
       "page": "/quit-smoking-help/new-york",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 39.4,
-      "prev": null
+      "position": 11.2,
+      "prev": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 38.7
+      }
     },
     {
       "query": "pack per year calculator",
@@ -4926,7 +4843,7 @@
       "position": 66.8,
       "prev": {
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 23,
         "ctr": 0,
         "position": 45.2
       }
@@ -4978,20 +4895,6 @@
       }
     },
     {
-      "query": "smoking medication",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 57,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 28
-      }
-    },
-    {
       "query": "smoking pack years formula",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
@@ -5006,21 +4909,26 @@
       }
     },
     {
+      "query": "smoking timeline",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 87,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 88.5
+      }
+    },
+    {
       "query": "stages of quitting smoking",
       "page": "/quit-smoking-timeline",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
       "position": 42,
-      "prev": null
-    },
-    {
-      "query": "stop smoking app",
-      "page": "/best-quit-smoking-apps",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 61.6,
       "prev": null
     },
     {
@@ -5053,6 +4961,20 @@
         "impressions": 3,
         "ctr": 0,
         "position": 40
+      }
+    },
+    {
+      "query": "stopping smoking timeline",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 88.8,
+      "prev": {
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 80.5
       }
     },
     {
@@ -5144,13 +5066,18 @@
       "prev": null
     },
     {
-      "query": "1 month of no smoking",
-      "page": "/guides/what-happens-after-1-month",
+      "query": "2 days no smoking",
+      "page": "/guides/what-happens-after-2-days",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 88.8,
-      "prev": null
+      "position": 77.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 1
+      }
     },
     {
       "query": "2 months after quitting smoking",
@@ -5190,20 +5117,6 @@
       "prev": null
     },
     {
-      "query": "3 weeks no smoking",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 79.3,
-      "prev": {
-        "clicks": 0,
-        "impressions": 11,
-        "ctr": 0,
-        "position": 40.3
-      }
-    },
-    {
       "query": "30 days not smoking",
       "page": "/guides/what-happens-after-2-months",
       "clicks": 0,
@@ -5237,6 +5150,15 @@
       "impressions": 4,
       "ctr": 0,
       "position": 8,
+      "prev": null
+    },
+    {
+      "query": "best days to stop smoking",
+      "page": "/prepare-to-quit-smoking",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.8,
       "prev": null
     },
     {
@@ -5282,6 +5204,20 @@
       }
     },
     {
+      "query": "blou app",
+      "page": "/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 3.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 1.6
+      }
+    },
+    {
       "query": "bupropion in smoking cessation",
       "page": "/quit-smoking-with-bupropion",
       "clicks": 0,
@@ -5316,15 +5252,6 @@
       "impressions": 4,
       "ctr": 0,
       "position": 86,
-      "prev": null
-    },
-    {
-      "query": "cigarette calculator",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 71.8,
       "prev": null
     },
     {
@@ -5374,6 +5301,20 @@
       "prev": null
     },
     {
+      "query": "day 2 no smoking",
+      "page": "/guides/what-happens-after-2-days",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 89.8,
+      "prev": {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 37.8
+      }
+    },
+    {
       "query": "day 2 without smoking",
       "page": "/guides/what-happens-after-2-days",
       "clicks": 0,
@@ -5389,12 +5330,26 @@
     },
     {
       "query": "day 3 of not smoking",
-      "page": "/guides",
+      "page": "/guides/what-happens-after-2-months",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 25.5,
+      "position": 8.5,
       "prev": null
+    },
+    {
+      "query": "day 5 of not smoking",
+      "page": "/guides/what-happens-after-5-days",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 79.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 82.3
+      }
     },
     {
       "query": "day 6 no smoking",
@@ -5404,6 +5359,20 @@
       "ctr": 0,
       "position": 10.3,
       "prev": null
+    },
+    {
+      "query": "day two of not smoking",
+      "page": "/guides/what-happens-after-2-days",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 97.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 84
+      }
     },
     {
       "query": "does smokers lungs recover",
@@ -5547,20 +5516,6 @@
       "prev": null
     },
     {
-      "query": "how long does nicotine withdrawal last?",
-      "page": "/guides",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 7.3,
-      "prev": {
-        "clicks": 0,
-        "impressions": 9,
-        "ctr": 0,
-        "position": 5.3
-      }
-    },
-    {
       "query": "how long is nicotine detectable",
       "page": "/how-long-does-nicotine-stay-in-your-system",
       "clicks": 0,
@@ -5592,9 +5547,23 @@
       "position": 89,
       "prev": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 7,
         "ctr": 0,
-        "position": 84.9
+        "position": 83.4
+      }
+    },
+    {
+      "query": "how much is 20 cigarettes in the uk",
+      "page": "/calculators/united-kingdom",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 19.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 15.3
       }
     },
     {
@@ -5655,6 +5624,15 @@
         "ctr": 0,
         "position": 74
       }
+    },
+    {
+      "query": "is zyn better than vaping?",
+      "page": "/zyn-vs-vaping",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 5.3,
+      "prev": null
     },
     {
       "query": "medication quit tobacco",
@@ -5721,15 +5699,6 @@
       "prev": null
     },
     {
-      "query": "one month not smoking",
-      "page": "/guides/what-happens-after-1-month",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 85.5,
-      "prev": null
-    },
-    {
       "query": "one month without smoking",
       "page": "/guides/what-happens-after-1-month",
       "clicks": 0,
@@ -5776,6 +5745,15 @@
       "prev": null
     },
     {
+      "query": "pills to stop smoking",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 51.3,
+      "prev": null
+    },
+    {
       "query": "popcorn disease vaping",
       "page": "/popcorn-lung-vaping",
       "clicks": 0,
@@ -5813,16 +5791,16 @@
     },
     {
       "query": "quit smoking apps",
-      "page": "/best-quit-smoking-app-for-heavy-smokers",
+      "page": "/best-quit-smoking-apps",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 19.5,
+      "position": 59.8,
       "prev": {
         "clicks": 0,
         "impressions": 6,
         "ctr": 0,
-        "position": 21.3
+        "position": 65.8
       }
     },
     {
@@ -5914,18 +5892,13 @@
       }
     },
     {
-      "query": "smoke pack years calculator",
-      "page": "/tools/pack-year-calculator",
+      "query": "sluta snusa diarre",
+      "page": "/guides/diarrhea",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 61.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 38.4
-      }
+      "position": 71.8,
+      "prev": null
     },
     {
       "query": "smoker pack years",
@@ -5939,20 +5912,6 @@
         "impressions": 4,
         "ctr": 0,
         "position": 76.8
-      }
-    },
-    {
-      "query": "smoking cessation nyc",
-      "page": "/quit-smoking-help/new-york",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 48.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 61
       }
     },
     {
@@ -5988,20 +5947,6 @@
       }
     },
     {
-      "query": "smoking pack year calculator",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 55.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 37
-      }
-    },
-    {
       "query": "snus side effects",
       "page": "/nicotine-pouch-side-effects",
       "clicks": 0,
@@ -6017,6 +5962,15 @@
       "impressions": 4,
       "ctr": 0,
       "position": 81.3,
+      "prev": null
+    },
+    {
+      "query": "stages of quitting smoking",
+      "page": "/guides",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 38.8,
       "prev": null
     },
     {
@@ -6041,20 +5995,6 @@
       "ctr": 0,
       "position": 92,
       "prev": null
-    },
-    {
-      "query": "timeline of stopping smoking",
-      "page": "/quit-smoking-timeline",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 88.8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 76.5
-      }
     },
     {
       "query": "timeline quit smoking",
@@ -6104,20 +6044,6 @@
     },
     {
       "query": "what happens when you quit smoking timeline",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 94.3,
-      "prev": {
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 95.5
-      }
-    },
-    {
-      "query": "what happens when you quit smoking timeline",
       "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
       "impressions": 4,
@@ -6150,12 +6076,7 @@
       "impressions": 4,
       "ctr": 0,
       "position": 8.3,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 59
-      }
+      "prev": null
     },
     {
       "query": "¿zyn es mejor que los cigarrillos?",
@@ -6201,6 +6122,20 @@
       "ctr": 0,
       "position": 88.7,
       "prev": null
+    },
+    {
+      "query": "1 month of no smoking",
+      "page": "/guides/what-happens-after-1-month",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 90.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 84
+      }
     },
     {
       "query": "1 month without smoking",
@@ -6257,9 +6192,9 @@
       "position": 83.3,
       "prev": {
         "clicks": 0,
-        "impressions": 23,
+        "impressions": 21,
         "ctr": 0,
-        "position": 3.6
+        "position": 1.4
       }
     },
     {
@@ -6281,6 +6216,20 @@
       "prev": null
     },
     {
+      "query": "2 weeks quit smoking",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 91.7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 100
+      }
+    },
+    {
       "query": "2 weeks without smoking",
       "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
@@ -6288,6 +6237,20 @@
       "ctr": 0,
       "position": 70.3,
       "prev": null
+    },
+    {
+      "query": "3 days without smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 93.7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 75
+      }
     },
     {
       "query": "3 pack year smoking history",
@@ -6321,9 +6284,9 @@
       "position": 50,
       "prev": {
         "clicks": 0,
-        "impressions": 37,
+        "impressions": 33,
         "ctr": 0,
-        "position": 21.5
+        "position": 21.4
       }
     },
     {
@@ -6359,6 +6322,15 @@
       "prev": null
     },
     {
+      "query": "40 pack years",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 65.3,
+      "prev": null
+    },
+    {
       "query": "5 days of not smoking",
       "page": "/guides/what-happens-after-5-days",
       "clicks": 0,
@@ -6391,12 +6363,30 @@
       "prev": null
     },
     {
+      "query": "5 weeks no smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 57,
+      "prev": null
+    },
+    {
       "query": "app quit smoking",
       "page": "/best-quit-smoking-apps",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
       "position": 65.3,
+      "prev": null
+    },
+    {
+      "query": "are zyns better than cigarettes",
+      "page": "/zyn-vs-cigarettes",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 61.3,
       "prev": null
     },
     {
@@ -6420,20 +6410,6 @@
         "impressions": 12,
         "ctr": 0,
         "position": 4.6
-      }
-    },
-    {
-      "query": "best quit smoking app",
-      "page": "/best-quit-smoking-app-for-beginners",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 16.7,
-      "prev": {
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 17.3
       }
     },
     {
@@ -6584,6 +6560,20 @@
       "prev": null
     },
     {
+      "query": "cigarette calculator",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 70.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 76
+      }
+    },
+    {
       "query": "cigarette cost calculator",
       "page": "/calculators/united-states",
       "clicks": 0,
@@ -6712,20 +6702,6 @@
       "prev": null
     },
     {
-      "query": "day 2 no smoking",
-      "page": "/guides/what-happens-after-2-days",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 90,
-      "prev": {
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 25.8
-      }
-    },
-    {
       "query": "day 3 no cigarettes",
       "page": "/guides",
       "clicks": 0,
@@ -6744,15 +6720,6 @@
       "prev": null
     },
     {
-      "query": "day 3 of not smoking",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 9.3,
-      "prev": null
-    },
-    {
       "query": "day 5 no smoking",
       "page": "/guides/what-happens-after-2-days",
       "clicks": 0,
@@ -6762,17 +6729,17 @@
       "prev": null
     },
     {
-      "query": "day 5 of not smoking",
+      "query": "day 5 quitting smoking",
       "page": "/guides/what-happens-after-5-days",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 74.7,
+      "position": 87.7,
       "prev": {
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 1,
         "ctr": 0,
-        "position": 82.3
+        "position": 56
       }
     },
     {
@@ -6836,15 +6803,6 @@
       "impressions": 3,
       "ctr": 0,
       "position": 61,
-      "prev": null
-    },
-    {
-      "query": "formula pack years",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 69.7,
       "prev": null
     },
     {
@@ -6974,6 +6932,20 @@
       "ctr": 0,
       "position": 7.3,
       "prev": null
+    },
+    {
+      "query": "how long does nicotine withdrawal last?",
+      "page": "/guides",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 7.7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 5.4
+      }
     },
     {
       "query": "how long does quitters flu last",
@@ -7140,6 +7112,15 @@
       "prev": null
     },
     {
+      "query": "how to get free nicotine patches",
+      "page": "/quit-smoking-help",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 82.3,
+      "prev": null
+    },
+    {
       "query": "how to get free patches to quit smoking",
       "page": "/quit-smoking-help",
       "clicks": 0,
@@ -7157,9 +7138,9 @@
       "position": 54.3,
       "prev": {
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 19,
         "ctr": 0,
-        "position": 60.5
+        "position": 60.4
       }
     },
     {
@@ -7222,17 +7203,17 @@
       "prev": null
     },
     {
-      "query": "new york state quit smoking",
+      "query": "new york quit smoking",
       "page": "/quit-smoking-help/new-york",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 49.3,
+      "position": 22,
       "prev": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 48
+        "position": 26
       }
     },
     {
@@ -7242,15 +7223,6 @@
       "impressions": 3,
       "ctr": 0,
       "position": 82.3,
-      "prev": null
-    },
-    {
-      "query": "nicotine patches free",
-      "page": "/quit-smoking-help",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 86,
       "prev": null
     },
     {
@@ -7270,6 +7242,20 @@
       "ctr": 0,
       "position": 37,
       "prev": null
+    },
+    {
+      "query": "nyc quit smoking",
+      "page": "/quit-smoking-help/new-york",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 35,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 46
+      }
     },
     {
       "query": "one month no smoking",
@@ -7323,20 +7309,6 @@
       }
     },
     {
-      "query": "pack year calculation",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 61.7,
-      "prev": {
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 57
-      }
-    },
-    {
       "query": "pack year smoking",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
@@ -7383,33 +7355,6 @@
       }
     },
     {
-      "query": "pack-year calculator",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 60.3,
-      "prev": null
-    },
-    {
-      "query": "pills to quit smoking",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 74.7,
-      "prev": null
-    },
-    {
-      "query": "pills to stop smoking",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 65.3,
-      "prev": null
-    },
-    {
       "query": "popcorn lung signs",
       "page": "/popcorn-lung-vaping",
       "clicks": 0,
@@ -7429,16 +7374,16 @@
     },
     {
       "query": "quit smoking apps",
-      "page": "/best-quit-smoking-apps",
+      "page": "/best-quit-smoking-app-for-heavy-smokers",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 66.7,
+      "position": 10.3,
       "prev": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 7,
         "ctr": 0,
-        "position": 63.8
+        "position": 25
       }
     },
     {
@@ -7463,6 +7408,15 @@
         "ctr": 0,
         "position": 44.6
       }
+    },
+    {
+      "query": "quit smoking checklist",
+      "page": "/prepare-to-quit-smoking",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 96,
+      "prev": null
     },
     {
       "query": "quit smoking cigarettes timeline",
@@ -7495,20 +7449,6 @@
       "ctr": 0,
       "position": 80,
       "prev": null
-    },
-    {
-      "query": "quit smoking time line",
-      "page": "/quit-smoking-timeline",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 86.7,
-      "prev": {
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 94.3
-      }
     },
     {
       "query": "quit smoking timetable",
@@ -7562,20 +7502,6 @@
       }
     },
     {
-      "query": "quitting snus timeline",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 22,
-      "prev": {
-        "clicks": 0,
-        "impressions": 9,
-        "ctr": 0,
-        "position": 25.7
-      }
-    },
-    {
       "query": "quitting zyn",
       "page": "/quit-zyn",
       "clicks": 0,
@@ -7584,9 +7510,9 @@
       "position": 67,
       "prev": {
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 6,
         "ctr": 0,
-        "position": 62.7
+        "position": 62.5
       }
     },
     {
@@ -7627,6 +7553,20 @@
       }
     },
     {
+      "query": "smoke pack years calculator",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 61.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 39.9
+      }
+    },
+    {
       "query": "smoking cessation meds",
       "page": "/quit-smoking-medication",
       "clicks": 0,
@@ -7664,6 +7604,29 @@
       }
     },
     {
+      "query": "smoking pack year calculator",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 53.7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 45
+      }
+    },
+    {
+      "query": "smoking packs per year",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 74,
+      "prev": null
+    },
+    {
       "query": "smoking quit timeline",
       "page": "/guides",
       "clicks": 0,
@@ -7672,28 +7635,10 @@
       "position": 75,
       "prev": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 87
+        "position": 83
       }
-    },
-    {
-      "query": "smoking quitting timeline",
-      "page": "/guides",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 88.3,
-      "prev": null
-    },
-    {
-      "query": "stages of quitting smoking",
-      "page": "/guides",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 33,
-      "prev": null
     },
     {
       "query": "stages of quitting smoking",
@@ -7719,15 +7664,6 @@
       }
     },
     {
-      "query": "stop smoking medication names",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 96,
-      "prev": null
-    },
-    {
       "query": "stop smoking pills",
       "page": "/quit-smoking-medication",
       "clicks": 0,
@@ -7748,20 +7684,6 @@
         "impressions": 1,
         "ctr": 0,
         "position": 28
-      }
-    },
-    {
-      "query": "stopped smoking timeline",
-      "page": "/quit-smoking-timeline",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 93.3,
-      "prev": {
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 92.2
       }
     },
     {
@@ -7798,11 +7720,20 @@
       "impressions": 3,
       "ctr": 0,
       "position": 92.7,
+      "prev": null
+    },
+    {
+      "query": "timeline of stopping smoking",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 85.3,
       "prev": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 4,
         "ctr": 0,
-        "position": 90
+        "position": 82.5
       }
     },
     {
@@ -7843,6 +7774,20 @@
       }
     },
     {
+      "query": "what happens after 3 weeks of not smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 91.3,
+      "prev": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.3
+      }
+    },
+    {
       "query": "what happens when you quit smoking timeline",
       "page": "/guides/what-happens-after-1-month",
       "clicks": 0,
@@ -7854,6 +7799,20 @@
         "impressions": 6,
         "ctr": 0,
         "position": 25
+      }
+    },
+    {
+      "query": "what happens when you quit smoking timeline",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 92.7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 96.7
       }
     },
     {
@@ -7921,12 +7880,12 @@
       }
     },
     {
-      "query": "zyn better than cigarettes",
-      "page": "/zyn-vs-cigarettes",
+      "query": "zyn to quit vaping",
+      "page": "/zyn-vs-vaping",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 26,
+      "position": 69,
       "prev": null
     },
     {
@@ -8025,20 +7984,6 @@
       "prev": null
     },
     {
-      "query": "2 days no smoking",
-      "page": "/guides/what-happens-after-2-days",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 72.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 21,
-        "ctr": 0,
-        "position": 1
-      }
-    },
-    {
       "query": "2 days not smoking",
       "page": "/guides/what-happens-after-2-days",
       "clicks": 0,
@@ -8112,29 +8057,6 @@
       "prev": null
     },
     {
-      "query": "2 weeks quit smoking",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 91,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 100
-      }
-    },
-    {
-      "query": "2 weeks without smoking",
-      "page": "/guides/what-happens-after-5-days",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 38.5,
-      "prev": null
-    },
-    {
       "query": "20 days no smoking",
       "page": "/guides/what-happens-after-2-days",
       "clicks": 0,
@@ -8153,29 +8075,6 @@
       "prev": null
     },
     {
-      "query": "24 hours after quitting smoking",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 41.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 29
-      }
-    },
-    {
-      "query": "24 hours after quitting smoking",
-      "page": "/guides/what-happens-after-5-days",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 35.5,
-      "prev": null
-    },
-    {
       "query": "24 hours not smoking",
       "page": "/guides/what-happens-after-2-months",
       "clicks": 0,
@@ -8185,26 +8084,21 @@
       "prev": null
     },
     {
-      "query": "3 days without smoking",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 95,
-      "prev": {
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 81.5
-      }
-    },
-    {
       "query": "3 months no smoking",
       "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 83.5,
+      "prev": null
+    },
+    {
+      "query": "3 months no smoking benefits",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 97,
       "prev": null
     },
     {
@@ -8259,20 +8153,6 @@
       }
     },
     {
-      "query": "3 weeks without smoking",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 82.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 7,
-        "ctr": 0,
-        "position": 37.9
-      }
-    },
-    {
       "query": "30 pack year",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
@@ -8323,15 +8203,6 @@
       "prev": null
     },
     {
-      "query": "40 pack years",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 66.5,
-      "prev": null
-    },
-    {
       "query": "48 hours without smoking",
       "page": "/guides/what-happens-after-1-month",
       "clicks": 0,
@@ -8347,6 +8218,15 @@
       "impressions": 2,
       "ctr": 0,
       "position": 89.5,
+      "prev": null
+    },
+    {
+      "query": "5 months after quitting smoking",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 80.5,
       "prev": null
     },
     {
@@ -8378,11 +8258,11 @@
     },
     {
       "query": "5 weeks no smoking",
-      "page": "/guides/what-happens-after-3-weeks",
+      "page": "/guides/what-happens-after-5-days",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 46,
+      "position": 96.5,
       "prev": null
     },
     {
@@ -8413,12 +8293,12 @@
       "prev": null
     },
     {
-      "query": "50 pack year smoking history means",
-      "page": "/tools/pack-year-calculator",
+      "query": "6 weeks not smoking",
+      "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 83,
+      "position": 79.5,
       "prev": null
     },
     {
@@ -8504,15 +8384,6 @@
       "prev": null
     },
     {
-      "query": "are zyns better than cigarettes",
-      "page": "/zyn-vs-cigarettes",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 49,
-      "prev": null
-    },
-    {
       "query": "are zyns better than smoking",
       "page": "/zyn-vs-cigarettes",
       "clicks": 0,
@@ -8591,6 +8462,20 @@
       "prev": null
     },
     {
+      "query": "best quit smoking app",
+      "page": "/best-quit-smoking-app-for-beginners",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 17.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 16.8
+      }
+    },
+    {
       "query": "best quit smoking app 2017",
       "page": "/best-quit-smoking-apps",
       "clicks": 0,
@@ -8624,8 +8509,13 @@
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 88,
-      "prev": null
+      "position": 96,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 81
+      }
     },
     {
       "query": "best quit smoking tracker app",
@@ -8660,18 +8550,13 @@
       }
     },
     {
-      "query": "blou app",
-      "page": "/",
+      "query": "best ways to quit zyn",
+      "page": "/quit-zyn",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 1.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 9,
-        "ctr": 0,
-        "position": 1.6
-      }
+      "position": 61.5,
+      "prev": null
     },
     {
       "query": "body aches after quitting smoking",
@@ -8928,6 +8813,15 @@
       "prev": null
     },
     {
+      "query": "cigarette savings calculator",
+      "page": "/tools/money-saved",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 45.5,
+      "prev": null
+    },
+    {
       "query": "cigarette vs zyn",
       "page": "/zyn-vs-cigarettes",
       "clicks": 0,
@@ -9113,17 +9007,31 @@
       "prev": null
     },
     {
-      "query": "day 5 quitting smoking",
+      "query": "day 5 of quitting smoking",
       "page": "/guides/what-happens-after-5-days",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 91,
+      "position": 82.5,
       "prev": {
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 56
+        "position": 67
+      }
+    },
+    {
+      "query": "day 5 quit smoking",
+      "page": "/guides/what-happens-after-5-days",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 91.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 74.5
       }
     },
     {
@@ -9161,20 +9069,6 @@
       "ctr": 0,
       "position": 96,
       "prev": null
-    },
-    {
-      "query": "day two of not smoking",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 92.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 94
-      }
     },
     {
       "query": "do i have popcorn lung",
@@ -9222,24 +9116,6 @@
       "prev": null
     },
     {
-      "query": "does wellbutrin help quit smoking",
-      "page": "/quit-smoking-with-bupropion",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 46.5,
-      "prev": null
-    },
-    {
-      "query": "does wellbutrin help to quit smoking",
-      "page": "/quit-smoking-with-bupropion",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 39.5,
-      "prev": null
-    },
-    {
       "query": "drugs used in smoking cessation",
       "page": "/quit-smoking-medication",
       "clicks": 0,
@@ -9265,6 +9141,20 @@
       "ctr": 0,
       "position": 68,
       "prev": null
+    },
+    {
+      "query": "formula pack years",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 71.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 66
+      }
     },
     {
       "query": "free lozenges quit smoking",
@@ -9299,12 +9189,12 @@
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 84,
+      "position": 87,
       "prev": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 89
+        "position": 87
       }
     },
     {
@@ -9323,6 +9213,15 @@
       "impressions": 2,
       "ctr": 0,
       "position": 58,
+      "prev": null
+    },
+    {
+      "query": "free nicotine patches oklahoma",
+      "page": "/quit-smoking-help",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 51.5,
       "prev": null
     },
     {
@@ -9450,20 +9349,6 @@
       "ctr": 0,
       "position": 52,
       "prev": null
-    },
-    {
-      "query": "how long after quitting smoking",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 31.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0,
-        "position": 37
-      }
     },
     {
       "query": "how long before it helps",
@@ -9609,15 +9494,6 @@
         "ctr": 0,
         "position": 27.3
       }
-    },
-    {
-      "query": "how long does it take to quit zyn",
-      "page": "/guides",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 12.5,
-      "prev": null
     },
     {
       "query": "how long does it take tobacco to leave your system",
@@ -9992,12 +9868,12 @@
       "prev": null
     },
     {
-      "query": "how to get free nicotine patches",
+      "query": "how to get free stop smoking patches",
       "page": "/quit-smoking-help",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 79,
+      "position": 80.5,
       "prev": null
     },
     {
@@ -10018,9 +9894,9 @@
       "position": 55.5,
       "prev": {
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 59.3
+        "position": 59.4
       }
     },
     {
@@ -10068,9 +9944,9 @@
       "position": 62,
       "prev": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 65.3
+        "position": 70
       }
     },
     {
@@ -10101,20 +9977,6 @@
       "prev": null
     },
     {
-      "query": "is it hard to quit zyn",
-      "page": "/quit-zyn",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 77,
-      "prev": {
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 67.8
-      }
-    },
-    {
       "query": "is zyn better than cigarettes",
       "page": "/zyn-vs-cigarettes",
       "clicks": 0,
@@ -10138,12 +10000,12 @@
       "prev": null
     },
     {
-      "query": "is zyn better than vaping?",
+      "query": "is zyn better than vaping",
       "page": "/zyn-vs-vaping",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 4,
+      "position": 41,
       "prev": null
     },
     {
@@ -10199,6 +10061,15 @@
       "impressions": 2,
       "ctr": 0,
       "position": 37,
+      "prev": null
+    },
+    {
+      "query": "medication for smoking",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 53,
       "prev": null
     },
     {
@@ -10280,6 +10151,20 @@
       }
     },
     {
+      "query": "new york state quit smoking",
+      "page": "/quit-smoking-help/new-york",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 48,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 50
+      }
+    },
+    {
       "query": "nicotine gum patch",
       "page": "/nicotine-patch-vs-gum",
       "clicks": 0,
@@ -10314,6 +10199,20 @@
       "ctr": 0,
       "position": 88.5,
       "prev": null
+    },
+    {
+      "query": "nicotine patches free",
+      "page": "/quit-smoking-help",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 86.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 85
+      }
     },
     {
       "query": "nicotine patches vs gum",
@@ -10362,12 +10261,30 @@
       "prev": null
     },
     {
+      "query": "nicotine withdrawal symptoms heart rate",
+      "page": "/guides/heart-palpitations",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 75,
+      "prev": null
+    },
+    {
       "query": "nikotinbeutel side effects",
       "page": "/nicotine-pouch-side-effects",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 52,
+      "prev": null
+    },
+    {
+      "query": "no smoking 2 weeks",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 85,
       "prev": null
     },
     {
@@ -10392,15 +10309,6 @@
         "ctr": 0,
         "position": 79
       }
-    },
-    {
-      "query": "no smoking for 2 weeks",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 80,
-      "prev": null
     },
     {
       "query": "no smoking for 5 days",
@@ -10509,15 +10417,6 @@
       }
     },
     {
-      "query": "ny quits smoking",
-      "page": "/quit-smoking-help/new-york",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 24.5,
-      "prev": null
-    },
-    {
       "query": "nyc nicotine patch gum program",
       "page": "/quit-smoking-help/new-york",
       "clicks": 0,
@@ -10595,6 +10494,20 @@
       "prev": null
     },
     {
+      "query": "one month not smoking",
+      "page": "/guides/what-happens-after-1-month",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 83,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 88
+      }
+    },
+    {
       "query": "one month quit smoking",
       "page": "/guides/what-happens-after-1-month",
       "clicks": 0,
@@ -10610,15 +10523,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 77.5,
-      "prev": null
-    },
-    {
-      "query": "pack history calculation",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 85.5,
       "prev": null
     },
     {
@@ -10656,6 +10560,20 @@
         "impressions": 1,
         "ctr": 0,
         "position": 71
+      }
+    },
+    {
+      "query": "pack year calculation",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 61.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 58.3
       }
     },
     {
@@ -10878,6 +10796,15 @@
       "prev": null
     },
     {
+      "query": "prescription to quit smoking",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 98.5,
+      "prev": null
+    },
+    {
       "query": "price of cigarettes",
       "page": "/calculators/united-kingdom",
       "clicks": 0,
@@ -10978,15 +10905,6 @@
       "prev": null
     },
     {
-      "query": "quit smoking checklist",
-      "page": "/prepare-to-quit-smoking",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 98,
-      "prev": null
-    },
-    {
       "query": "quit smoking free patches",
       "page": "/quit-smoking-help",
       "clicks": 0,
@@ -11021,20 +10939,6 @@
       "ctr": 0,
       "position": 81.5,
       "prev": null
-    },
-    {
-      "query": "quit smoking nyc",
-      "page": "/quit-smoking-help/new-york",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 49.5,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 95
-      }
     },
     {
       "query": "quit smoking one month",
@@ -11095,9 +10999,9 @@
       "position": 48,
       "prev": {
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 30.8
+        "position": 33.3
       }
     },
     {
@@ -11108,6 +11012,20 @@
       "ctr": 0,
       "position": 79,
       "prev": null
+    },
+    {
+      "query": "quit smoking time line",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 89.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 91
+      }
     },
     {
       "query": "quit smoking timeline",
@@ -11170,20 +11088,6 @@
       }
     },
     {
-      "query": "quitting nicotine stages",
-      "page": "/guides",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 8,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 91
-      }
-    },
-    {
       "query": "quitting smoking apps",
       "page": "/best-quit-smoking-apps",
       "clicks": 0,
@@ -11191,20 +11095,6 @@
       "ctr": 0,
       "position": 32.5,
       "prev": null
-    },
-    {
-      "query": "quitting smoking benefits timeline",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 96,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 94
-      }
     },
     {
       "query": "quitting smoking calendar",
@@ -11271,6 +11161,38 @@
       "prev": null
     },
     {
+      "query": "quitting smoking with zyn",
+      "page": "/quit-zyn",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 80,
+      "prev": null
+    },
+    {
+      "query": "quitting snus timeline",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 30,
+      "prev": {
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 23.7
+      }
+    },
+    {
+      "query": "quitting tobacco timeline",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 88.5,
+      "prev": null
+    },
+    {
       "query": "quitting vaping timeline",
       "page": "/quit-vaping-timeline",
       "clicks": 0,
@@ -11307,15 +11229,6 @@
       "prev": null
     },
     {
-      "query": "sluta snusa diarre",
-      "page": "/guides/diarrhea",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 70.5,
-      "prev": null
-    },
-    {
       "query": "smoke pack years",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
@@ -11330,6 +11243,15 @@
       }
     },
     {
+      "query": "smoking app",
+      "page": "/best-quit-smoking-apps",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 61.5,
+      "prev": null
+    },
+    {
       "query": "smoking cessation effects timeline",
       "page": "/quit-smoking-timeline",
       "clicks": 0,
@@ -11338,9 +11260,9 @@
       "position": 88.5,
       "prev": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 85.5
+        "position": 74
       }
     },
     {
@@ -11353,21 +11275,26 @@
       "prev": null
     },
     {
+      "query": "smoking cessation nyc",
+      "page": "/quit-smoking-help/new-york",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 49,
+      "prev": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 52.7
+      }
+    },
+    {
       "query": "smoking cessation timeline",
       "page": "/guides",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 76,
-      "prev": null
-    },
-    {
-      "query": "smoking cost",
-      "page": "/calculators/united-states",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 85,
       "prev": null
     },
     {
@@ -11397,6 +11324,15 @@
         "ctr": 0,
         "position": 72
       }
+    },
+    {
+      "query": "smoking pack history",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 76,
+      "prev": null
     },
     {
       "query": "smoking pack per year",
@@ -11450,13 +11386,27 @@
       "prev": null
     },
     {
-      "query": "smoking packs per year",
+      "query": "smoking pack years significance copd",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 73.5,
+      "position": 7,
       "prev": null
+    },
+    {
+      "query": "smoking quitting timeline",
+      "page": "/guides",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 89.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 86
+      }
     },
     {
       "query": "smoking quitting timeline",
@@ -11471,6 +11421,29 @@
         "ctr": 0,
         "position": 79
       }
+    },
+    {
+      "query": "smoking savings calculator",
+      "page": "/tools/money-saved",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 52,
+      "prev": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 32.7
+      }
+    },
+    {
+      "query": "smoking schedule",
+      "page": "/prepare-to-quit-smoking",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 59,
+      "prev": null
     },
     {
       "query": "sore gums after quitting smoking",
@@ -11505,12 +11478,26 @@
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 96,
+      "position": 95.5,
       "prev": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 80.3
+        "position": 84.8
+      }
+    },
+    {
+      "query": "stop smoking medication names",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 98,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 92
       }
     },
     {
@@ -11532,15 +11519,6 @@
       "prev": null
     },
     {
-      "query": "stop smoking time line",
-      "page": "/quit-smoking-timeline",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 95.5,
-      "prev": null
-    },
-    {
       "query": "stop smoking wellbutrin",
       "page": "/quit-smoking-with-bupropion",
       "clicks": 0,
@@ -11548,6 +11526,20 @@
       "ctr": 0,
       "position": 47.5,
       "prev": null
+    },
+    {
+      "query": "stopped smoking timeline",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 95.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 92.6
+      }
     },
     {
       "query": "t-break length calculator",
@@ -11801,26 +11793,21 @@
       }
     },
     {
-      "query": "wellbutrin smoking",
-      "page": "/quit-smoking-with-bupropion",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 39,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 84
-      }
-    },
-    {
       "query": "what does pack years mean",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 66,
+      "prev": null
+    },
+    {
+      "query": "what happens 3 months after quitting smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 85.5,
       "prev": null
     },
     {
@@ -11840,20 +11827,6 @@
       "ctr": 0,
       "position": 91.5,
       "prev": null
-    },
-    {
-      "query": "what happens after 3 weeks of not smoking",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 96,
-      "prev": {
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 7.3
-      }
     },
     {
       "query": "what happens if you smoke while taking bupropion",
@@ -12066,6 +12039,29 @@
       }
     },
     {
+      "query": "zyn better than cigarettes",
+      "page": "/zyn-vs-cigarettes",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 25.5,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 27
+      }
+    },
+    {
+      "query": "zyn or vape",
+      "page": "/zyn-vs-vaping",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4,
+      "prev": null
+    },
+    {
       "query": "zyn pouches side effects",
       "page": "/nicotine-pouch-side-effects",
       "clicks": 0,
@@ -12113,6 +12109,15 @@
       "impressions": 2,
       "ctr": 0,
       "position": 5.5,
+      "prev": null
+    },
+    {
+      "query": "0.25 pack of cigarettes",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 27,
       "prev": null
     },
     {
@@ -12370,6 +12375,33 @@
       "impressions": 1,
       "ctr": 0,
       "position": 8,
+      "prev": null
+    },
+    {
+      "query": "12 hours no smoking",
+      "page": "/guides",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8,
+      "prev": null
+    },
+    {
+      "query": "12 hours no smoking",
+      "page": "/guides/what-happens-after-2-days",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 93,
+      "prev": null
+    },
+    {
+      "query": "12 hours without smoking",
+      "page": "/guides/what-happens-after-2-days",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 94,
       "prev": null
     },
     {
@@ -12703,6 +12735,20 @@
       "prev": null
     },
     {
+      "query": "2 weeks without smoking",
+      "page": "/guides/what-happens-after-5-days",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 66,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
+      }
+    },
+    {
       "query": "2 weken niet gerookt",
       "page": "/guides/what-happens-after-2-months",
       "clicks": 0,
@@ -12835,30 +12881,30 @@
     },
     {
       "query": "24 hours after quitting smoking",
-      "page": "/guides",
+      "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 98,
+      "position": 18,
       "prev": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 3,
         "ctr": 0,
-        "position": 53.8
+        "position": 41
       }
     },
     {
       "query": "24 hours after quitting smoking",
-      "page": "/guides/what-happens-after-2-months",
+      "page": "/guides/what-happens-after-5-days",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 98,
+      "position": 7,
       "prev": {
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 8
+        "position": 64
       }
     },
     {
@@ -12952,15 +12998,6 @@
       "prev": null
     },
     {
-      "query": "3 mg zyn vs cigarette",
-      "page": "/zyn-vs-cigarettes",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 84,
-      "prev": null
-    },
-    {
       "query": "3 months after quitting smoking",
       "page": "/guides",
       "clicks": 0,
@@ -13026,15 +13063,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 71,
-      "prev": null
-    },
-    {
-      "query": "3 months no smoking benefits",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 100,
       "prev": null
     },
     {
@@ -13169,6 +13197,34 @@
       "prev": null
     },
     {
+      "query": "3 weeks of not smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 73,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      }
+    },
+    {
+      "query": "3 weeks quit smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 88,
+      "prev": {
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 34.7
+      }
+    },
+    {
       "query": "3 years smoke free",
       "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
@@ -13193,6 +13249,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 60,
+      "prev": null
+    },
+    {
+      "query": "30 pack years",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 70,
       "prev": null
     },
     {
@@ -13274,6 +13339,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 9,
+      "prev": null
+    },
+    {
+      "query": "4 months after quitting smoking",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 87,
       "prev": null
     },
     {
@@ -13403,6 +13477,15 @@
       "prev": null
     },
     {
+      "query": "40 pack year smoking history",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 61,
+      "prev": null
+    },
+    {
       "query": "48 hours after quitting smoking",
       "page": "/guides/what-happens-after-1-month",
       "clicks": 0,
@@ -13444,6 +13527,24 @@
       "prev": null
     },
     {
+      "query": "5 days no smoking",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9,
+      "prev": null
+    },
+    {
+      "query": "5 days no smoking benefits",
+      "page": "/guides/what-happens-after-5-days",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 94,
+      "prev": null
+    },
+    {
       "query": "5 days without smoking",
       "page": "/guides/what-happens-after-2-months",
       "clicks": 0,
@@ -13481,11 +13582,11 @@
     },
     {
       "query": "5 months after quitting smoking",
-      "page": "/guides/what-happens-after-2-months",
+      "page": "/guides/what-happens-after-5-days",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 85,
+      "position": 93,
       "prev": null
     },
     {
@@ -13513,15 +13614,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 68,
-      "prev": null
-    },
-    {
-      "query": "5 weeks no smoking",
-      "page": "/guides/what-happens-after-5-days",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 100,
       "prev": null
     },
     {
@@ -13598,12 +13690,12 @@
       "prev": null
     },
     {
-      "query": "6 weeks not smoking",
-      "page": "/guides/what-happens-after-3-weeks",
+      "query": "6 weeks no smoking",
+      "page": "/guides",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 86,
+      "position": 10,
       "prev": null
     },
     {
@@ -13676,15 +13768,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 78,
-      "prev": null
-    },
-    {
-      "query": "8 pack year smoking history",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 99,
       "prev": null
     },
     {
@@ -13886,12 +13969,30 @@
       "prev": null
     },
     {
+      "query": "are zyns as bad as vaping",
+      "page": "/zyn-vs-vaping",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 71,
+      "prev": null
+    },
+    {
       "query": "are zyns better than vapes",
       "page": "/zyn-vs-vaping",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 70,
+      "prev": null
+    },
+    {
+      "query": "are zyns good for quitting vaping",
+      "page": "/zyn-vs-vaping",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 85,
       "prev": null
     },
     {
@@ -13937,6 +14038,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 8,
+      "prev": null
+    },
+    {
+      "query": "articulação",
+      "page": "/guides/joint-pain",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
       "prev": null
     },
     {
@@ -14036,6 +14146,15 @@
       "prev": null
     },
     {
+      "query": "best apps for quitting vaping",
+      "page": "/best-quit-smoking-apps",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 80,
+      "prev": null
+    },
+    {
       "query": "best days to quit smoking",
       "page": "/prepare-to-quit-smoking",
       "clicks": 0,
@@ -14069,6 +14188,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 98,
+      "prev": null
+    },
+    {
+      "query": "best meds to quit smoking",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3,
       "prev": null
     },
     {
@@ -14204,12 +14332,12 @@
       "prev": null
     },
     {
-      "query": "best ways to quit zyn",
+      "query": "best way to quit zyn pouches",
       "page": "/quit-zyn",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 54,
+      "position": 91,
       "prev": null
     },
     {
@@ -14219,6 +14347,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 52,
+      "prev": null
+    },
+    {
+      "query": "bleeding gums after stopping smoking",
+      "page": "/guides/sore-gums",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 68,
       "prev": null
     },
     {
@@ -14698,15 +14835,6 @@
       }
     },
     {
-      "query": "cigarette savings calculator",
-      "page": "/tools/money-saved",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 42,
-      "prev": null
-    },
-    {
       "query": "cigarette timeline",
       "page": "/quit-smoking-timeline",
       "clicks": 0,
@@ -14762,15 +14890,6 @@
       "prev": null
     },
     {
-      "query": "cigarettes calculator",
-      "page": "/calculators/united-states",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 62,
-      "prev": null
-    },
-    {
       "query": "cigarettes vs zyn",
       "page": "/zyn-vs-cigarettes",
       "clicks": 0,
@@ -14791,6 +14910,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 98,
+      "prev": null
+    },
+    {
+      "query": "cost of cigarette pack",
+      "page": "/calculators/australia",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
       "prev": null
     },
     {
@@ -14971,6 +15099,20 @@
       "prev": null
     },
     {
+      "query": "day 2 no smoking",
+      "page": "/guides",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 17.5
+      }
+    },
+    {
       "query": "day 2 no smoking symptoms",
       "page": "/guides/what-happens-after-2-days",
       "clicks": 0,
@@ -14985,8 +15127,13 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 95,
-      "prev": null
+      "position": 80,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 95
+      }
     },
     {
       "query": "day 2 without smoking",
@@ -15170,18 +15317,13 @@
       "prev": null
     },
     {
-      "query": "day 5 of quitting smoking",
-      "page": "/guides/what-happens-after-5-days",
+      "query": "day 6 no smoking",
+      "page": "/guides",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 85,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 67
-      }
+      "position": 6,
+      "prev": null
     },
     {
       "query": "day 6 of no nicotine",
@@ -15248,12 +15390,26 @@
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 93,
+      "position": 90,
       "prev": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 6,
         "ctr": 0,
-        "position": 19
+        "position": 31.3
+      }
+    },
+    {
+      "query": "day two of not smoking",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 94,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 92.5
       }
     },
     {
@@ -15459,9 +15615,9 @@
       "position": 42,
       "prev": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 66.8
+        "position": 65.5
       }
     },
     {
@@ -15627,15 +15783,6 @@
       "prev": null
     },
     {
-      "query": "free nicotine patches oklahoma",
-      "page": "/quit-smoking-help",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 47,
-      "prev": null
-    },
-    {
       "query": "free nicotine patches pa",
       "page": "/quit-smoking-help",
       "clicks": 0,
@@ -15753,6 +15900,15 @@
       "prev": null
     },
     {
+      "query": "free quit smoking kit",
+      "page": "/quit-smoking-help",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 77,
+      "prev": null
+    },
+    {
       "query": "free quit smoking kit by mail nc",
       "page": "/quit-smoking-help",
       "clicks": 0,
@@ -15807,21 +15963,21 @@
       "prev": null
     },
     {
-      "query": "free stop smoking kit",
-      "page": "/quit-smoking-help",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 84,
-      "prev": null
-    },
-    {
       "query": "free stop smoking kits",
       "page": "/quit-smoking-help",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 94,
+      "prev": null
+    },
+    {
+      "query": "free stuff to help quit smoking",
+      "page": "/quit-smoking-help",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 89,
       "prev": null
     },
     {
@@ -16248,6 +16404,20 @@
     },
     {
       "query": "how long after quitting smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 45,
+      "prev": {
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 34.3
+      }
+    },
+    {
+      "query": "how long after quitting smoking",
       "page": "/quit-smoking-timeline",
       "clicks": 0,
       "impressions": 1,
@@ -16534,17 +16704,17 @@
       "prev": null
     },
     {
-      "query": "how long does it take to quit smoking?",
+      "query": "how long does it take to quit zyn",
       "page": "/guides",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 7,
+      "position": 14,
       "prev": {
         "clicks": 0,
-        "impressions": 60,
+        "impressions": 1,
         "ctr": 0,
-        "position": 8.4
+        "position": 11
       }
     },
     {
@@ -16838,6 +17008,15 @@
       "prev": null
     },
     {
+      "query": "how long does smoker flu last",
+      "page": "/guides",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 68,
+      "prev": null
+    },
+    {
       "query": "how long does smoker's flu last",
       "page": "/guides",
       "clicks": 0,
@@ -17117,9 +17296,9 @@
       "position": 60,
       "prev": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 59
+        "position": 58
       }
     },
     {
@@ -17345,6 +17524,15 @@
       "prev": null
     },
     {
+      "query": "how much does it cost to smoke",
+      "page": "/calculators/united-states",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 63,
+      "prev": null
+    },
+    {
       "query": "how much does smoking cost per month",
       "page": "/calculators/united-kingdom",
       "clicks": 0,
@@ -17380,9 +17568,9 @@
       "position": 10,
       "prev": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 7,
         "ctr": 0,
-        "position": 4.5
+        "position": 5
       }
     },
     {
@@ -17394,9 +17582,9 @@
       "position": 10,
       "prev": {
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 6,
         "ctr": 0,
-        "position": 6.2
+        "position": 6.3
       }
     },
     {
@@ -17658,15 +17846,6 @@
       "prev": null
     },
     {
-      "query": "how to get free stop smoking patches",
-      "page": "/quit-smoking-help",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 83,
-      "prev": null
-    },
-    {
       "query": "how to get nicorette gum for free",
       "page": "/quit-smoking-help",
       "clicks": 0,
@@ -17834,6 +18013,20 @@
       "prev": null
     },
     {
+      "query": "is it hard to quit zyn",
+      "page": "/quit-zyn",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 75,
+      "prev": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 72.5
+      }
+    },
+    {
       "query": "is popcorn lung a real thing",
       "page": "/popcorn-lung-vaping",
       "clicks": 0,
@@ -17924,20 +18117,6 @@
       "prev": null
     },
     {
-      "query": "is zyn better than smoking",
-      "page": "/zyn-vs-cigarettes",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 91,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 92
-      }
-    },
-    {
       "query": "is zyn better than smoking?",
       "page": "/zyn-vs-cigarettes",
       "clicks": 0,
@@ -17950,15 +18129,6 @@
         "ctr": 0,
         "position": 6.8
       }
-    },
-    {
-      "query": "is zyn better than vaping",
-      "page": "/zyn-vs-vaping",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 77,
-      "prev": null
     },
     {
       "query": "is zyn or alcohol worse",
@@ -17997,24 +18167,6 @@
       "prev": null
     },
     {
-      "query": "medication for quit smoking",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10,
-      "prev": null
-    },
-    {
-      "query": "medication for smoking",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10,
-      "prev": null
-    },
-    {
       "query": "medication for smoking cessation",
       "page": "/quit-smoking-medication",
       "clicks": 0,
@@ -18039,6 +18191,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 80,
+      "prev": null
+    },
+    {
+      "query": "medication to help you stop smoking",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 100,
       "prev": null
     },
     {
@@ -18101,15 +18262,6 @@
       }
     },
     {
-      "query": "medicine for smoking",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 9,
-      "prev": null
-    },
-    {
       "query": "medicine to help stop smoking",
       "page": "/quit-smoking-medication",
       "clicks": 0,
@@ -18152,6 +18304,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 17,
+      "prev": null
+    },
+    {
+      "query": "nc quit smoking free patches",
+      "page": "/quit-smoking-help",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 70,
       "prev": null
     },
     {
@@ -18201,20 +18362,6 @@
       }
     },
     {
-      "query": "new york quits smoking",
-      "page": "/quit-smoking-help/new-york",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 51,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 50
-      }
-    },
-    {
       "query": "nicorette vs generic",
       "page": "/nicotine-patch-vs-gum",
       "clicks": 0,
@@ -18238,6 +18385,15 @@
       }
     },
     {
+      "query": "nicotine and heart palpitations",
+      "page": "/guides/heart-palpitations",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 82,
+      "prev": null
+    },
+    {
       "query": "nicotine cessation medication",
       "page": "/quit-smoking-medication",
       "clicks": 0,
@@ -18253,15 +18409,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 11,
-      "prev": null
-    },
-    {
-      "query": "nicotine detox time",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 50,
       "prev": null
     },
     {
@@ -18351,8 +18498,26 @@
       "prev": null
     },
     {
+      "query": "nicotine heart palpitations",
+      "page": "/guides/heart-palpitations",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 81,
+      "prev": null
+    },
+    {
       "query": "nicotine in zyn vs cigarette",
       "page": "/zyn-vs-cigarettes",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 85,
+      "prev": null
+    },
+    {
+      "query": "nicotine lozenge vs zyn",
+      "page": "/zyn-vs-vaping",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -18366,6 +18531,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 11,
+      "prev": null
+    },
+    {
+      "query": "nicotine medicine",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 85,
       "prev": null
     },
     {
@@ -18430,6 +18604,20 @@
       "ctr": 0,
       "position": 87,
       "prev": null
+    },
+    {
+      "query": "nicotine patch vs zyn",
+      "page": "/zyn-vs-cigarettes",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 76,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 30
+      }
     },
     {
       "query": "nicotine patches and gum",
@@ -18549,6 +18737,15 @@
       "prev": null
     },
     {
+      "query": "nicotine withdrawal diarrhea",
+      "page": "/guides/diarrhea",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 52,
+      "prev": null
+    },
+    {
       "query": "nicotine withdrawal heart rate",
       "page": "/guides/heart-palpitations",
       "clicks": 0,
@@ -18592,15 +18789,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 48,
-      "prev": null
-    },
-    {
-      "query": "nicotine withdrawal symptoms heart rate",
-      "page": "/guides/heart-palpitations",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 62,
       "prev": null
     },
     {
@@ -18669,15 +18857,6 @@
     },
     {
       "query": "no smoking 2 weeks",
-      "page": "/guides/what-happens-after-3-weeks",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 80,
-      "prev": null
-    },
-    {
-      "query": "no smoking 2 weeks",
       "page": "/guides/what-happens-after-5-days",
       "clicks": 0,
       "impressions": 1,
@@ -18701,21 +18880,17 @@
     },
     {
       "query": "no smoking for 2 weeks",
-      "page": "/guides/what-happens-after-2-days",
+      "page": "/guides/what-happens-after-3-weeks",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 92,
-      "prev": null
-    },
-    {
-      "query": "no smoking for 2 weeks",
-      "page": "/guides/what-happens-after-2-months",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 84,
-      "prev": null
+      "position": 87,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 73
+      }
     },
     {
       "query": "no smoking for 3 days",
@@ -18874,15 +19049,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 56,
-      "prev": null
-    },
-    {
-      "query": "nyc quits smoking",
-      "page": "/quit-smoking-help/new-york",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 76,
       "prev": null
     },
     {
@@ -19079,9 +19245,9 @@
       "position": 80,
       "prev": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 46
+        "position": 57
       }
     },
     {
@@ -19199,15 +19365,6 @@
       }
     },
     {
-      "query": "pack years calculator uk",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 69,
-      "prev": null
-    },
-    {
       "query": "pack years meaning",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
@@ -19224,6 +19381,20 @@
       "ctr": 0,
       "position": 76,
       "prev": null
+    },
+    {
+      "query": "pack-year calculator",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 57,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 62
+      }
     },
     {
       "query": "pack-year history",
@@ -19316,9 +19487,9 @@
       "position": 70,
       "prev": {
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 8,
         "ctr": 0,
-        "position": 65.8
+        "position": 67.6
       }
     },
     {
@@ -19329,20 +19500,6 @@
       "ctr": 0,
       "position": 70,
       "prev": null
-    },
-    {
-      "query": "packyears berekenen",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 69,
-      "prev": {
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 60
-      }
     },
     {
       "query": "packyears rechner",
@@ -19679,15 +19836,6 @@
       "prev": null
     },
     {
-      "query": "prescription to quit smoking",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 97,
-      "prev": null
-    },
-    {
       "query": "prescription to stop smoking",
       "page": "/quit-smoking-medication",
       "clicks": 0,
@@ -19842,6 +19990,20 @@
       "prev": null
     },
     {
+      "query": "quit smoking 3 weeks",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 88,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6.5
+      }
+    },
+    {
       "query": "quit smoking coupons",
       "page": "/quit-smoking-help",
       "clicks": 0,
@@ -19859,9 +20021,9 @@
       "position": 116,
       "prev": {
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 9,
         "ctr": 0,
-        "position": 79.1
+        "position": 78.6
       }
     },
     {
@@ -19930,6 +20092,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 70,
+      "prev": null
+    },
+    {
+      "query": "quit smoking health timeline",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 88,
       "prev": null
     },
     {
@@ -20009,6 +20180,15 @@
         "ctr": 0,
         "position": 84
       }
+    },
+    {
+      "query": "quit smoking with zyn",
+      "page": "/quit-zyn",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 82,
+      "prev": null
     },
     {
       "query": "quit timeline online",
@@ -20124,6 +20304,20 @@
       "prev": null
     },
     {
+      "query": "quitting nicotine stages",
+      "page": "/guides",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 50
+      }
+    },
+    {
       "query": "quitting nicotine timeline",
       "page": "/guides/what-happens-after-2-months",
       "clicks": 0,
@@ -20156,13 +20350,18 @@
       "prev": null
     },
     {
-      "query": "quitting smoking app",
-      "page": "/best-quit-smoking-apps",
+      "query": "quitting smoking benefits timeline",
+      "page": "/guides/what-happens-after-2-months",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 62,
-      "prev": null
+      "position": 98,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 94
+      }
     },
     {
       "query": "quitting smoking chart",
@@ -20256,15 +20455,6 @@
       "prev": null
     },
     {
-      "query": "quitting smoking with zyn",
-      "page": "/quit-zyn",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 78,
-      "prev": null
-    },
-    {
       "query": "quitting snus",
       "page": "/guides",
       "clicks": 0,
@@ -20277,15 +20467,6 @@
         "ctr": 0,
         "position": 10.4
       }
-    },
-    {
-      "query": "quitting tobacco timeline",
-      "page": "/quit-smoking-timeline",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 93,
-      "prev": null
     },
     {
       "query": "quitting vaping timeline",
@@ -20524,40 +20705,17 @@
       }
     },
     {
-      "query": "smoking app",
-      "page": "/best-quit-smoking-apps",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 61,
-      "prev": null
-    },
-    {
-      "query": "smoking apps",
-      "page": "/best-quit-smoking-app-for-heavy-smokers",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 59
-      }
-    },
-    {
       "query": "smoking apps",
       "page": "/best-quit-smoking-apps",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 60,
+      "position": 73,
       "prev": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 78
+        "position": 69
       }
     },
     {
@@ -20621,15 +20779,6 @@
       "prev": null
     },
     {
-      "query": "smoking cessation rx",
-      "page": "/quit-smoking-medication",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 34,
-      "prev": null
-    },
-    {
       "query": "smoking cessation wellbutrin",
       "page": "/quit-smoking-with-bupropion",
       "clicks": 0,
@@ -20650,6 +20799,20 @@
         "impressions": 2,
         "ctr": 0,
         "position": 79.5
+      }
+    },
+    {
+      "query": "smoking cost",
+      "page": "/calculators/united-states",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 85,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 85
       }
     },
     {
@@ -20744,6 +20907,15 @@
       "prev": null
     },
     {
+      "query": "smoking medication to quit",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 100,
+      "prev": null
+    },
+    {
       "query": "smoking medications",
       "page": "/quit-smoking-medication",
       "clicks": 0,
@@ -20771,15 +20943,6 @@
       "prev": null
     },
     {
-      "query": "smoking pack history",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 79,
-      "prev": null
-    },
-    {
       "query": "smoking pack year calculation",
       "page": "/tools/pack-year-calculator",
       "clicks": 0,
@@ -20792,15 +20955,6 @@
         "ctr": 0,
         "position": 66
       }
-    },
-    {
-      "query": "smoking pack years significance copd",
-      "page": "/tools/pack-year-calculator",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7,
-      "prev": null
     },
     {
       "query": "smoking patches for free",
@@ -20854,29 +21008,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 48,
-      "prev": null
-    },
-    {
-      "query": "smoking savings calculator",
-      "page": "/tools/money-saved",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 53,
-      "prev": {
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 32.7
-      }
-    },
-    {
-      "query": "smoking schedule",
-      "page": "/prepare-to-quit-smoking",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 59,
       "prev": null
     },
     {
@@ -20948,9 +21079,9 @@
       "position": 88,
       "prev": {
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 77.3
+        "position": 78.8
       }
     },
     {
@@ -20960,6 +21091,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 81,
+      "prev": null
+    },
+    {
+      "query": "smoking years calculator",
+      "page": "/tools/pack-year-calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 58,
       "prev": null
     },
     {
@@ -20984,6 +21124,20 @@
       "ctr": 0,
       "position": 8,
       "prev": null
+    },
+    {
+      "query": "stages of quitting smoking",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 58,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 98
+      }
     },
     {
       "query": "stop smoking 2 weeks",
@@ -21081,6 +21235,20 @@
       "prev": null
     },
     {
+      "query": "stop smoking time line",
+      "page": "/quit-smoking-timeline",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 94,
+      "prev": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 97
+      }
+    },
+    {
       "query": "stop smoking timetable",
       "page": "/prepare-to-quit-smoking",
       "clicks": 0,
@@ -21096,6 +21264,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 10,
+      "prev": null
+    },
+    {
+      "query": "stopped smoking for 2 weeks",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 93,
       "prev": null
     },
     {
@@ -21390,26 +21567,7 @@
       "impressions": 1,
       "ctr": 0,
       "position": 79,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 84
-      }
-    },
-    {
-      "query": "timeline of stopping smoking",
-      "page": "/guides",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 76,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 63
-      }
+      "prev": null
     },
     {
       "query": "timeline of stopping smoking",
@@ -21626,6 +21784,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 59,
+      "prev": null
+    },
+    {
+      "query": "vaping joint pain",
+      "page": "/guides/joint-pain",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 82,
       "prev": null
     },
     {
@@ -21876,9 +22043,23 @@
       "position": 81,
       "prev": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 84
+        "position": 45.5
+      }
+    },
+    {
+      "query": "wellbutrin smoking",
+      "page": "/quit-smoking-with-bupropion",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 71,
+      "prev": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 45.5
       }
     },
     {
@@ -21913,9 +22094,9 @@
       "position": 86,
       "prev": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 30
+        "position": 24.5
       }
     },
     {
@@ -22106,11 +22287,11 @@
     },
     {
       "query": "what happens 3 months after quitting smoking",
-      "page": "/guides/what-happens-after-3-weeks",
+      "page": "/guides/what-happens-after-2-months",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 86,
+      "position": 100,
       "prev": null
     },
     {
@@ -22188,6 +22369,24 @@
       "impressions": 1,
       "ctr": 0,
       "position": 6,
+      "prev": null
+    },
+    {
+      "query": "what happens after 3 months of not smoking",
+      "page": "/guides/what-happens-after-2-months",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 97,
+      "prev": null
+    },
+    {
+      "query": "what happens after 3 months of not smoking",
+      "page": "/guides/what-happens-after-3-weeks",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 81,
       "prev": null
     },
     {
@@ -22460,6 +22659,15 @@
       "impressions": 1,
       "ctr": 0,
       "position": 74,
+      "prev": null
+    },
+    {
+      "query": "what medication helps quit smoking",
+      "page": "/quit-smoking-medication",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 98,
       "prev": null
     },
     {
@@ -22871,6 +23079,15 @@
       "prev": null
     },
     {
+      "query": "zyn cigarette equivalent",
+      "page": "/zyn-vs-cigarettes",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 67,
+      "prev": null
+    },
+    {
       "query": "zyn compared to cigarettes",
       "page": "/zyn-vs-cigarettes",
       "clicks": 0,
@@ -22984,27 +23201,13 @@
       "prev": null
     },
     {
-      "query": "zyn to quit vaping",
-      "page": "/zyn-vs-vaping",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 63,
-      "prev": null
-    },
-    {
       "query": "zyn ve sigara",
       "page": "/zyn-vs-cigarettes",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 24,
-      "prev": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 11
-      }
+      "prev": null
     },
     {
       "query": "zyn vs cigarette",
@@ -23081,6 +23284,24 @@
       }
     },
     {
+      "query": "zyns vs chewing tobacco",
+      "page": "/zyn-vs-cigarettes",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5,
+      "prev": null
+    },
+    {
+      "query": "zyns vs vaping",
+      "page": "/zyn-vs-vaping",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 90,
+      "prev": null
+    },
+    {
       "query": "è normale che una bustina di nicotina punga la gengiva?",
       "page": "/nicotine-pouch-side-effects",
       "clicks": 0,
@@ -23130,51 +23351,51 @@
     {
       "country": "usa",
       "clicks": 3,
-      "impressions": 4281,
+      "impressions": 4275,
       "ctr": 0.0007,
-      "position": 44.8
+      "position": 45.7
     },
     {
       "country": "gbr",
       "clicks": 2,
-      "impressions": 1660,
+      "impressions": 1649,
       "ctr": 0.0012,
-      "position": 59.6
+      "position": 59.4
     },
     {
       "country": "can",
       "clicks": 1,
-      "impressions": 344,
+      "impressions": 343,
       "ctr": 0.0029,
-      "position": 44.7
+      "position": 45.2
     },
     {
       "country": "aus",
       "clicks": 0,
-      "impressions": 286,
+      "impressions": 290,
       "ctr": 0,
-      "position": 50.2
+      "position": 50.4
     },
     {
       "country": "bra",
       "clicks": 0,
-      "impressions": 169,
+      "impressions": 166,
       "ctr": 0,
-      "position": 63.5
+      "position": 62.4
     },
     {
       "country": "deu",
       "clicks": 0,
-      "impressions": 119,
+      "impressions": 120,
       "ctr": 0,
-      "position": 43.7
+      "position": 44
     },
     {
       "country": "ind",
       "clicks": 0,
-      "impressions": 119,
+      "impressions": 112,
       "ctr": 0,
-      "position": 42.2
+      "position": 41.9
     },
     {
       "country": "chn",
@@ -23184,25 +23405,25 @@
       "position": 78.5
     },
     {
+      "country": "zaf",
+      "clicks": 0,
+      "impressions": 63,
+      "ctr": 0,
+      "position": 53.1
+    },
+    {
       "country": "irl",
       "clicks": 0,
-      "impressions": 62,
+      "impressions": 59,
       "ctr": 0,
       "position": 55.7
     },
     {
-      "country": "zaf",
-      "clicks": 0,
-      "impressions": 61,
-      "ctr": 0,
-      "position": 51.6
-    },
-    {
       "country": "nld",
       "clicks": 0,
-      "impressions": 60,
+      "impressions": 59,
       "ctr": 0,
-      "position": 53.3
+      "position": 54.1
     },
     {
       "country": "sgp",
@@ -23214,9 +23435,16 @@
     {
       "country": "fra",
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 47,
       "ctr": 0,
-      "position": 53.6
+      "position": 52.6
+    },
+    {
+      "country": "ita",
+      "clicks": 0,
+      "impressions": 38,
+      "ctr": 0,
+      "position": 34.7
     },
     {
       "country": "mys",
@@ -23226,81 +23454,74 @@
       "position": 29.1
     },
     {
-      "country": "ita",
-      "clicks": 0,
-      "impressions": 36,
-      "ctr": 0,
-      "position": 36.4
-    },
-    {
       "country": "pak",
       "clicks": 0,
-      "impressions": 36,
+      "impressions": 35,
       "ctr": 0,
-      "position": 46.4
-    },
-    {
-      "country": "arg",
-      "clicks": 0,
-      "impressions": 34,
-      "ctr": 0,
-      "position": 51.3
+      "position": 45
     },
     {
       "country": "esp",
       "clicks": 1,
-      "impressions": 33,
-      "ctr": 0.0303,
-      "position": 46.7
-    },
-    {
-      "country": "mex",
-      "clicks": 0,
-      "impressions": 32,
-      "ctr": 0,
-      "position": 29.1
+      "impressions": 34,
+      "ctr": 0.0294,
+      "position": 45.6
     },
     {
       "country": "phl",
       "clicks": 0,
-      "impressions": 31,
+      "impressions": 33,
       "ctr": 0,
-      "position": 59.9
+      "position": 62
     },
     {
-      "country": "rus",
+      "country": "arg",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 46.5
+    },
+    {
+      "country": "mex",
       "clicks": 0,
       "impressions": 30,
       "ctr": 0,
-      "position": 34
+      "position": 27.4
     },
     {
       "country": "vnm",
       "clicks": 0,
-      "impressions": 30,
+      "impressions": 28,
       "ctr": 0,
-      "position": 57
-    },
-    {
-      "country": "dnk",
-      "clicks": 1,
-      "impressions": 27,
-      "ctr": 0.037,
-      "position": 37.9
+      "position": 55.3
     },
     {
       "country": "idn",
       "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 11.1
+    },
+    {
+      "country": "dnk",
+      "clicks": 1,
+      "impressions": 26,
+      "ctr": 0.0385,
+      "position": 38.6
+    },
+    {
+      "country": "rus",
+      "clicks": 0,
       "impressions": 26,
       "ctr": 0,
-      "position": 11.3
+      "position": 33.3
     },
     {
       "country": "nzl",
       "clicks": 0,
       "impressions": 25,
       "ctr": 0,
-      "position": 51.2
+      "position": 48.6
     }
   ]
 }
